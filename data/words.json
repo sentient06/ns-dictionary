@@ -40178,6 +40178,82 @@
     "last_modified": "2026-11-18"
   },
   {
+    "uuid": "6E795755-03C9-43F5-BC6C-3BD5A66CEFA0",
+    "id": "echad",
+    "mutation_marker": "",
+    "sindarin": "echad-",
+    "spellings": [],
+    "ipa": "'e.xad",
+    "tengwar": "",
+    "cirth": "ztc9I",
+    "english": [
+      "form",
+      "fashion",
+      "make",
+      "mould",
+      "shape",
+      "carve",
+      "cut out"
+    ],
+    "grammar": [
+      "verb"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "",
+    "ids_chapter": "basic actions and technology",
+    "type": "attested",
+    "source": "Tolkien",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "630017767",
+    "etymology": {
+      "root_refs": [
+        "kat"
+      ],
+      "primitive": {
+        "form": "etkat-",
+        "eldamo_id": "4052079623"
+      },
+      "development": [],
+      "elements": [
+        {
+          "form": "ed",
+          "gloss": "out, out of",
+          "type": "prep. and pref."
+        },
+        {
+          "form": "KAT",
+          "gloss": "shape",
+          "type": "root"
+        }
+      ],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": {
+      "class": "basic",
+      "irregular": false
+    },
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "to form, fashion, make, shape, mould, carve, cut out; (lit.) to shape out",
+    "ids_code": "9.720",
+    "conception": "Key-2016-1310-271",
+    "longman": "true",
+    "ref": "",
+    "notes": "",
+    "references": [
+      "LotR/305",
+      "PE17/42",
+      "VT47/38"
+    ],
+    "hidden": "longman has form, make, shape",
+    "last_modified": "2026-11-29"
+  },
+  {
     "uuid": "AA561654-F52C-4965-B58A-AF29172C4B62",
     "id": "menna",
     "mutation_marker": "",
@@ -41794,6 +41870,63 @@
     "last_modified": "2026-07-30"
   },
   {
+    "uuid": "CDD05B82-7875-4A6F-A3EA-778A0694DCC9",
+    "id": "tog",
+    "mutation_marker": "",
+    "sindarin": "tog-",
+    "spellings": [],
+    "ipa": "tog",
+    "tengwar": "",
+    "cirth": "8brI",
+    "english": [
+      "bring"
+    ],
+    "grammar": [
+      "verb"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "actions",
+    "ids_chapter": "motion",
+    "type": "restored",
+    "source": "Noldorin",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "1436908105",
+    "etymology": {
+      "root_refs": [
+        "tuk"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {
+      "quenya": "tuk-"
+    },
+    "conjugation": {
+      "class": "basic",
+      "irregular": false
+    },
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "to bring",
+    "ids_code": "10.620",
+    "conception": "Key-2016-1310-202",
+    "longman": "true",
+    "ref": "",
+    "notes": "",
+    "references": [
+      "Ety/TUK",
+      "EtyAC/TUK"
+    ],
+    "hidden": "",
+    "last_modified": "2026-11-30"
+  },
+  {
     "uuid": "BB101042-0815-47EE-B2CA-4E797638CED2",
     "id": "sav-have",
     "mutation_marker": "",
@@ -42757,6 +42890,62 @@
     "references": [],
     "hidden": "",
     "last_modified": "2026-10-21"
+  },
+  {
+    "uuid": "B55963EB-B83A-42F2-BEE8-09E8A169C78A",
+    "id": "bangath",
+    "mutation_marker": "mb-",
+    "sindarin": "bangath",
+    "spellings": [],
+    "ipa": "'baŋ.gaθ",
+    "tengwar": "",
+    "cirth": "2cdc0",
+    "english": [
+      "market"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "bangath",
+      "singular": "",
+      "plural": "bengaith"
+    },
+    "gender": "",
+    "category": "places",
+    "ids_chapter": "possession",
+    "type": "reconstructed",
+    "source": "Noldorin",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "1253489419",
+    "etymology": {
+      "root_refs": [
+        "mbakh"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "11.850",
+    "conception": "Key-2016-1310-137",
+    "longman": "true",
+    "ref": "",
+    "notes": "",
+    "references": [
+      "PE13/160",
+      "GL/21"
+    ],
+    "hidden": "",
+    "last_modified": "2026-11-30"
   },
   {
     "uuid": "57CB91B0-D845-4C96-A9E6-04A07367DAEB",
@@ -44532,6 +44721,56 @@
     "references": [],
     "hidden": "",
     "last_modified": "2026-07-30"
+  },
+  {
+    "uuid": "2D3E7D0C-6533-4276-B31E-5AD6869594F0",
+    "id": "aech",
+    "mutation_marker": "",
+    "sindarin": "aech",
+    "spellings": [],
+    "ipa": "aex",
+    "tengwar": "",
+    "cirth": "czt",
+    "english": [
+      "close (adj)",
+      "nearby"
+    ],
+    "grammar": [
+      "adjective"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "condition",
+    "ids_chapter": "condition",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "as"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 2,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "close, nearby",
+    "ids_code": "12.430",
+    "conception": "Key-2016-1310-91",
+    "longman": "true",
+    "ref": "",
+    "notes": "Simple evolution of root for \"beside\" with an adjectival suffix.",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-11-29"
   },
   {
     "uuid": "E8E51EB2-5236-4405-95DF-94B299A4AE34",
@@ -52382,6 +52621,111 @@
     "last_modified": "2026-10-23"
   },
   {
+    "uuid": "648372A1-3264-454C-ADA8-2F950A514957",
+    "id": "dangweth",
+    "mutation_marker": "nd-",
+    "sindarin": "dangweth-",
+    "spellings": [],
+    "ipa": "'daŋ.gʷeθ",
+    "tengwar": "",
+    "cirth": "9cWz0I",
+    "english": [
+      "answer",
+      "reply"
+    ],
+    "grammar": [
+      "verb"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "actions",
+    "ids_chapter": "speech and language",
+    "type": "repurposed",
+    "source": "",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [],
+      "primitive": null,
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "to answer; reply",
+    "ids_code": "18.320",
+    "conception": "Key-2016-1310-1166",
+    "longman": "true",
+    "ref": "",
+    "notes": "This word has been explained as literally meaning \"back-report\", but I think that's a bad translation because √GWETH means \"to inform of things unknown\", which is redundant, \"to inform\" already implies that the information is new. Therefore a better translation is \"to back-inform\". And that is surprisingly consistent with Old English andswaru \"to against-swear\" and Latin respondere \"back-pledge\". Whether that was on purpose or not, we don't know. The word \"dangweth\" is at the centre of a bit of a confusing series of changes which started with Tolkien writing \"Dangweth Pengoloð\" (\"The Answer of Pengolod\"), then in a note, he referenced to that work by writing the word \"danbeth\", then he wrote it \"dangweth\" in tengwar, then he wrote a \"b\" over the \"gw\", and then wrote another note saying that \"dangweth\" should be retained. Many years later, Hiswelókë Sindarin Dictionary published the word as \"dambeth\". The altered version made its way into other lists and David Salo's book. The confusing bit is that it's expected to occur an assimilation of [n]+[b] to [mb] in the compound. However, Tolkien's recorded spelling seems to be danbeth, and that seems to be a temporary version of \"dangweth\", therefore, this list sticks to the original word \"dangweth\", which is a noun, and a verb (based on gweth-.)",
+    "references": [],
+    "hidden": "longman has answer, but not word class",
+    "last_modified": "2026-11-30"
+  },
+  {
+    "uuid": "B659C50A-4156-455D-8CB8-EBF166FD0516",
+    "id": "dangweth",
+    "mutation_marker": "nd-",
+    "sindarin": "dangweth",
+    "spellings": [],
+    "ipa": "",
+    "tengwar": "",
+    "cirth": "9cWz0",
+    "english": [
+      "answer",
+      "reply"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "dangweth",
+      "singular": "",
+      "plural": "dengwith"
+    },
+    "gender": "",
+    "category": "social",
+    "ids_chapter": "speech and language",
+    "type": "attested",
+    "source": "Tolkien",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "4291700927",
+    "etymology": {
+      "root_refs": [
+        "ndan",
+        "gweth"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "answer, reply",
+    "ids_code": "",
+    "conception": "",
+    "longman": "true",
+    "ref": "",
+    "notes": "",
+    "references": [
+      "PM/395"
+    ],
+    "hidden": "",
+    "last_modified": "2026-11-30"
+  },
+  {
     "uuid": "0DDD5933-9061-4C2F-889A-6526BEB0100A",
     "id": "dor",
     "mutation_marker": "nd-",
@@ -57314,7 +57658,7 @@
       "quettamorphosis_url": "https://quettamorphosis.elvish.nz/?s=&i=njar.da%3A&off=4YMLLL%2CD4SY8V%2CDGIAQL%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D&on=14ZYNUV#rule-DGIAQL"
     },
     "cognates": {
-      "quanya": "niarda-"
+      "quenya": "niarda-"
     },
     "conjugation": {
       "class": "derived",
@@ -57332,7 +57676,7 @@
     "notes": "Based on Neo-Quenya \"niarda-\" with the same meaning.",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-08-14"
+    "last_modified": "2026-11-30"
   },
   {
     "uuid": "E8811898-8587-46B6-BBCF-59B30CAC7EB8",
@@ -59295,33 +59639,132 @@
     "last_modified": "2026-11-23"
   },
   {
-    "uuid": "2D3E7D0C-6533-4276-B31E-5AD6869594F0",
-    "id": "aech",
+    "uuid": "91ABE0BB-B695-4E8B-85C4-F0687945A434",
+    "id": "tawen",
     "mutation_marker": "",
-    "sindarin": "aech",
+    "sindarin": "tawen",
     "spellings": [],
-    "ipa": "aex",
-    "tengwar": "",
-    "cirth": "czt",
+    "ipa": "'ta.wen",
+    "tengwar": "",
+    "cirth": "8cFz@",
     "english": [
-      "close (adj)",
-      "nearby"
+      "wooden"
     ],
     "grammar": [
       "adjective"
     ],
+    "inflection": {
+      "base": "tawen",
+      "singular": "",
+      "plural": "tewin"
+    },
+    "gender": "",
+    "category": "traits",
+    "ids_chapter": "traits",
+    "type": "attested",
+    "source": "Tolkien",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "3612484395",
+    "etymology": {
+      "root_refs": [
+        "taw"
+      ],
+      "primitive": {
+        "form": "tawinā",
+        "eldamo_id": "1371972977"
+      },
+      "development": [
+        {
+          "form": "tawinā",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2753394075"
+        },
+        {
+          "form": "tawina",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1593810649"
+        },
+        {
+          "form": "tawena",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "813787869"
+        },
+        {
+          "form": "tawen",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [
+        {
+          "form": "tawar",
+          "gloss": "wood",
+          "type": "noun"
+        },
+        {
+          "form": "-en",
+          "gloss": "adjective suffix",
+          "type": "suffix"
+        }
+      ],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=tawina%3A&off=4YMLLL%2C9DPJC5%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D#rule-9DPJC5"
+    },
+    "cognates": {
+      "quenya": "toina"
+    },
+    "conjugation": null,
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "wooden, made of wood",
+    "ids_code": "",
+    "conception": "",
+    "longman": "true",
+    "ref": "",
+    "notes": "",
+    "references": [
+      "PE17/115"
+    ],
+    "hidden": "",
+    "last_modified": "2026-11-30"
+  },
+  {
+    "uuid": "05B8144A-BE57-44F8-A673-4DC69BF1FA38",
+    "id": "baura",
+    "mutation_marker": "mb-",
+    "sindarin": "baura-",
+    "spellings": [],
+    "ipa": "'baw.ra",
+    "tengwar": "",
+    "cirth": "2cSRcI",
+    "english": [
+      "need (v.)"
+    ],
+    "grammar": [
+      "verb"
+    ],
     "inflection": null,
     "gender": "",
     "category": "condition",
-    "ids_chapter": "condition",
+    "ids_chapter": "cognition",
     "type": "neologism",
-    "source": "Celephinnel",
+    "source": "Elaran",
     "status": "",
     "noldorin_form": "",
-    "eldamo_id": "",
+    "eldamo_id": "4019869031",
     "etymology": {
       "root_refs": [
-        "as"
+        "mbaw"
       ],
       "primitive": null,
       "development": [],
@@ -59330,95 +59773,19 @@
     },
     "cognates": {},
     "conjugation": null,
-    "confidence": 2,
+    "confidence": 5,
     "swadesh100": null,
     "swadesh207": null,
     "leipzig_jakarta": null,
-    "definition": "close, nearby",
-    "ids_code": "12.430",
-    "conception": "Key-2016-1310-91",
-    "longman": "true",
+    "definition": "to need, require",
+    "ids_code": "",
+    "conception": "",
+    "longman": "",
     "ref": "",
-    "notes": "Simple evolution of root for \"beside\" with an adjectival suffix.",
+    "notes": "Neologism based on the connected noun, \"baur\".",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-11-29"
-  },
-  {
-    "uuid": "6E795755-03C9-43F5-BC6C-3BD5A66CEFA0",
-    "id": "echad",
-    "mutation_marker": "",
-    "sindarin": "echad-",
-    "spellings": [],
-    "ipa": "'e.xad",
-    "tengwar": "",
-    "cirth": "ztc9I",
-    "english": [
-      "form",
-      "fashion",
-      "make",
-      "mould",
-      "shape",
-      "carve",
-      "cut out"
-    ],
-    "grammar": [
-      "verb"
-    ],
-    "inflection": null,
-    "gender": "",
-    "category": "",
-    "ids_chapter": "basic actions and technology",
-    "type": "attested",
-    "source": "Tolkien",
-    "status": "",
-    "noldorin_form": "",
-    "eldamo_id": "630017767",
-    "etymology": {
-      "root_refs": [
-        "kat"
-      ],
-      "primitive": {
-        "form": "etkat-",
-        "eldamo_id": "4052079623"
-      },
-      "development": [],
-      "elements": [
-        {
-          "form": "ed",
-          "gloss": "out, out of",
-          "type": "prep. and pref."
-        },
-        {
-          "form": "KAT",
-          "gloss": "shape",
-          "type": "root"
-        }
-      ],
-      "quettamorphosis_url": ""
-    },
-    "cognates": {},
-    "conjugation": {
-      "class": "basic",
-      "irregular": false
-    },
-    "confidence": null,
-    "swadesh100": null,
-    "swadesh207": null,
-    "leipzig_jakarta": null,
-    "definition": "to form, fashion, make, shape, mould, carve, cut out; (lit.) to shape out",
-    "ids_code": "9.720",
-    "conception": "Key-2016-1310-271",
-    "longman": "true",
-    "ref": "",
-    "notes": "",
-    "references": [
-      "LotR/305",
-      "PE17/42",
-      "VT47/38"
-    ],
-    "hidden": "longman has form, make, shape",
-    "last_modified": "2026-11-29"
+    "last_modified": "2026-11-30"
   },
   {
     "uuid": "F83ACFCE-EA96-45ED-9C57-1A6156739BD7",
