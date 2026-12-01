@@ -26523,6 +26523,104 @@
     "last_modified": "2026-10-29"
   },
   {
+    "uuid": "8DA9A033-62D8-4AFB-ADFB-8BEC968F1231",
+    "id": "raul",
+    "mutation_marker": "",
+    "sindarin": "raul",
+    "spellings": [],
+    "ipa": "raul",
+    "tengwar": "",
+    "cirth": "RcSa",
+    "english": [
+      "thunder"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "raul",
+      "singular": "",
+      "plural": "roel"
+    },
+    "gender": "",
+    "category": "thing",
+    "ids_chapter": "the physical world",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "raw"
+      ],
+      "primitive": null,
+      "development": [
+        {
+          "form": "rawlē",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "113345945"
+        },
+        {
+          "form": "raulē",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2753394075"
+        },
+        {
+          "form": "raule",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2858643115"
+        },
+        {
+          "form": "rǭle",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "558704171"
+        },
+        {
+          "form": "raule",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "813787869"
+        },
+        {
+          "form": "raul",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=rawle%3A&off=4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D"
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 1,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "1.560",
+    "conception": "Key-2016-1310-920",
+    "longman": "true",
+    "ref": "",
+    "notes": "This neologism takes its inspiration from Ancient Greek βροντή (brontḗ) \"thunder\", a noun related to βρέμω (brémō) \"to roar\". The proposed Primitive Eldarin form raulē combines Tolkien's root √RAW, understood as \"roar\", with the action-noun suffix -lē. The model is Tolkien’s Noldorin gaul \"wolf-howl\" from √ÑGAW \"howl\". In the same way, raulē would have named one particular sound, the roar of a storm, and come to mean \"thunder\". Loss of the final vowel gives raul, leaving rawad available for \"roaring\" in general.",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-01"
+  },
+  {
     "uuid": "702E85A0-E20D-4DB1-8B9A-5EB7D5CD36BF",
     "id": "dae",
     "mutation_marker": "",
@@ -50399,6 +50497,100 @@
     "last_modified": "2026-10-24"
   },
   {
+    "uuid": "C2948620-74D8-4A2B-9012-C11DF825D4D8",
+    "id": "melch",
+    "mutation_marker": "",
+    "sindarin": "melch",
+    "spellings": [],
+    "ipa": "melx",
+    "tengwar": "",
+    "cirth": "6zat",
+    "english": [
+      "greedy"
+    ],
+    "grammar": [
+      "adjective"
+    ],
+    "inflection": {
+      "base": "melch",
+      "singular": "",
+      "plural": "milch"
+    },
+    "gender": "",
+    "category": "traits",
+    "ids_chapter": "traits",
+    "type": "restored",
+    "source": "Noldorin",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "1141892881",
+    "etymology": {
+      "root_refs": [
+        "milik"
+      ],
+      "primitive": null,
+      "development": [
+        {
+          "form": "milka",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1683955225"
+        },
+        {
+          "form": "milkʰa",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "883570327"
+        },
+        {
+          "form": "milxa",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1593810649"
+        },
+        {
+          "form": "melxa",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "813787869"
+        },
+        {
+          "form": "melx",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=milka&off=PE%2C4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D#rule-RUL061"
+    },
+    "cognates": {
+      "quenya": "milka"
+    },
+    "conjugation": null,
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "16.830",
+    "conception": "Key-2016-1310-1095",
+    "longman": "false",
+    "ref": "",
+    "notes": "",
+    "references": [
+      "Ety/MIL-IK"
+    ],
+    "hidden": "",
+    "last_modified": "2026-12-01"
+  },
+  {
     "uuid": "AAF8E9E2-89BA-4261-983F-D0371F1E887C",
     "id": "sadhor",
     "mutation_marker": "",
@@ -52703,9 +52895,57 @@
         "gweth"
       ],
       "primitive": null,
-      "development": [],
-      "elements": [],
-      "quettamorphosis_url": ""
+      "development": [
+        {
+          "form": "ndanwetha",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2002760597"
+        },
+        {
+          "form": "ndangwetha",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "3057844573"
+        },
+        {
+          "form": "dangwetha",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1593810649"
+        },
+        {
+          "form": "dangweθa",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "813787869"
+        },
+        {
+          "form": "dangweθ",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [
+        {
+          "form": "ndan",
+          "gloss": "back to,against",
+          "type": "preposition"
+        },
+        {
+          "form": "wetha-",
+          "gloss": "to inform",
+          "type": "verb"
+        }
+      ],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=ndan.wetha&off=PE%2C4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D#rule-18HPRET"
     },
     "cognates": {},
     "conjugation": null,
@@ -52723,7 +52963,7 @@
       "PM/395"
     ],
     "hidden": "",
-    "last_modified": "2026-11-30"
+    "last_modified": "2026-12-01"
   },
   {
     "uuid": "0DDD5933-9061-4C2F-889A-6526BEB0100A",
@@ -58766,6 +59006,83 @@
     "last_modified": "2026-08-14"
   },
   {
+    "uuid": "665EC461-F2AD-41FA-89EF-1293C8600C8C",
+    "id": "rodon",
+    "mutation_marker": "",
+    "sindarin": "rodon",
+    "spellings": [],
+    "ipa": "'ro.don",
+    "tengwar": "",
+    "cirth": "Rb9b@",
+    "english": [
+      "Vala"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "rodon",
+      "singular": "",
+      "plural": "rodyn"
+    },
+    "gender": "",
+    "category": "people",
+    "ids_chapter": "Middle-earth",
+    "type": "attested",
+    "source": "Tolkien",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "4192247721",
+    "etymology": {
+      "root_refs": [
+        "ara"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [
+        {
+          "form": "raud",
+          "gloss": "noble, eminent",
+          "type": ""
+        },
+        {
+          "form": "lofty, high, tall",
+          "gloss": "",
+          "type": ""
+        },
+        {
+          "form": "excellent",
+          "gloss": "adjective",
+          "type": ""
+        },
+        {
+          "form": "-on",
+          "gloss": "augmentative suffix",
+          "type": "suffix"
+        }
+      ],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "",
+    "conception": "",
+    "longman": "false",
+    "ref": "",
+    "notes": "",
+    "references": [
+      "MR/200",
+      "PE17/33, 118, 186"
+    ],
+    "hidden": "",
+    "last_modified": "2026-12-01"
+  },
+  {
     "uuid": "4D51884E-3DD4-4E29-9F86-A427939D74B1",
     "id": "ennista",
     "mutation_marker": "",
@@ -59767,12 +60084,52 @@
         "mbaw"
       ],
       "primitive": null,
-      "development": [],
+      "development": [
+        {
+          "form": "mbawra",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "113345945"
+        },
+        {
+          "form": "mbaura",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2858643115"
+        },
+        {
+          "form": "mbǭra",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "3057844573"
+        },
+        {
+          "form": "bǭra",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "558704171"
+        },
+        {
+          "form": "baura",
+          "eldamo_id": ""
+        }
+      ],
       "elements": [],
-      "quettamorphosis_url": ""
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=mbawra&off=4YMLLL%2C9DPJC5%2CD4SY8V%2CDGIAQL%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C19JASGR%2C1A7WZRV%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D#rule-9DPJC5"
     },
     "cognates": {},
-    "conjugation": null,
+    "conjugation": {
+      "class": "derived",
+      "irregular": false
+    },
     "confidence": 5,
     "swadesh100": null,
     "swadesh207": null,
@@ -59780,12 +60137,229 @@
     "definition": "to need, require",
     "ids_code": "",
     "conception": "",
-    "longman": "",
+    "longman": "maybe",
     "ref": "",
     "notes": "Neologism based on the connected noun, \"baur\".",
     "references": [],
-    "hidden": "",
-    "last_modified": "2026-11-30"
+    "hidden": "longman has \"need\"",
+    "last_modified": "2026-12-01"
+  },
+  {
+    "uuid": "7496786A-ECC5-49DE-A008-993088D9B3C3",
+    "id": "baur",
+    "mutation_marker": "mb-",
+    "sindarin": "baur",
+    "spellings": [],
+    "ipa": "baur",
+    "tengwar": "",
+    "cirth": "2cSR",
+    "english": [
+      "need (n.)"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "baur",
+      "singular": "",
+      "plural": "boer"
+    },
+    "gender": "",
+    "category": "condition",
+    "ids_chapter": "cognition",
+    "type": "restored",
+    "source": "Noldorin",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "1322267813",
+    "etymology": {
+      "root_refs": [
+        "mbaw"
+      ],
+      "primitive": null,
+      "development": [
+        {
+          "form": "mbawre",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2794740763"
+        },
+        {
+          "form": "mbawr",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "113345945"
+        },
+        {
+          "form": "mbaur",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2858643115"
+        },
+        {
+          "form": "mbǭr",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "3057844573"
+        },
+        {
+          "form": "bǭr",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "558704171"
+        },
+        {
+          "form": "baur",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=mbawre&off=4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D"
+    },
+    "cognates": {
+      "quenya": "maurë"
+    },
+    "conjugation": null,
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "need, necessity",
+    "ids_code": "",
+    "conception": "",
+    "longman": "maybe",
+    "ref": "",
+    "notes": "",
+    "references": [
+      "Ety/MBAW"
+    ],
+    "hidden": "longman has \"need\"",
+    "last_modified": "2026-12-01"
+  },
+  {
+    "uuid": "7E0D5100-B314-4E09-B130-2D9913484E50",
+    "id": "pent",
+    "mutation_marker": "",
+    "sindarin": "pent",
+    "spellings": [],
+    "ipa": "pent",
+    "tengwar": "",
+    "cirth": "1z@8",
+    "english": [
+      "tale",
+      "story"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "pent",
+      "singular": "",
+      "plural": "pint"
+    },
+    "gender": "",
+    "category": "communication",
+    "ids_chapter": "communication",
+    "type": "restored",
+    "source": "Noldorin",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "110682783",
+    "etymology": {
+      "root_refs": [
+        "kwet"
+      ],
+      "primitive": {
+        "form": "kwentā",
+        "eldamo_id": "1313844601"
+      },
+      "development": [
+        {
+          "form": "kwentā",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "171120983"
+        },
+        {
+          "form": "pentā",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2753394075"
+        },
+        {
+          "form": "penta",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1683955225"
+        },
+        {
+          "form": "pentʰa",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "883570327"
+        },
+        {
+          "form": "penθa",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "813787869"
+        },
+        {
+          "form": "penθ",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1531741019"
+        },
+        {
+          "form": "pent",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=kwenta%3A&off=4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D"
+    },
+    "cognates": {
+      "quenya": "quenta"
+    },
+    "conjugation": null,
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "tale, story",
+    "ids_code": "",
+    "conception": "",
+    "longman": "true",
+    "ref": "",
+    "notes": "",
+    "references": [
+      "Ety/KWET",
+      "SM/206"
+    ],
+    "hidden": "longman has \"story\"",
+    "last_modified": "2026-12-01"
   },
   {
     "uuid": "F83ACFCE-EA96-45ED-9C57-1A6156739BD7",
