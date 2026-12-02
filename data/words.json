@@ -17627,9 +17627,9 @@
     "swadesh207": 153,
     "leipzig_jakarta": null,
     "definition": "lake, pool",
-    "ids_code": "",
-    "conception": "",
-    "longman": "",
+    "ids_code": "1.330",
+    "conception": "Key-2016-1310-945",
+    "longman": "true",
     "ref": "",
     "notes": "Reconstructed from \"Aeluin\", \"Blue Lake\" and \"Aelin-uial\", \"Meres of Twilight\".",
     "references": [
@@ -17637,7 +17637,7 @@
       "SA/aelin, lin"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-02"
   },
   {
     "uuid": "C39E9FDC-98C1-4B1A-A811-1682CE70E0E3",
@@ -27516,6 +27516,68 @@
     "last_modified": "2026-11-27"
   },
   {
+    "uuid": "C7E36CCF-2D70-41D7-819B-E3B2776B1675",
+    "id": "sell",
+    "mutation_marker": "",
+    "sindarin": "sell",
+    "spellings": [],
+    "ipa": "sel",
+    "tengwar": "",
+    "cirth": "fzaa",
+    "english": [
+      "daughter"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "sell",
+      "singular": "",
+      "plural": "sellath"
+    },
+    "gender": "",
+    "category": "people",
+    "ids_chapter": "kinship",
+    "type": "attested",
+    "source": "Tolkien",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "3339236895",
+    "etymology": {
+      "root_refs": [
+        "seld"
+      ],
+      "primitive": {
+        "form": "seldĕ",
+        "eldamo_id": "3717437409"
+      },
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {
+      "quenya": "seldë"
+    },
+    "conjugation": null,
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "daughter, female child",
+    "ids_code": "2.420",
+    "conception": "Key-2016-1310-871",
+    "longman": "true",
+    "ref": "",
+    "notes": "Use class plural for this word.",
+    "references": [
+      "AotM/62",
+      "SD/129",
+      "VT50/18"
+    ],
+    "hidden": "",
+    "last_modified": "2026-12-02"
+  },
+  {
     "uuid": "91850CD0-31CB-4BFF-B7A5-56D79165044B",
     "id": "anu",
     "mutation_marker": "",
@@ -29883,6 +29945,115 @@
     "references": [],
     "hidden": "",
     "last_modified": "2026-11-27"
+  },
+  {
+    "uuid": "8491DB01-9FD8-4875-8CE1-A1ACDD1AC0C7",
+    "id": "collon",
+    "mutation_marker": "",
+    "sindarin": "collon",
+    "spellings": [],
+    "ipa": "'ko.lon",
+    "tengwar": "",
+    "cirth": "ebaab@",
+    "english": [
+      "mule"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "collon",
+      "singular": "",
+      "plural": "cellyn"
+    },
+    "gender": "",
+    "category": "animals",
+    "ids_chapter": "animals",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "kol"
+      ],
+      "primitive": null,
+      "development": [
+        {
+          "form": "kolrondō",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "4183190863"
+        },
+        {
+          "form": "kollondō",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2753394075"
+        },
+        {
+          "form": "kollondo",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "813787869"
+        },
+        {
+          "form": "kollond",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "868023175"
+        },
+        {
+          "form": "kollonn",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1742178057"
+        },
+        {
+          "form": "kollon",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [
+        {
+          "form": "kol",
+          "gloss": "bear, carry",
+          "type": "root"
+        },
+        {
+          "form": "-rondō",
+          "gloss": "",
+          "type": "agentive suffix"
+        }
+      ],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=kolrondo%3A&off=4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D"
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "3.470",
+    "conception": "Key-2016-1310-791",
+    "longman": "false",
+    "ref": "",
+    "notes": "Neologism based on Spanish acémila, borrowed through Andalusi Arabic azzámila from Classical Arabic zāmilah \"beast of burden\". That particular choice was made because most European languages seem to use the same Latin source, mūlus, whose deeper origin is uncertain. Other languages either have obscure formations or employ metaphors about horses and there is a large overlap with the concept of \"ass/donkey\" which I prefer to avoid. Thus the proposal is of a sense of \"burden-bearer\", which would later specialise into \"mule\". Its literal formation is \"one that carries\". I'd reconstruct the animal sense as \"bearer\"; the burden is implicit in the animal's work. The formation combines Tolkien's √KOL \"bear, carry\" with agentive -rondō. There is a particularly close model in The Etymologies: Tolkien's primitive kalrondō gives Noldorin callon \"hero\". My proposal changes only the root vowel. Tolkien also used an agent noun as an animal name in tamrō \"knocker\", which yields Noldorin tavor \"woodpecker\".",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-02"
   },
   {
     "uuid": "254FD266-7C83-4945-BA24-8DA721466AC1",
@@ -39652,6 +39823,144 @@
     "last_modified": "2026-08-14"
   },
   {
+    "uuid": "94A64EC9-3968-41A1-A695-88D3492F0F4A",
+    "id": "drambartha",
+    "mutation_marker": "",
+    "sindarin": "drambartha-",
+    "spellings": [],
+    "ipa": "'dram.bar.θa",
+    "tengwar": "",
+    "cirth": "9Rc7cR0cI",
+    "english": [
+      "pound (with fist)"
+    ],
+    "grammar": [
+      "verb"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "actions",
+    "ids_chapter": "basic actions and technology",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "daram",
+        "kwar"
+      ],
+      "primitive": null,
+      "development": [
+        {
+          "form": "darámbakwārtā",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "542079381"
+        },
+        {
+          "form": "darámbakwartā",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "3648128347"
+        },
+        {
+          "form": "drambakwartā",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "171120983"
+        },
+        {
+          "form": "drambapartā",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2753394075"
+        },
+        {
+          "form": "drambaparta",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1683955225"
+        },
+        {
+          "form": "drambapartʰa",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "883570327"
+        },
+        {
+          "form": "drambaparθa",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2240258959"
+        },
+        {
+          "form": "drambabarθa",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "868023175"
+        },
+        {
+          "form": "drammabarθa",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2749565259"
+        },
+        {
+          "form": "drammbarθa",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "3689144303"
+        },
+        {
+          "form": "drambarθa",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=dara%27mba.kwa%3Ar.ta%3A&off=4YMLLL%2CD4SY8V%2CDGIAQL%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D&mb=111SIVJ%3A1#rule-111SIVJ"
+    },
+    "cognates": {},
+    "conjugation": {
+      "class": "derived",
+      "irregular": false
+    },
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "to pound (with fist)",
+    "ids_code": "9.211",
+    "conception": "Key-2016-1310-316",
+    "longman": "false",
+    "ref": "",
+    "notes": "While Portuguese \"bater com o punho\" and German \"mit der Faust schlagen\" both use expressions meaning \"to strike with the fist\", French \"marteler\" evokes the repeated blows of a hammer. The proposed Neo-Sindarin verb drambartha- \"to pound with the fist\" follows the same idea, drawing on Tolkien's Noldorin noun drambor \"clenched fist\" or \"blow with fist\", which combines dram \"heavy blow\" with paur \"fist\". The reconstructed primitive verb ✶daramba-kwār-tā- adds the verbal ending ✶-tā to that compound. The final phonetical changes follow David Salo's ordering in A Gateway to Sindarin: the original mb in the first morpheme becomes mm (§4.114), then the linking vowel drops (§4.115), and mm shortens before the following b (§4.129). This yields the surviving b coming from the \"fist\" element.",
+    "references": [],
+    "hidden": "The sequence of rules here changes. The rule removing the final vowel before a morpheme boundary moves just before the sandhi changes. That ordering is broken in Quettamorphosis links.",
+    "last_modified": "2026-12-02"
+  },
+  {
     "uuid": "AD3401C9-0D63-4DB3-9143-3C595991DF63",
     "id": "rista",
     "mutation_marker": "",
@@ -44419,6 +44728,112 @@
     "references": [],
     "hidden": "",
     "last_modified": "2026-11-27"
+  },
+  {
+    "uuid": "C259DE47-5CC9-4EDB-89A6-5FB0A2C76837",
+    "id": "hevia",
+    "mutation_marker": "",
+    "sindarin": "hevia-",
+    "spellings": [],
+    "ipa": "'he.vja",
+    "tengwar": "",
+    "cirth": ".z4lcI",
+    "english": [
+      "pile up",
+      "stack"
+    ],
+    "grammar": [
+      "verb"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "actions",
+    "ids_chapter": "spatial relations",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "khab"
+      ],
+      "primitive": null,
+      "development": [
+        {
+          "form": "kʰabjā",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2753394075"
+        },
+        {
+          "form": "kʰabja",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "883570327"
+        },
+        {
+          "form": "xabja",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1726791627"
+        },
+        {
+          "form": "xavja",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1679623085"
+        },
+        {
+          "form": "xavia",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "3958031275"
+        },
+        {
+          "form": "xevia",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "4287595571"
+        },
+        {
+          "form": "hevia",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=%EA%9D%81abja%3A&off=4YMLLL%2CD4SY8V%2CDGIAQL%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D#rule-DGIAQL"
+    },
+    "cognates": {},
+    "conjugation": {
+      "class": "derived",
+      "irregular": false
+    },
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "to pile up, to stack",
+    "ids_code": "12.213",
+    "conception": "Key-2016-1310-111",
+    "longman": "maybe",
+    "ref": "",
+    "notes": "Very simple neologism using the root for \"heap\", or \"pile\", and a causative suffix. Literally \"pile-make\".",
+    "references": [],
+    "hidden": "Longman has \"pile\"",
+    "last_modified": "2026-12-02"
   },
   {
     "uuid": "EE8AD4D0-44CD-401F-90E7-98E7B28CDA17",
@@ -52845,7 +53260,10 @@
       "quettamorphosis_url": ""
     },
     "cognates": {},
-    "conjugation": null,
+    "conjugation": {
+      "class": "basic",
+      "irregular": false
+    },
     "confidence": null,
     "swadesh100": null,
     "swadesh207": null,
@@ -52858,7 +53276,7 @@
     "notes": "This word has been explained as literally meaning \"back-report\", but I think that's a bad translation because √GWETH means \"to inform of things unknown\", which is redundant, \"to inform\" already implies that the information is new. Therefore a better translation is \"to back-inform\". And that is surprisingly consistent with Old English andswaru \"to against-swear\" and Latin respondere \"back-pledge\". Whether that was on purpose or not, we don't know. The word \"dangweth\" is at the centre of a bit of a confusing series of changes which started with Tolkien writing \"Dangweth Pengoloð\" (\"The Answer of Pengolod\"), then in a note, he referenced to that work by writing the word \"danbeth\", then he wrote it \"dangweth\" in tengwar, then he wrote a \"b\" over the \"gw\", and then wrote another note saying that \"dangweth\" should be retained. Many years later, Hiswelókë Sindarin Dictionary published the word as \"dambeth\". The altered version made its way into other lists and David Salo's book. The confusing bit is that it's expected to occur an assimilation of [n]+[b] to [mb] in the compound. However, Tolkien's recorded spelling seems to be danbeth, and that seems to be a temporary version of \"dangweth\", therefore, this list sticks to the original word \"dangweth\", which is a noun, and a verb (based on gweth-.)",
     "references": [],
     "hidden": "longman has answer, but not word class",
-    "last_modified": "2026-11-30"
+    "last_modified": "2026-12-02"
   },
   {
     "uuid": "B659C50A-4156-455D-8CB8-EBF166FD0516",
@@ -59954,6 +60372,339 @@
     "references": [],
     "hidden": "longman has \"sex\"",
     "last_modified": "2026-11-23"
+  },
+  {
+    "uuid": "2E2079BC-71A6-43F5-9D57-5BB27072CB6C",
+    "id": "ent",
+    "mutation_marker": "",
+    "sindarin": "ent",
+    "spellings": [],
+    "ipa": "ent",
+    "tengwar": "",
+    "cirth": "z@8",
+    "english": [
+      "statue"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "ent",
+      "singular": "",
+      "plural": "int"
+    },
+    "gender": "",
+    "category": "arts",
+    "ids_chapter": "arts",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "em"
+      ],
+      "primitive": null,
+      "development": [
+        {
+          "form": "emtā",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2143444883"
+        },
+        {
+          "form": "entā",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2753394075"
+        },
+        {
+          "form": "enta",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1683955225"
+        },
+        {
+          "form": "entʰa",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "883570327"
+        },
+        {
+          "form": "enθa",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "813787869"
+        },
+        {
+          "form": "enθ",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1531741019"
+        },
+        {
+          "form": "ent",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [
+        {
+          "form": "EM",
+          "gloss": "depict, portray",
+          "type": "root"
+        },
+        {
+          "form": "-tā",
+          "gloss": "single product of an action",
+          "type": "suffix"
+        }
+      ],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=em.ta%3A&off=4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D"
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "",
+    "conception": "",
+    "longman": "false",
+    "ref": "",
+    "notes": "This is a complicated word to explain. There are 4 intertwined concepts that require disambiguation and careful planning. The concepts are \"likeness\", \"portrait\", \"statue\" and \"sculpture\". There is a fundamental difference between the concepts of \"sculpture\" and \"statue\". First, a sculpture is the broad category, but a statue is a sculpture that represents a recognisable figure, normally a person, an animal, a deity, a mythological being, etc. Most European languages have a pair of words equivalent to these two concepts, and most of these words come from Latin statua and sculptura. Latin statua means a figure \"set up\" or \"erect\", limiting the European etymologies to a single metaphor. My next language of interest is Ancient Greek, which seems to contain a plethora of words for types of statues. One of these seemed particularly good because it shares its concept with other languages: εἰκών (eikṓn) \"likeness\", related to ἔοικα (éoika), \"to resemble, be like\"; it could describe a painted portrait, a sculpted likeness or an image more generally. In the eastern languages, a similar concept can be found in Arabic تمثال (timthāl), meaning \"likeness\", which roughly overlaps with Chinese 人像 (rénxiàng) \"human likeness\", Japanese 像 (zō), and Korean 상 (sang), both meaning \"image, likeness\". This seems like a solid enough foundation for a word meaning \"statue\". However, assuming that Eldarin languages had a primitive word for \"likeness\" with a hypothetical semantic narrowing of \"a fashioned likeness, an image\", and a further proposed specialisation for \"statue\", that creates the need of disambiguating that word from \"likeness\" and that word from \"portrait\". So the solution consists of establishing two fundamental neologisms based on the root √EM \"depict, portray\". The primitive of which are ✶emtā and ✶emalē. The former develops the sense of \"statue\", and the later the sense of \"likeness\". Tolkien described the Primitive Elvish suffix ✶-ta/-tā as denoting a \"single product of an action\" (PE17/52), and the suffix ✶-ălē (PE22/138) as an abstract noun suffix. Therefore I've coined ✶emtā meaning the product of \"portrayal\" or \"depiction\", and I propose that it would evolve into \"statue\", and ✶emalē, similarly meaning \"depiction\", which would retain its stronger ties to the root and mean \"likeness\". The modern versions of these words would be ent and eval.",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-02"
+  },
+  {
+    "uuid": "6FD257D4-7678-4C64-A34D-4400F6F3F860",
+    "id": "eval",
+    "mutation_marker": "",
+    "sindarin": "eval",
+    "spellings": [],
+    "ipa": "'e.val",
+    "tengwar": "",
+    "cirth": "z4ca",
+    "english": [
+      "likeness"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "eval",
+      "singular": "",
+      "plural": "evail"
+    },
+    "gender": "",
+    "category": "traits",
+    "ids_chapter": "traits",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "em"
+      ],
+      "primitive": null,
+      "development": [
+        {
+          "form": "emalē",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2753394075"
+        },
+        {
+          "form": "emale",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "813787869"
+        },
+        {
+          "form": "emal",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1951379117"
+        },
+        {
+          "form": "eval",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [
+        {
+          "form": "EM",
+          "gloss": "depict, portray",
+          "type": "root"
+        },
+        {
+          "form": "-ălē",
+          "gloss": "",
+          "type": "abstract noun suffix"
+        }
+      ],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=emale%3A&off=4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D"
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "",
+    "conception": "",
+    "longman": "false",
+    "ref": "",
+    "notes": "This is a complicated word to explain. There are 4 intertwined concepts that require disambiguation and careful planning. The concepts are \"likeness\", \"portrait\", \"statue\" and \"sculpture\". There is a fundamental difference between the concepts of \"sculpture\" and \"statue\". First, a sculpture is the broad category, but a statue is a sculpture that represents a recognisable figure, normally a person, an animal, a deity, a mythological being, etc. Most European languages have a pair of words equivalent to these two concepts, and most of these words come from Latin statua and sculptura. Latin statua means a figure \"set up\" or \"erect\", limiting the European etymologies to a single metaphor. My next language of interest is Ancient Greek, which seems to contain a plethora of words for types of statues. One of these seemed particularly good because it shares its concept with other languages: εἰκών (eikṓn) \"likeness\", related to ἔοικα (éoika), \"to resemble, be like\"; it could describe a painted portrait, a sculpted likeness or an image more generally. In the eastern languages, a similar concept can be found in Arabic تمثال (timthāl), meaning \"likeness\", which roughly overlaps with Chinese 人像 (rénxiàng) \"human likeness\", Japanese 像 (zō), and Korean 상 (sang), both meaning \"image, likeness\". This seems like a solid enough foundation for a word meaning \"statue\". However, assuming that Eldarin languages had a primitive word for \"likeness\" with a hypothetical semantic narrowing of \"a fashioned likeness, an image\", and a further proposed specialisation for \"statue\", that creates the need of disambiguating that word from \"likeness\" and that word from \"portrait\". So the solution consists of establishing two fundamental neologisms based on the root √EM \"depict, portray\". The primitive of which are ✶emtā and ✶emalē. The former develops the sense of \"statue\", and the later the sense of \"likeness\". Tolkien described the Primitive Elvish suffix ✶-ta/-tā as denoting a \"single product of an action\" (PE17/52), and the suffix ✶-ălē (PE22/138) as an abstract noun suffix. Therefore I've coined ✶emtā meaning the product of \"portrayal\" or \"depiction\", and I propose that it would evolve into \"statue\", and ✶emalē, similarly meaning \"depiction\", which would retain its stronger ties to the root and mean \"likeness\". The modern versions of these words would be ent and eval.",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-02"
+  },
+  {
+    "uuid": "C8B64F19-ED88-40D3-AE17-C59BB9919341",
+    "id": "echath",
+    "mutation_marker": "",
+    "sindarin": "echath",
+    "spellings": [],
+    "ipa": "'e.xaθ",
+    "tengwar": "",
+    "cirth": "ztc0",
+    "english": [
+      "sculpture"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "echath",
+      "singular": "",
+      "plural": "echaith"
+    },
+    "gender": "",
+    "category": "arts",
+    "ids_chapter": "arts",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "et",
+        "kat"
+      ],
+      "primitive": null,
+      "development": [
+        {
+          "form": "etkattā",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "700934409"
+        },
+        {
+          "form": "ekkattā",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2753394075"
+        },
+        {
+          "form": "ekkatta",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1683955225"
+        },
+        {
+          "form": "ekkʰattʰa",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "883570327"
+        },
+        {
+          "form": "exxaθθa",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "813787869"
+        },
+        {
+          "form": "exxaθθ",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1206014597"
+        },
+        {
+          "form": "exaθ",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [
+        {
+          "form": "ET",
+          "gloss": "out",
+          "type": "root"
+        },
+        {
+          "form": "KAT",
+          "gloss": "shape",
+          "type": "root"
+        },
+        {
+          "form": "-tā",
+          "gloss": "single product of an action",
+          "type": "suffix"
+        }
+      ],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=et.kat.ta%3A&off=4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D"
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "",
+    "conception": "",
+    "longman": "false",
+    "ref": "",
+    "notes": "Inspired by Latin sculptūra, derived from sculpere \"to carve\", and Finnish veistos, from veistää \"to carve, sculpt\". Both associate sculpture with the process of shaping material rather than depicting a particular subject. This neologism is derived from Primitive Elvish ✶et-kat- \"to shape out, form\", the source of Tolkien's Sindarin echad- \"to form, fashion, make, shape\", with the nominal suffix ✶-tā, denoting a single product of an action (PE17/42, 52). The proposed primitive formation ✶etkattā \"a thing shaped out\" would develop into Sindarin echath through assimilation of tk to kk, subsequent spirantisation of the geminates (kk > ch, tt > th), and loss of the final vowel. The resulting word would originally denote a carved or fashioned object, subsequently specialising as \"sculpture\", a three-dimensional work of art, whether representational or abstract, thus distinguishing it from ent \"statue\", which specifically represents a figure.",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-02"
   },
   {
     "uuid": "91ABE0BB-B695-4E8B-85C4-F0687945A434",
