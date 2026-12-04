@@ -31981,6 +31981,232 @@
     "last_modified": "2026-11-25"
   },
   {
+    "uuid": "0B0A7B97-B7A6-4066-8C8B-2458C57013E4",
+    "id": "lhathlaph",
+    "mutation_marker": "",
+    "sindarin": "lhathlaph",
+    "spellings": [],
+    "ipa": "'l̥aθ.laf",
+    "tengwar": "",
+    "cirth": "sc0ac1.",
+    "english": [
+      "earlobe"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "lhathlaph",
+      "singular": "",
+      "plural": "lhethlaiph"
+    },
+    "gender": "",
+    "category": "body",
+    "ids_chapter": "the body",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "slas",
+        "lap"
+      ],
+      "primitive": null,
+      "development": [
+        {
+          "form": "slaslappā",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2753394075"
+        },
+        {
+          "form": "slaslappa",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "3923357111"
+        },
+        {
+          "form": "l̥aslappa",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1683955225"
+        },
+        {
+          "form": "l̥aslappʰa",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "883570327"
+        },
+        {
+          "form": "l̥aslaɸɸa",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "890563133"
+        },
+        {
+          "form": "l̥aslaffa",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "813787869"
+        },
+        {
+          "form": "l̥aslaff",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "3736793827"
+        },
+        {
+          "form": "l̥aθlaff",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=slas.lappa%3A&off=4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D#rule-1PSSGKJ"
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "4.221",
+    "conception": "Key-2016-1310-692",
+    "longman": "false",
+    "ref": "",
+    "notes": "Inspired by Old English ēarlæppa and German Ohrläppchen, both literally meaning \"ear-lappet\", referring to the soft, fleshy flap at the bottom of the ear. The proposed Primitive Elvish compound slas·lappā combines Tolkien's √SLAS \"ear\" (PE17/62, 77) with √LAP \"fold, bend\" (VT47/35), whose early derivatives include Gnomish laf and Qenya lappa, meaning \"loose end, hem of a robe\" (GL/52). Its proposed Sindarin lhathlaph preserves an ancient descriptive metaphor for an anatomical feature, rather than relying on a newly formed Sindarin compound. Its constituent sound changes have documented parallels.",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-04"
+  },
+  {
+    "uuid": "C92F15E6-FF46-458E-B040-21DFEFF47B95",
+    "id": "lhethlig",
+    "mutation_marker": "",
+    "sindarin": "lhethlig",
+    "spellings": [],
+    "ipa": "'l̥eθ.lig",
+    "tengwar": "",
+    "cirth": "sz0alr",
+    "english": [
+      "earwax"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "body",
+    "ids_chapter": "the body",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "slas",
+        "lik"
+      ],
+      "primitive": null,
+      "development": [
+        {
+          "form": "slaslīkō",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2753394075"
+        },
+        {
+          "form": "slaslīko",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "3923357111"
+        },
+        {
+          "form": "l̥aslīko",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "3958031275"
+        },
+        {
+          "form": "l̥eslīko",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "813787869"
+        },
+        {
+          "form": "l̥eslīk",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2240258959"
+        },
+        {
+          "form": "l̥eslīg",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "302560565"
+        },
+        {
+          "form": "l̥eslig",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "3736793827"
+        },
+        {
+          "form": "l̥eθlig",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=slas.li%3Ako%3A&off=4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D#rule-1PSSGKJ"
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "4.222",
+    "conception": "Key-2016-1310-691",
+    "longman": "false",
+    "ref": "",
+    "notes": "Inspired by the widespread association of earwax with waxy or greasy substances, as reflected in English earwax, German Ohrenschmalz (\"ear-grease\"), and Finnish korvavaha (\"ear-wax\"). The proposed Primitive Elvish compound slaslīkō combines Tolkien's √SLAS \"ear\" (PE17/62) with reconstructed līkō \"wax\", inferred from Quenya líco \"wax\" (MC/223), whose Neo-Sindarin cognate lîg was proposed by Paul Strack.",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-04"
+  },
+  {
     "uuid": "3C139228-043D-40FF-9114-F7F34FBC6670",
     "id": "irth",
     "mutation_marker": "",
@@ -34423,6 +34649,89 @@
     "references": [],
     "hidden": "longman has pot and pan",
     "last_modified": "2026-11-25"
+  },
+  {
+    "uuid": "CE60D575-9CC0-4DD7-9782-27B2B0F2DA13",
+    "id": "nenwelf",
+    "mutation_marker": "",
+    "sindarin": "nenwelf",
+    "spellings": [],
+    "ipa": "'nen.wilv",
+    "tengwar": "",
+    "cirth": "@zEza3",
+    "english": [
+      "kettle"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "nenwelf",
+      "singular": "",
+      "plural": "nenwilf"
+    },
+    "gender": "",
+    "category": "thing",
+    "ids_chapter": "food and drink",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "nen",
+        "wel"
+      ],
+      "primitive": null,
+      "development": [
+        {
+          "form": "nenwelmā",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2753394075"
+        },
+        {
+          "form": "nenwelma",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "813787869"
+        },
+        {
+          "form": "nenwelm",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1951379117"
+        },
+        {
+          "form": "nenwelv",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=nenwelma%3A&off=4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D#rule-19JASGR"
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "5.270",
+    "conception": "Key-2016-1310-554",
+    "longman": "false",
+    "ref": "",
+    "notes": "Neologism inspired by French bouilloire, Spanish hervidor, and Finnish vedenkeitin, which name the vessel after its function of boiling, the latter explicitly meaning \"water-boiling apparatus\". The proposed Primitive Elvish compound nenwelmā combines √NEN \"water\" with reconstructed √WEL \"boil, bubble\", based on Tolkien's Gnomish gwel- (GL/44), and the instrumental suffix -mā, modelled on yulmā \"drinking vessel\", Sindarin ylf (WJ/416). The resulting nenwelf would originally mean \"water-boiling instrument\", subsequently specialising as \"kettle\", independently of its material or heating method.",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-04"
   },
   {
     "uuid": "CE5D50E2-B46D-451F-8E1A-04275DC4C6C0",
