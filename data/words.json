@@ -12919,8 +12919,8 @@
     "swadesh207": 98,
     "leipzig_jakarta": 79,
     "definition": "",
-    "ids_code": "",
-    "conception": "",
+    "ids_code": "10.380",
+    "conception": "Key-2016-1310-233",
     "longman": "true",
     "ref": "",
     "notes": "",
@@ -12929,7 +12929,7 @@
       "LT1A/Súlimo"
     ],
     "hidden": "",
-    "last_modified": "2026-11-27"
+    "last_modified": "2026-12-04"
   },
   {
     "uuid": "A6AFA88C-8E03-4E26-A7C3-5FFCDC2C56CB",
@@ -36227,6 +36227,57 @@
     "last_modified": "2026-11-27"
   },
   {
+    "uuid": "D8E09BD3-C58B-416A-9488-D0CCAB49FC1B",
+    "id": "eglin",
+    "mutation_marker": "",
+    "sindarin": "eglin",
+    "spellings": [],
+    "ipa": "'e.glin",
+    "tengwar": "",
+    "cirth": "zral@",
+    "english": [
+      "needle"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "tools",
+    "ids_chapter": "clothing and grooming",
+    "type": "restored",
+    "source": "Gnomish",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "2707654923",
+    "etymology": {
+      "root_refs": [
+        "ek"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "6.360",
+    "conception": "Key-2016-1310-477",
+    "longman": "true",
+    "ref": "",
+    "notes": "",
+    "references": [
+      "GL/31-32"
+    ],
+    "hidden": "",
+    "last_modified": "2026-12-04"
+  },
+  {
     "uuid": "CFB3339E-CFCF-4384-9BB6-7E3E72102FF6",
     "id": "bar-verb",
     "mutation_marker": "mb-",
@@ -38751,6 +38802,97 @@
     "last_modified": "2026-08-14"
   },
   {
+    "uuid": "99453F51-1F07-48DA-9DAF-2DBB2C442E09",
+    "id": "cevrest",
+    "mutation_marker": "",
+    "sindarin": "cevrest",
+    "spellings": [],
+    "ipa": "'ke.vrest",
+    "tengwar": "",
+    "cirth": "ez4Rzf8",
+    "english": [
+      "furrow"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "cevrest",
+      "singular": "",
+      "plural": "cevrist"
+    },
+    "gender": "",
+    "category": "thing",
+    "ids_chapter": "agriculture and vegetation",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "kem",
+        "ris"
+      ],
+      "primitive": null,
+      "development": [
+        {
+          "form": "kemerista",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1593810649"
+        },
+        {
+          "form": "kemeresta",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "813787869"
+        },
+        {
+          "form": "kemerest",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2749565259"
+        },
+        {
+          "form": "kemrest",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1951379117"
+        },
+        {
+          "form": "kevrest",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=keme.rista&off=PE%2C4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D#rule-1A7WZRV"
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "8.212",
+    "conception": "Key-2016-1310-385",
+    "longman": "false",
+    "ref": "",
+    "notes": "Neologism inspired by the widespread conception of a furrow as a cut or incision in the earth. Some languages emphasise the action of ploughing, while others preserve an inherited word specifically for the resulting feature. Old English furh and German Furche are associated with an Indo-European root meaning \"dig, tear out\"; Latin sulcus and Ancient Greek ὁλκός (holkós) have been connected with an Indo-European root meaning \"pull, drag\". French sillon has been associated with cutting or ploughing. These examples illustrate how a furrow may be named after the action of cutting, digging or drawing a plough through the ground, making the proposed Elvish compound \"earth-cut\" a plausible descriptive formation. The proposed ancient compound ✶kemerista combines Tolkien's keme \"earth\" (PE21/80) with √RIS \"cut, cleave\", yielding the literal meaning \"earth-cut\". This reconstruction follows Tolkien's derivation of Eglarest from ✶eklarista (WJ/365), which presents an apparent anomaly: the short final -a survives long enough to trigger a-affection, despite the earlier Primitive Elvish loss of short final vowels. To reconcile this, kemerista is assumed to have been formed or renewed in Ancient Telerin after Primitive Elvish apocope but before Sindarin a-affection, preserving the short -a without requiring an original long -ā. The resulting cevrest would have specialised from \"cut in the earth\" to the agricultural sense \"furrow\".",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-04"
+  },
+  {
     "uuid": "D34B5196-0CED-4969-B01E-04CA70A2A743",
     "id": "samp",
     "mutation_marker": "",
@@ -40754,6 +40896,68 @@
     "references": [],
     "hidden": "",
     "last_modified": "2026-11-25"
+  },
+  {
+    "uuid": "7E2E0EAA-EC64-425A-AD5A-B717C9D01C5B",
+    "id": "tharchathol",
+    "mutation_marker": "",
+    "sindarin": "tharchathol",
+    "spellings": [],
+    "ipa": "'θar.xa.θol",
+    "tengwar": "",
+    "cirth": "0cRtc0ba",
+    "english": [
+      "adze"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "tharchathol",
+      "singular": "",
+      "plural": "therchethyl"
+    },
+    "gender": "",
+    "category": "tool",
+    "ids_chapter": "basic actions and technology",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [],
+      "primitive": null,
+      "development": [],
+      "elements": [
+        {
+          "form": "thar-",
+          "gloss": "across",
+          "type": "prefix"
+        },
+        {
+          "form": "hathol",
+          "gloss": "axe",
+          "type": "noun"
+        }
+      ],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "9.251",
+    "conception": "Key-2016-1310-309",
+    "longman": "false",
+    "ref": "",
+    "notes": "This is a late Sindarin compound of thar \"across, athwart\" (PE17/34) and Tolkien's attested hathol \"axe\" (WJ/234), literally \"cross-axe\". The construction describes the defining characteristic of an adze: its cutting edge is mounted transversely to the handle, unlike that of an ordinary axe. Its closest real-world equivalent is German Querbeil, likewise meaning \"cross-axe\", also called Dechsel. The chosen Sindarin construction favours the distinctive orientation of the blade over a generic reference to cutting or carving, avoiding confusion with chisels, gouges and other tools. Being a late compound of existing Sindarin elements, tharchathol also avoids the uncertainties surrounding the primitive etymology of hathol.",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-04"
   },
   {
     "uuid": "6AD1AAE0-2499-4459-B5E6-94C1B0F59F92",
@@ -45145,6 +45349,62 @@
     "last_modified": "2026-12-02"
   },
   {
+    "uuid": "5B6D0CF9-514C-4951-B4E5-A2CB9D570C7C",
+    "id": "ianna",
+    "mutation_marker": "",
+    "sindarin": "ianna-",
+    "spellings": [],
+    "ipa": "'ja.na",
+    "tengwar": "",
+    "cirth": "$c@@cI",
+    "english": [
+      "join",
+      "unite",
+      "connect"
+    ],
+    "grammar": [
+      "verb"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "actions",
+    "ids_chapter": "spatial relations",
+    "type": "reconstructed",
+    "source": "Gnomish",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "2542177465",
+    "etymology": {
+      "root_refs": [
+        "yan"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": {
+      "class": "derived",
+      "irregular": false
+    },
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "to join, unite, connect",
+    "ids_code": "12.220",
+    "conception": "Key-2016-1310-110",
+    "longman": "true",
+    "ref": "",
+    "notes": "",
+    "references": [
+      "GL/36"
+    ],
+    "hidden": "Longman has both \"join\" and \"unite\"",
+    "last_modified": "2026-12-04"
+  },
+  {
     "uuid": "EE8AD4D0-44CD-401F-90E7-98E7B28CDA17",
     "id": "dolla",
     "mutation_marker": "",
@@ -48151,6 +48411,121 @@
     ],
     "hidden": "",
     "last_modified": "2026-10-23"
+  },
+  {
+    "uuid": "174BEBF1-2558-4ED4-A2D8-DCDDECF7EC7E",
+    "id": "telf",
+    "mutation_marker": "",
+    "sindarin": "telf",
+    "spellings": [],
+    "ipa": "telf",
+    "tengwar": "",
+    "cirth": "8za3",
+    "english": [
+      "end (of time)"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "time",
+    "ids_chapter": "time",
+    "type": "neologism",
+    "source": "Elaran",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "2491273139",
+    "etymology": {
+      "root_refs": [
+        "tel"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {
+      "quenya": "telmä"
+    },
+    "conjugation": null,
+    "confidence": 5,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "14.260",
+    "conception": "Key-2016-1310-6",
+    "longman": "maybe",
+    "ref": "",
+    "notes": "",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-04"
+  },
+  {
+    "uuid": "6F8EE94C-ED7A-4EB3-ABF9-39C79D028BC1",
+    "id": "medui",
+    "mutation_marker": "",
+    "sindarin": "medui",
+    "spellings": [],
+    "ipa": "'me.duj",
+    "tengwar": "",
+    "cirth": "6z9Sl",
+    "english": [
+      "final",
+      "last"
+    ],
+    "grammar": [
+      "adjective"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "coordination",
+    "ids_chapter": "time",
+    "type": "attested",
+    "source": "Tolkien",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "3353828115",
+    "etymology": {
+      "root_refs": [
+        "met"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [
+        {
+          "form": "met",
+          "gloss": "end, finality",
+          "type": "root"
+        },
+        {
+          "form": "-ui",
+          "gloss": "",
+          "type": "adjective suffix"
+        }
+      ],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "final, finishing, concluding, last",
+    "ids_code": "",
+    "conception": "",
+    "longman": "",
+    "ref": "",
+    "notes": "",
+    "references": [
+      "LotR/209",
+      "PE17/16"
+    ],
+    "hidden": "",
+    "last_modified": "2026-12-04"
   },
   {
     "uuid": "67674670-DF11-4C90-A5A2-DD2B65FE6CCE",
