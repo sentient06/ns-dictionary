@@ -26470,6 +26470,108 @@
     "last_modified": "2026-11-27"
   },
   {
+    "uuid": "DBDC0E71-F429-4BC9-8EBE-61795152736A",
+    "id": "hub",
+    "mutation_marker": "",
+    "sindarin": "hûb",
+    "spellings": [],
+    "ipa": "huːb",
+    "tengwar": "",
+    "cirth": ".D2",
+    "english": [
+      "bay"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "hûb",
+      "singular": "",
+      "plural": "huib"
+    },
+    "gender": "",
+    "category": "geography",
+    "ids_chapter": "the physical world",
+    "type": "restored",
+    "source": "Noldorin",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "2664988115",
+    "etymology": {
+      "root_refs": [
+        "khop"
+      ],
+      "primitive": null,
+      "development": [
+        {
+          "form": "kʰōpa",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2794740763"
+        },
+        {
+          "form": "kʰōp",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "883570327"
+        },
+        {
+          "form": "xōp",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "3889365613"
+        },
+        {
+          "form": "xūp",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "4287595571"
+        },
+        {
+          "form": "hūp",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2240258959"
+        },
+        {
+          "form": "hūb",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=%EA%9D%81o%3Apa&off=4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D"
+    },
+    "cognates": {
+      "quenya": "hópa"
+    },
+    "conjugation": null,
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "1.340",
+    "conception": "Key-2016-1310-944",
+    "longman": "false",
+    "ref": "",
+    "notes": "",
+    "references": [
+      "Ety/KHOP"
+    ],
+    "hidden": "",
+    "last_modified": "2026-12-05"
+  },
+  {
     "uuid": "BF24F2EC-4AA0-4569-8D7F-1C74A67E28FB",
     "id": "taw",
     "mutation_marker": "",
@@ -30054,6 +30156,64 @@
     "references": [],
     "hidden": "",
     "last_modified": "2026-12-02"
+  },
+  {
+    "uuid": "759851C4-BBE5-4ABE-A210-319D53DBB36F",
+    "id": "porog",
+    "mutation_marker": "",
+    "sindarin": "porog",
+    "spellings": [],
+    "ipa": "'po.rog",
+    "tengwar": "",
+    "cirth": "1bRbr",
+    "english": [
+      "fowl",
+      "chicken"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "porog",
+      "singular": "",
+      "plural": "peryg"
+    },
+    "gender": "",
+    "category": "animals",
+    "ids_chapter": "animals",
+    "type": "restored",
+    "source": "Gnomish",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "1452704003",
+    "etymology": {
+      "root_refs": [
+        "porok"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {
+      "quenya": "porocë"
+    },
+    "conjugation": null,
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "fowl, chicken",
+    "ids_code": "3.500",
+    "conception": "Key-2016-1310-792",
+    "longman": "false",
+    "ref": "",
+    "notes": "",
+    "references": [
+      "GL/64"
+    ],
+    "hidden": "",
+    "last_modified": "2026-12-05"
   },
   {
     "uuid": "254FD266-7C83-4945-BA24-8DA721466AC1",
