@@ -32584,6 +32584,121 @@
     "last_modified": "2026-10-24"
   },
   {
+    "uuid": "2E10C3BC-0642-44EE-A2C9-7F078A1B0233",
+    "id": "nelechraw",
+    "mutation_marker": "",
+    "sindarin": "nelechraw",
+    "spellings": [],
+    "ipa": "ne.le.'xraw",
+    "tengwar": "",
+    "cirth": "@zaztRcF",
+    "english": [
+      "gum"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "nelechraw",
+      "singular": "",
+      "plural": "nelechrod"
+    },
+    "gender": "",
+    "category": "body",
+    "ids_chapter": "the body",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "nelek",
+        "sraw"
+      ],
+      "primitive": null,
+      "development": [
+        {
+          "form": "neleksrāw",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2641132585"
+        },
+        {
+          "form": "neleksrāu",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2858643115"
+        },
+        {
+          "form": "neleksrǭu",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1516403107"
+        },
+        {
+          "form": "nelexxrǭu",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2740073851"
+        },
+        {
+          "form": "nelexxrǭo",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "558704171"
+        },
+        {
+          "form": "nelexxrauo",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "813787869"
+        },
+        {
+          "form": "nelexxrau",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1206014597"
+        },
+        {
+          "form": "nelexrau",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=nelek.sra%3Aw&off=4YMLLL%2C9DPJC5%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D#rule-9DPJC5"
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "gum, gingival tissue",
+    "ids_code": "4.271",
+    "conception": "Key-2016-1310-683",
+    "longman": "false",
+    "ref": "",
+    "notes": "Word inspired by the \"tooth-flesh\" construction found in German Zahnfleisch, Finnish hammasliha and Japanese shiniku (歯肉). It derives from ✶neleksrāwe, combining √NELEK \"tooth\" and √SRAW \"flesh\". Its proposed development involves the simplification of medial -ksr- to -chr- and the evolution of -āwe to -aw. The fossilised dual nelechrod, \"the upper and lower gums together\", is proposed from the same stem with the ancient dual suffix -ata, attached at a later historical stage to avoid the early loss of final -t. Its development assumes the occasional contraction -awa- to -au-, followed by the reduction of unstressed au to o, preserving the dual ending -ad. The resulting pair distinguishes gum tissue generally from the two gingival structures considered together.",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-07"
+  },
+  {
     "uuid": "9B1D8D9F-3C26-4428-AEBE-FF000B6B473C",
     "id": "molnel",
     "mutation_marker": "",
