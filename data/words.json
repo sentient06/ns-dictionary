@@ -31411,6 +31411,99 @@
     "last_modified": "2026-11-05"
   },
   {
+    "uuid": "F47B69C6-999A-4637-8539-AB8609C78013",
+    "id": "thir",
+    "mutation_marker": "",
+    "sindarin": "thîr",
+    "spellings": [],
+    "ipa": "θiːr",
+    "tengwar": "",
+    "cirth": "0llR",
+    "english": [
+      "face"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "body",
+    "ids_chapter": "the body",
+    "type": "attested",
+    "source": "Tolkien",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "4076749719",
+    "etymology": {
+      "root_refs": [
+        "stir"
+      ],
+      "primitive": {
+        "form": "stīrē",
+        "eldamo_id": "2571043701"
+      },
+      "development": [
+        {
+          "form": "stīrē",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2753394075"
+        },
+        {
+          "form": "stīre",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "798037075"
+        },
+        {
+          "form": "sθīre",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "3841187313"
+        },
+        {
+          "form": "θīre",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "813787869"
+        },
+        {
+          "form": "θīr",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/?s=&i=sti%3Are%3A&off=PE%2C4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D"
+    },
+    "cognates": {
+      "quenya": "-stir"
+    },
+    "conjugation": null,
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "4.204",
+    "conception": "Key-2016-1310-703",
+    "longman": "true",
+    "ref": "",
+    "notes": "",
+    "references": [
+      "VT41/10"
+    ],
+    "hidden": "",
+    "last_modified": "2026-10-20"
+  },
+  {
     "uuid": "22E51F84-727C-4910-9909-9EF0AD885B93",
     "id": "nif",
     "mutation_marker": "",
@@ -32766,97 +32859,95 @@
     "last_modified": "2026-10-24"
   },
   {
-    "uuid": "F47B69C6-999A-4637-8539-AB8609C78013",
-    "id": "thir",
+    "uuid": "EDADD7E5-7B88-46F4-B79F-14F22EF1D68C",
+    "id": "telach",
     "mutation_marker": "",
-    "sindarin": "thîr",
+    "sindarin": "telach",
     "spellings": [],
-    "ipa": "θiːr",
-    "tengwar": "",
-    "cirth": "0llR",
+    "ipa": "'te.lax",
+    "tengwar": "",
+    "cirth": "8zact",
     "english": [
-      "face"
+      "nape"
     ],
     "grammar": [
       "noun"
     ],
-    "inflection": null,
+    "inflection": {
+      "base": "telach",
+      "singular": "",
+      "plural": "telaich"
+    },
     "gender": "",
     "category": "body",
     "ids_chapter": "the body",
-    "type": "attested",
-    "source": "Tolkien",
+    "type": "neologism",
+    "source": "Celephinnel",
     "status": "",
     "noldorin_form": "",
-    "eldamo_id": "4076749719",
+    "eldamo_id": "",
     "etymology": {
       "root_refs": [
-        "stir"
+        "teles",
+        "akas"
       ],
-      "primitive": {
-        "form": "stīrē",
-        "eldamo_id": "2571043701"
-      },
+      "primitive": null,
       "development": [
         {
-          "form": "stīrē",
+          "form": "teleakse",
           "eldamo_id": ""
         },
         {
           "rule": ">",
-          "eldamo_id": "2753394075"
+          "eldamo_id": "2794740763"
         },
         {
-          "form": "stīre",
+          "form": "teleaks",
           "eldamo_id": ""
         },
         {
           "rule": ">",
-          "eldamo_id": "798037075"
+          "eldamo_id": "1516403107"
         },
         {
-          "form": "sθīre",
+          "form": "teleaxx",
           "eldamo_id": ""
         },
         {
           "rule": ">",
-          "eldamo_id": "3841187313"
+          "eldamo_id": "2749565259"
         },
         {
-          "form": "θīre",
+          "form": "telaxx",
           "eldamo_id": ""
         },
         {
           "rule": ">",
-          "eldamo_id": "813787869"
+          "eldamo_id": "1206014597"
         },
         {
-          "form": "θīr",
+          "form": "telax",
           "eldamo_id": ""
         }
       ],
       "elements": [],
-      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/?s=&i=sti%3Are%3A&off=PE%2C4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D"
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=tele.akse&off=4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D"
     },
-    "cognates": {
-      "quenya": "-stir"
-    },
+    "cognates": {},
     "conjugation": null,
-    "confidence": null,
+    "confidence": 0,
     "swadesh100": null,
     "swadesh207": null,
     "leipzig_jakarta": null,
-    "definition": "",
-    "ids_code": "4.204",
-    "conception": "Key-2016-1310-703",
-    "longman": "true",
+    "definition": "nape of neck",
+    "ids_code": "4.280",
+    "conception": "Key-2016-1310-679",
+    "longman": "false",
     "ref": "",
-    "notes": "",
-    "references": [
-      "VT41/10"
-    ],
+    "notes": "Word inspired by the anatomical construction \"rear-neck\", found in Mandarin Chinese hòujǐng (后颈) and comparable to Russian затылок (zatylok), referring to the rear of the head. It derives from proposed primitive ✶telakse, combining a shortened stem ✶tel- associated with √TELES \"hindmost, rear\" (Ety/TELES) and ✶akse \"neck\", related to Sindarin ach, specifically denoting the upper vertebral neck (PE17/92). The shortened combining stem ✶tel- is conjectural, but avoids assuming an unsupported syncope in the fuller formation ✶tele-akse.",
+    "references": [],
     "hidden": "",
-    "last_modified": "2026-10-20"
+    "last_modified": "2026-12-08"
   },
   {
     "uuid": "92FA57BF-78AD-4A86-9272-6A163918D789",
