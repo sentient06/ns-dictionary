@@ -35459,7 +35459,7 @@
     },
     "cognates": {},
     "conjugation": null,
-    "confidence": 3,
+    "confidence": 0,
     "swadesh100": null,
     "swadesh207": null,
     "leipzig_jakarta": null,
@@ -45403,6 +45403,7 @@
     "tengwar": "",
     "cirth": "@S",
     "english": [
+      "below",
       "under"
     ],
     "grammar": [
@@ -45432,7 +45433,7 @@
     "swadesh100": null,
     "swadesh207": null,
     "leipzig_jakarta": null,
-    "definition": "",
+    "definition": "below, under",
     "ids_code": "12.70",
     "conception": "Key-2016-1310-122",
     "longman": "true",
@@ -45443,7 +45444,7 @@
       "UTI/Emyn-nu-Fuin"
     ],
     "hidden": "",
-    "last_modified": "2026-08-07"
+    "last_modified": "2026-12-08"
   },
   {
     "uuid": "12441A2B-65DD-4919-B5B8-068098E1156A",
@@ -62729,5 +62730,220 @@
     "references": [],
     "hidden": "",
     "last_modified": "2026-11-29"
+  },
+  {
+    "uuid": "080C2B90-BC9B-427A-941A-CDBB0CA5DBBF",
+    "id": "belia",
+    "mutation_marker": "",
+    "sindarin": "belia-",
+    "spellings": [],
+    "ipa": "'be.lja",
+    "tengwar": "",
+    "cirth": "2zalcI",
+    "english": [
+      "strengthen"
+    ],
+    "grammar": [
+      "verb"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "effects",
+    "ids_chapter": "effects",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "bel"
+      ],
+      "primitive": null,
+      "development": [
+        {
+          "form": "beljā",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2753394075"
+        },
+        {
+          "form": "belja",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1679623085"
+        },
+        {
+          "form": "belia",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=bel.ja%3A&off=4YMLLL%2CD4SY8V%2CDGIAQL%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2CW9STRH%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D#rule-DGIAQL"
+    },
+    "cognates": {},
+    "conjugation": {
+      "class": "derived",
+      "irregular": false
+    },
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "to strengthen, (lit.) make strong",
+    "ids_code": "",
+    "conception": "",
+    "longman": "false",
+    "ref": "",
+    "notes": "Simple compound made from √BEL \"strong\" and a causative suffix.",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-08"
+  },
+  {
+    "uuid": "8E73B885-DEAF-4A97-853D-9DC4216822DC",
+    "id": "ethan",
+    "mutation_marker": "",
+    "sindarin": "ethan",
+    "spellings": [],
+    "ipa": "eθan",
+    "tengwar": "",
+    "cirth": "z0c@",
+    "english": [
+      "therefore",
+      "consequently",
+      "and so"
+    ],
+    "grammar": [
+      "adverb"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "coordination",
+    "ids_chapter": "coordination",
+    "type": "neologism",
+    "source": "Elaran",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [],
+      "primitive": null,
+      "development": [
+        {
+          "form": "etsana",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2794740763"
+        },
+        {
+          "form": "etsan",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1516403107"
+        },
+        {
+          "form": "eθθan",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1206014597"
+        },
+        {
+          "form": "eθan",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=et.sana&off=4YMLLL%2CD4SY8V%2CDGIAQL%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2CW9STRH%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D#rule-DGIAQL"
+    },
+    "cognates": {
+      "quenya": "etta"
+    },
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "therefore, consequently, and so",
+    "ids_code": "",
+    "conception": "",
+    "longman": "true",
+    "ref": "https://discord.com/channels/397489292185960468/402163478191931403/1345039533607096390",
+    "notes": "Neologism debated by Elaran, Gilruin and Ellanto in the Vinyë Lambengolmor server. I am not sure of the full phonetic development, but my proposed derivation is *et.sana → ethan, literally \"out of what was just mentioned\", coming from Tolkien's primitive ✶et \"out of\" and ✶san- \"that\". Quenya sana specifically refers to something already mentioned. The sound pattern has a close parallel in ✶etsiri → ethir \"river-mouth, outflow\", where ts becomes th and the final vowel drops. The early compound is my reconstruction. Ellanto's text \"Ceraib Serthir\" from 2023 supplies the usage. This word is not on Eldamo at the time of publication of this note.",
+    "references": [],
+    "hidden": "longman has \"therefore\"",
+    "last_modified": "2026-12-08"
+  },
+  {
+    "uuid": "04925B21-5A43-4D42-9053-B7D90106E67C",
+    "id": "amen",
+    "mutation_marker": "",
+    "sindarin": "amen-",
+    "spellings": [],
+    "ipa": "'a.men",
+    "tengwar": "",
+    "cirth": "c6z@I",
+    "english": [
+      "ascend",
+      "go up"
+    ],
+    "grammar": [
+      "verb"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "direction",
+    "ids_chapter": "direction",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [],
+      "primitive": null,
+      "development": [],
+      "elements": [
+        {
+          "form": "AM",
+          "gloss": "up",
+          "type": "root"
+        },
+        {
+          "form": "MEN",
+          "gloss": "to go",
+          "type": "root"
+        }
+      ],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": {
+      "class": "basic",
+      "irregular": false
+    },
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "to ascend, to go up",
+    "ids_code": "",
+    "conception": "",
+    "longman": "false",
+    "ref": "",
+    "notes": "Simple verb meaning \"up go\". There are many similar verbs that can provide a reference for conjugation.",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-08"
   }
 ]
