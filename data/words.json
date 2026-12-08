@@ -35327,6 +35327,153 @@
     "last_modified": "2026-11-27"
   },
   {
+    "uuid": "066B7E0E-B8E2-4CEC-B9A1-4B1448508E63",
+    "id": "mangalph",
+    "mutation_marker": "",
+    "sindarin": "mangalph",
+    "spellings": [],
+    "ipa": "'maŋ.galf",
+    "tengwar": "",
+    "cirth": "6cdca3",
+    "english": [
+      "dish"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "mangalph",
+      "singular": "",
+      "plural": "mengelph"
+    },
+    "gender": "",
+    "category": "thing",
+    "ids_chapter": "food and drink",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "mat",
+        "kalpa"
+      ],
+      "primitive": null,
+      "development": [
+        {
+          "form": "matnakalpa",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2794740763"
+        },
+        {
+          "form": "matnakalp",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "3463937975"
+        },
+        {
+          "form": "madnakalp",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1683955225"
+        },
+        {
+          "form": "madnakalpʰ",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "883570327"
+        },
+        {
+          "form": "madnakalɸ",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2615312913"
+        },
+        {
+          "form": "mannakalɸ",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "890563133"
+        },
+        {
+          "form": "mannakalf",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2240258959"
+        },
+        {
+          "form": "mannagalf",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2749565259"
+        },
+        {
+          "form": "manngalf",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "3868328117"
+        },
+        {
+          "form": "maŋgalf",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": ""
+        },
+        {
+          "form": "mangalf",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": ""
+        },
+        {
+          "form": "maŋgalf",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 3,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "5.310",
+    "conception": "Key-2016-1310-551",
+    "longman": "true",
+    "ref": "",
+    "notes": "Most words for \"dish\" tend to describe the shape of large serving plates, or the size of them. Some languages have very conservative words for dish. European languages have a lot of overlap between words for \"dish\" and \"plate\". To avoid ambiguity and add some level of precision to the neologism, I've looked into Hawaiian. Mangalph means literally \"food vessel\" and follows the model of Hawaiian ipu 'ai, a vessel for holding food. The proposed ancient compound *matnakalpa combines matna \"food\" with kalpa in its early sense \"vessel\". The literal \"food-vessel\" came to mean the dish from which food is served at table, whether a platter or a deep bowl. The main phonetic assumption is that nn met the g of the second element after the intervening vowel dropped, giving medial ng /ŋɡ/. There is a Neo-Quenya word venë, based on an early Quenya temporary conception about plates, but I am not satisfied with it, as the root has changed meanings and there's an old sense of \"ship\" and a neighbouring word related to virginity, which I think justifies a brand new concept for \"dish\". So I did not use this Neo-Quenya counterpart and I would make a new word for Quenya as well.",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-08"
+  },
+  {
     "uuid": "519283EA-EBD1-49B1-AA5F-95BBFE3FC8B3",
     "id": "mol",
     "mutation_marker": "",
@@ -36753,6 +36900,88 @@
     ],
     "hidden": "",
     "last_modified": "2026-12-04"
+  },
+  {
+    "uuid": "5D9AB0D1-F999-454A-91CC-CF5AEDBB9DA5",
+    "id": "terf",
+    "mutation_marker": "",
+    "sindarin": "terf",
+    "spellings": [],
+    "ipa": "terf",
+    "tengwar": "",
+    "cirth": "8zR3",
+    "english": [
+      "awl"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "terf",
+      "singular": "",
+      "plural": "tirf"
+    },
+    "gender": "",
+    "category": "tools",
+    "ids_chapter": "clothing and grooming",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "ter"
+      ],
+      "primitive": null,
+      "development": [
+        {
+          "form": "termā",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2753394075"
+        },
+        {
+          "form": "terma",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "813787869"
+        },
+        {
+          "form": "term",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1951379117"
+        },
+        {
+          "form": "terv",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=ter.ma%3A&off=4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D"
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "6.370",
+    "conception": "Key-2016-1310-478",
+    "longman": "false",
+    "ref": "",
+    "notes": "Based on Old English æl \"awl, piercer\". Formed by √TER and the suffix ✶-mā, meaning literally \"piercer\".",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-08"
   },
   {
     "uuid": "CFB3339E-CFCF-4384-9BB6-7E3E72102FF6",
@@ -39481,6 +39710,129 @@
     "last_modified": "2026-08-14"
   },
   {
+    "uuid": "A0F24F24-7D16-4CCF-8C61-0467FDEE363D",
+    "id": "cemanc",
+    "mutation_marker": "",
+    "sindarin": "cemanc",
+    "spellings": [],
+    "ipa": "'ke.mank",
+    "tengwar": "",
+    "cirth": "ez6cue",
+    "english": [
+      "hoe"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "cemanc",
+      "singular": "",
+      "plural": "cemenc"
+    },
+    "gender": "",
+    "category": "tool",
+    "ids_chapter": "agriculture and vegetation",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "kem",
+        "mak"
+      ],
+      "primitive": null,
+      "development": [
+        {
+          "form": "kemmakmā",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "3160359587"
+        },
+        {
+          "form": "kemmamkā",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2143444883"
+        },
+        {
+          "form": "kemmaŋkā",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2753394075"
+        },
+        {
+          "form": "kemmaŋka",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1683955225"
+        },
+        {
+          "form": "kemmaŋkʰa",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "883570327"
+        },
+        {
+          "form": "kemmaŋxa",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "813787869"
+        },
+        {
+          "form": "kemmaŋx",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1531741019"
+        },
+        {
+          "form": "kemmaŋk",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "3282356701"
+        },
+        {
+          "form": "kemaŋk",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=kem.mak.ma%3A&off=4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2CW9STRH%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D"
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "8.250",
+    "conception": "Key-2016-1310-382",
+    "longman": "false",
+    "ref": "",
+    "notes": "Cemanc \"hoe\" literally means \"earth-hewer\". English hoe and French houe belong to a Germanic family associated with hewing, while German Hacke comes from hacken \"to chop\". The proposed Eldarin *kemmakmā combines √KEM \"earth, soil\", √MAK \"hew with a sharp edge\" and the instrumental suffix -mā. The main conjecture is that km changed places to become mk, then assimilated to ŋk, as in Tolkien's ✶lukma → Quenya lunka \"heavy wain\". Sindarin lanc supplies the parallel for final -nc, and the original mm shortened after single m had already lenited to v, giving cemanc.",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-08"
+  },
+  {
     "uuid": "F4AF8C1A-1C38-4B35-8FE3-7E9866308CBB",
     "id": "redh",
     "mutation_marker": "",
@@ -41492,6 +41844,57 @@
     ],
     "hidden": "",
     "last_modified": "2026-11-18"
+  },
+  {
+    "uuid": "602CE342-6129-4DCE-96F4-C5EC566F45F5",
+    "id": "rangen",
+    "mutation_marker": "",
+    "sindarin": "rangen",
+    "spellings": [],
+    "ipa": "'ran.gen",
+    "tengwar": "",
+    "cirth": "Rcdz@",
+    "english": [
+      "broken"
+    ],
+    "grammar": [
+      "adjective"
+    ],
+    "inflection": {
+      "base": "rangen",
+      "singular": "",
+      "plural": "rengin"
+    },
+    "gender": "",
+    "category": "condition",
+    "ids_chapter": "basic actions and technology",
+    "type": "derived",
+    "source": "",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [],
+      "primitive": null,
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "9.261",
+    "conception": "Key-2016-1310-306",
+    "longman": "false",
+    "ref": "",
+    "notes": "Past participle of rag-.",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-08"
   },
   {
     "uuid": "B4C3207E-85A3-4B56-A7E6-201BA82C49D7",
