@@ -43502,6 +43502,82 @@
     "last_modified": "2026-11-25"
   },
   {
+    "uuid": "C0795845-BE68-4F5E-9117-4278F2884868",
+    "id": "lhig",
+    "mutation_marker": "",
+    "sindarin": "lhig-",
+    "spellings": [],
+    "ipa": "l̥ig",
+    "tengwar": "",
+    "cirth": "slrI",
+    "english": [
+      "creep",
+      "crawl"
+    ],
+    "grammar": [
+      "verb"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "actions",
+    "ids_chapter": "motion",
+    "type": "neologism",
+    "source": "Paul Strack",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "607698311",
+    "etymology": {
+      "root_refs": [
+        "slik"
+      ],
+      "primitive": null,
+      "development": [
+        {
+          "form": "slik",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "3923357111"
+        },
+        {
+          "form": "l̥ik",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2240258959"
+        },
+        {
+          "form": "l̥ig",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=slik&off=4YMLLL%2CD4SY8V%2CDGIAQL%2CHF6JVP%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2CW9STRH%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D#rule-HF6JVP"
+    },
+    "cognates": {
+      "quenya": "hlik-"
+    },
+    "conjugation": {
+      "class": "basic",
+      "irregular": false
+    },
+    "confidence": 5,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "to creep, to crawl",
+    "ids_code": "10.410",
+    "conception": "Key-2016-1310-232",
+    "longman": "true",
+    "ref": "",
+    "notes": "",
+    "references": [],
+    "hidden": "Longman has \"creep\" (v)",
+    "last_modified": "2026-12-09"
+  },
+  {
     "uuid": "378711CE-9344-44D7-879F-46682CDF82AA",
     "id": "nor",
     "mutation_marker": "",
@@ -46284,6 +46360,162 @@
     ],
     "hidden": "Longman has both \"join\" and \"unite\"",
     "last_modified": "2026-12-04"
+  },
+  {
+    "uuid": "DC639E3F-DE94-4BAC-BEE1-11B913B75A1B",
+    "id": "neg",
+    "mutation_marker": "",
+    "sindarin": "neg-",
+    "spellings": [],
+    "ipa": "neg",
+    "tengwar": "",
+    "cirth": "@zrI",
+    "english": [
+      "separate",
+      "part"
+    ],
+    "grammar": [
+      "verb"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "actions",
+    "ids_chapter": "spatial relations",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "nek"
+      ],
+      "primitive": null,
+      "development": [
+        {
+          "form": "nek",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2240258959"
+        },
+        {
+          "form": "neg",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=nek&off=4YMLLL%2CD4SY8V%2CDGIAQL%2CHF6JVP%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C18HPRET%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D"
+    },
+    "cognates": {},
+    "conjugation": {
+      "class": "basic",
+      "irregular": false
+    },
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "to separate, to part",
+    "ids_code": "12.230",
+    "conception": "Key-2016-1310-109",
+    "longman": "true",
+    "ref": "",
+    "notes": "This word expresses putting one thing apart from another, as in Latin sēparāre, from sē- \"apart\" and parāre \"arrange, prepare\". Tolkien glossed √NEK \"divide, part, separate\", so the Neo-Sindarin proposal uses the basic stem *nek-. The same change from k to g appears in Tolkien's eneg \"six\", from the related root √ENEK.",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-09"
+  },
+  {
+    "uuid": "CCCA1B45-17D4-4215-8888-86E623569099",
+    "id": "satha",
+    "mutation_marker": "",
+    "sindarin": "satha-",
+    "spellings": [],
+    "ipa": "'sa.θa",
+    "tengwar": "",
+    "cirth": "fc0cI",
+    "english": [
+      "divide",
+      "apportion"
+    ],
+    "grammar": [
+      "verb"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "actions",
+    "ids_chapter": "spatial relations",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "sat"
+      ],
+      "primitive": null,
+      "development": [
+        {
+          "form": "sattā",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2753394075"
+        },
+        {
+          "form": "satta",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1683955225"
+        },
+        {
+          "form": "sattʰa",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "883570327"
+        },
+        {
+          "form": "saθθa",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1206014597"
+        },
+        {
+          "form": "saθa",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=satta%3A&off=4YMLLL%2CD4SY8V%2CDGIAQL%2CHF6JVP%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C18HPRET%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D"
+    },
+    "cognates": {},
+    "conjugation": {
+      "class": "derived",
+      "irregular": false
+    },
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "to divide, to apportion",
+    "ids_code": "12.232",
+    "conception": "Key-2016-1310-108",
+    "longman": "true",
+    "ref": "",
+    "notes": "This verb expresses making parts or shares out of a whole, as in Ancient Greek μερίζω (merízō) \"divide, allot\", from μερίς (merís) \"part, share\". Tolkien's √SAT \"divide, apportion\" underlies Quenya etsat- \"distribute in even portions\". Adding the verbal suffix -tā gives the proposed *sattā-, with tt developing into Sindarin th, as in Tolkien's netthi → neth.",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-09"
   },
   {
     "uuid": "EE8AD4D0-44CD-401F-90E7-98E7B28CDA17",
@@ -49407,6 +49639,62 @@
     ],
     "hidden": "",
     "last_modified": "2026-12-04"
+  },
+  {
+    "uuid": "BA56E958-DFFE-4A55-9C87-2512E7554AA6",
+    "id": "tel",
+    "mutation_marker": "",
+    "sindarin": "tel-",
+    "spellings": [],
+    "ipa": "tel",
+    "tengwar": "",
+    "cirth": "8zaI",
+    "english": [
+      "complete",
+      "finish",
+      "end (bring to completion)"
+    ],
+    "grammar": [
+      "verb"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "actions",
+    "ids_chapter": "time",
+    "type": "reconstructed",
+    "source": "Gnomish",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "23287537",
+    "etymology": {
+      "root_refs": [
+        "tel"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {
+      "quenya": "tel-"
+    },
+    "conjugation": null,
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "to end, to complete, to finish, to bring smt to an end",
+    "ids_code": "14.270",
+    "conception": "Key-2016-1310-5",
+    "longman": "true",
+    "ref": "",
+    "notes": "",
+    "references": [
+      "GL/70",
+      "LT1A/Teleri"
+    ],
+    "hidden": "longman has complete and finish",
+    "last_modified": "2026-12-09"
   },
   {
     "uuid": "67674670-DF11-4C90-A5A2-DD2B65FE6CCE",
@@ -62945,5 +63233,78 @@
     "references": [],
     "hidden": "",
     "last_modified": "2026-12-08"
+  },
+  {
+    "uuid": "76C9C140-D82B-42BA-8867-E0087FEF5920",
+    "id": "meria",
+    "mutation_marker": "",
+    "sindarin": "meria-",
+    "spellings": [],
+    "ipa": "'me.rja",
+    "tengwar": "",
+    "cirth": "6zRlcI",
+    "english": [
+      "feast"
+    ],
+    "grammar": [
+      "verb"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "",
+    "ids_chapter": "",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "mber"
+      ],
+      "primitive": null,
+      "development": [
+        {
+          "form": "merjā",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2753394075"
+        },
+        {
+          "form": "merja",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1679623085"
+        },
+        {
+          "form": "meria",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=mer.ja%3A&off=4YMLLL%2CD4SY8V%2CDGIAQL%2CHF6JVP%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C18HPRET%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D"
+    },
+    "cognates": {},
+    "conjugation": {
+      "class": "derived",
+      "irregular": false
+    },
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "to feast",
+    "ids_code": "",
+    "conception": "",
+    "longman": "false",
+    "ref": "",
+    "notes": "Verb for taking part in a festive meal, like Portuguese banquetear from banquete \"banquet\". The proposed *meryā- uses the m-initial form of √M(B)ER preserved in Tolkien's mereth \"feast\". Quenya merya \"festive\" provides the model for combining the root with -yā, and Noldorin telia- \"to play\" shows how the same ending can form a verb for an activity the subject takes part in.",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-09"
   }
 ]
