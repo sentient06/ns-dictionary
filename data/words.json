@@ -25332,7 +25332,8 @@
     "cirth": "ac9",
     "english": [
       "plain",
-      "valley"
+      "valley",
+      "field"
     ],
     "grammar": [
       "noun"
@@ -25365,7 +25366,7 @@
     "swadesh100": null,
     "swadesh207": null,
     "leipzig_jakarta": null,
-    "definition": "plain, valley",
+    "definition": "plain, valley, field",
     "ids_code": "1.230",
     "conception": "Key-2016-1310-957",
     "longman": "true",
@@ -25376,7 +25377,7 @@
       "SA/lad"
     ],
     "hidden": "",
-    "last_modified": "2026-08-04"
+    "last_modified": "2026-12-11"
   },
   {
     "uuid": "8AEB8745-76D1-4AE1-9746-8BCE310572CF",
