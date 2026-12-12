@@ -5322,7 +5322,7 @@
       "plural": "levain"
     },
     "gender": "",
-    "category": "animal",
+    "category": "animals",
     "ids_chapter": "animals",
     "type": "attested",
     "source": "Tolkien",
@@ -5380,7 +5380,7 @@
       "WJ/388, 416"
     ],
     "hidden": "Unknown suffix -āna",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-12"
   },
   {
     "uuid": "F776A67B-B312-42A4-B471-458002497063",
@@ -5399,7 +5399,7 @@
     ],
     "inflection": null,
     "gender": "",
-    "category": "animal",
+    "category": "animals",
     "ids_chapter": "animals",
     "type": "reconstructed",
     "source": "Noldorin",
@@ -5497,7 +5497,7 @@
       "Ety/LIW, LOK"
     ],
     "hidden": "",
-    "last_modified": "2026-08-15"
+    "last_modified": "2026-12-12"
   },
   {
     "uuid": "7736ACC0-8A25-4CCD-8353-6BF3F54558A5",
@@ -5516,7 +5516,7 @@
     ],
     "inflection": null,
     "gender": "",
-    "category": "animal",
+    "category": "animals",
     "ids_chapter": "animals",
     "type": "restored",
     "source": "Noldorin",
@@ -5590,7 +5590,7 @@
       "EtyAC/KHAL"
     ],
     "hidden": "",
-    "last_modified": "2026-08-15"
+    "last_modified": "2026-12-12"
   },
   {
     "uuid": "F12735CD-0EF4-4C7B-A61B-2CA484429113",
@@ -5609,7 +5609,7 @@
     ],
     "inflection": null,
     "gender": "",
-    "category": "animal",
+    "category": "animals",
     "ids_chapter": "animals",
     "type": "attested",
     "source": "Tolkien",
@@ -5676,7 +5676,7 @@
       "SA/lin"
     ],
     "hidden": "",
-    "last_modified": "2026-11-27"
+    "last_modified": "2026-12-12"
   },
   {
     "uuid": "60DE43AD-161E-4D6C-9F31-3C01208FC5DF",
@@ -5699,7 +5699,7 @@
       "plural": "hui"
     },
     "gender": "",
-    "category": "animal",
+    "category": "animals",
     "ids_chapter": "animals",
     "type": "restored",
     "source": "Noldorin",
@@ -5786,7 +5786,7 @@
       "Ety/KHUGAN"
     ],
     "hidden": "",
-    "last_modified": "2026-07-21"
+    "last_modified": "2026-12-12"
   },
   {
     "uuid": "CD4FD75E-0B75-4553-9B6D-B04BD6113505",
@@ -5809,7 +5809,7 @@
       "plural": "hyain"
     },
     "gender": "",
-    "category": "animal",
+    "category": "animals",
     "ids_chapter": "animals",
     "type": "attested",
     "source": "Tolkien",
@@ -5841,7 +5841,7 @@
       "SI/Huan"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-12"
   },
   {
     "uuid": "7D117964-1D65-47DB-A67D-BD0E92A61F50",
@@ -5860,7 +5860,7 @@
     ],
     "inflection": null,
     "gender": "",
-    "category": "animal",
+    "category": "animals",
     "ids_chapter": "animals",
     "type": "reconstructed",
     "source": "Gnomish",
@@ -5892,7 +5892,7 @@
       "GL/49"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-12"
   },
   {
     "uuid": "AD435698-BCEB-4DF2-B71F-277E5C7C5B79",
@@ -5915,7 +5915,7 @@
       "plural": "hyair"
     },
     "gender": "",
-    "category": "animal",
+    "category": "animals",
     "ids_chapter": "animals",
     "type": "reconstructed",
     "source": "Gnomish",
@@ -5947,7 +5947,7 @@
       "GL/67"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-12"
   },
   {
     "uuid": "2D51EA5D-9623-4288-A000-3E8A67655524",
@@ -5970,7 +5970,7 @@
       "plural": "gwif"
     },
     "gender": "",
-    "category": "animal",
+    "category": "animals",
     "ids_chapter": "animals",
     "type": "reconstructed",
     "source": "Gnomish",
@@ -6023,7 +6023,7 @@
       "GL/45"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-12"
   },
   {
     "uuid": "9BA2EE10-CACF-4EEB-9B92-6B3B9F0A8BFF",
@@ -6042,7 +6042,7 @@
     ],
     "inflection": null,
     "gender": "",
-    "category": "animal",
+    "category": "animals",
     "ids_chapter": "animals",
     "type": "attested",
     "source": "Tolkien",
@@ -6122,7 +6122,7 @@
       "PE17/121, 160"
     ],
     "hidden": "",
-    "last_modified": "2026-07-24"
+    "last_modified": "2026-12-12"
   },
   {
     "uuid": "9113830A-FAD1-490A-A739-ED71040E9731",
@@ -6145,7 +6145,7 @@
       "plural": "gwim"
     },
     "gender": "",
-    "category": "animal",
+    "category": "animals",
     "ids_chapter": "animals",
     "type": "reconstructed",
     "source": "Gnomish",
@@ -6179,7 +6179,7 @@
       "GL/45"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-12"
   },
   {
     "uuid": "3AF2892A-D7FA-4C12-8A89-7B897C0CEB48",
@@ -6202,7 +6202,7 @@
       "plural": "lewig"
     },
     "gender": "",
-    "category": "animal",
+    "category": "animals",
     "ids_chapter": "animals",
     "type": "attested",
     "source": "Tolkien",
@@ -6247,7 +6247,7 @@
       "PE17/160"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-12"
   },
   {
     "uuid": "0AE9D1BB-A5EC-462F-B701-CD921BAD3C68",
@@ -8008,7 +8008,7 @@
       "plural": "rheveth"
     },
     "gender": "",
-    "category": "food",
+    "category": "food and drink",
     "ids_chapter": "food and drink",
     "type": "neologism",
     "source": "Celephinnel",
@@ -8159,7 +8159,7 @@
     "notes": "Neologism for \"meat\", based on Old English term \"flesh-meat\" (12c), in which \"meat\" referred to food in general. (French had a similar term, \"viande\", which meant \"food\".)",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-12"
   },
   {
     "uuid": "C7DB8C96-BFDB-4A8F-990E-3CEC37609675",
@@ -8178,7 +8178,7 @@
     ],
     "inflection": null,
     "gender": "",
-    "category": "food",
+    "category": "food and drink",
     "ids_chapter": "food and drink",
     "type": "reconstructed",
     "source": "Noldorin",
@@ -8239,7 +8239,7 @@
     "notes": "Adapted from Noldorin word \"aes\", which doesn't follow Sindarin phonetic standards. Some people use the Noldorin variant regardless.",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-12"
   },
   {
     "uuid": "F8E687B2-B8C7-4224-AC31-E22B42A68F43",
@@ -8860,7 +8860,7 @@
       "plural": "ych"
     },
     "gender": "",
-    "category": "food",
+    "category": "food and drink",
     "ids_chapter": "food and drink",
     "type": "reconstructed",
     "source": "Gnomish",
@@ -8907,7 +8907,7 @@
       "GL/62, 74"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-12"
   },
   {
     "uuid": "28CA4D0C-5B77-4DA3-A9B9-AE23CA6333B7",
@@ -11881,7 +11881,7 @@
       "plural": "leng"
     },
     "gender": "",
-    "category": "place",
+    "category": "places",
     "ids_chapter": "spatial relations",
     "type": "attested",
     "source": "Tolkien",
@@ -11909,7 +11909,7 @@
     "notes": "",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-12"
   },
   {
     "uuid": "664F40F5-85EA-4513-9949-764C58B68218",
@@ -27956,7 +27956,7 @@
       "plural": "nedhrais"
     },
     "gender": "",
-    "category": "place",
+    "category": "places",
     "ids_chapter": "animals",
     "type": "restored",
     "source": "Noldorin",
@@ -28017,7 +28017,7 @@
       "Ety/NAD"
     ],
     "hidden": "",
-    "last_modified": "2026-07-23"
+    "last_modified": "2026-12-12"
   },
   {
     "uuid": "A5D28BEC-BDB1-45C1-A829-22370BE1ECA0",
@@ -28040,7 +28040,7 @@
       "plural": "nedhyr"
     },
     "gender": "",
-    "category": "place",
+    "category": "places",
     "ids_chapter": "animals",
     "type": "restored",
     "source": "Noldorin",
@@ -28101,7 +28101,7 @@
       "Ety/NAD"
     ],
     "hidden": "",
-    "last_modified": "2026-07-23"
+    "last_modified": "2026-12-12"
   },
   {
     "uuid": "E874C091-5EDB-4891-88AF-F8751CF0DD04",
@@ -28187,7 +28187,7 @@
       "plural": "rechmair"
     },
     "gender": "",
-    "category": "place",
+    "category": "places",
     "ids_chapter": "animals",
     "type": "neologism",
     "source": "Celephinnel",
@@ -28282,7 +28282,7 @@
     "notes": "Inspired by Russian конюшня (konyushnya) and Japanese 馬屋 (umaya) \"horse house\". Debate: I think it should be \"rochmar\", Ellanto thinks it should be \"rochbar\". I used David Salo's sandhi change §4.142 to justify my choice.",
     "references": [],
     "hidden": "VLS stable, stall",
-    "last_modified": "2026-08-14"
+    "last_modified": "2026-12-12"
   },
   {
     "uuid": "691E2459-C918-4815-BE0D-830BE00AD0BF",
@@ -36868,7 +36868,7 @@
     ],
     "inflection": null,
     "gender": "",
-    "category": "tools",
+    "category": "tool",
     "ids_chapter": "clothing and grooming",
     "type": "restored",
     "source": "Gnomish",
@@ -36900,7 +36900,7 @@
       "GL/31-32"
     ],
     "hidden": "",
-    "last_modified": "2026-12-04"
+    "last_modified": "2026-12-12"
   },
   {
     "uuid": "5D9AB0D1-F999-454A-91CC-CF5AEDBB9DA5",
@@ -36923,7 +36923,7 @@
       "plural": "tirf"
     },
     "gender": "",
-    "category": "tools",
+    "category": "tool",
     "ids_chapter": "clothing and grooming",
     "type": "neologism",
     "source": "Celephinnel",
@@ -36982,7 +36982,7 @@
     "notes": "Based on Old English æl \"awl, piercer\". Formed by √TER and the suffix ✶-mā, meaning literally \"piercer\".",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-12-08"
+    "last_modified": "2026-12-12"
   },
   {
     "uuid": "CFB3339E-CFCF-4384-9BB6-7E3E72102FF6",
@@ -37067,7 +37067,7 @@
       "plural": "bair"
     },
     "gender": "",
-    "category": "place",
+    "category": "places",
     "ids_chapter": "the house",
     "type": "attested",
     "source": "Tolkien",
@@ -37112,7 +37112,7 @@
       "WJ/379, 414, 418"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-12"
   },
   {
     "uuid": "69F72FE1-AC4C-44C7-AAAF-ABE132409D1F",
@@ -37135,7 +37135,7 @@
       "plural": "caiw"
     },
     "gender": "",
-    "category": "place",
+    "category": "places",
     "ids_chapter": "the house",
     "type": "neologism",
     "source": "Celephinnel",
@@ -37191,7 +37191,7 @@
     "notes": "This is a homonym of the word \"caw\" meaning \"top\".",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-07-24"
+    "last_modified": "2026-12-12"
   },
   {
     "uuid": "5B417F86-677E-4058-9F80-EC7AF72C7CB9",
@@ -37214,7 +37214,7 @@
       "plural": "tymp"
     },
     "gender": "",
-    "category": "place",
+    "category": "places",
     "ids_chapter": "the house",
     "type": "restored",
     "source": "Gnomish",
@@ -37248,7 +37248,7 @@
       "GL/71"
     ],
     "hidden": "",
-    "last_modified": "2026-11-27"
+    "last_modified": "2026-12-12"
   },
   {
     "uuid": "270E5FAB-A3EF-4A2D-B7BB-5DBB25E4FDEE",
@@ -37271,7 +37271,7 @@
       "plural": "lengaiw"
     },
     "gender": "",
-    "category": "place",
+    "category": "places",
     "ids_chapter": "the house",
     "type": "neologism",
     "source": "Celephinnel",
@@ -37312,7 +37312,7 @@
     "notes": "Word based on Neo-Quenya \"lancöa\", with the same components: \"lann\" and \"caw\".",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-10-14"
+    "last_modified": "2026-12-12"
   },
   {
     "uuid": "0812F970-1BF1-40B7-BF95-BFA970D748B2",
@@ -37335,7 +37335,7 @@
       "plural": "pend"
     },
     "gender": "",
-    "category": "place",
+    "category": "places",
     "ids_chapter": "the house",
     "type": "restored",
     "source": "Noldorin",
@@ -37369,7 +37369,7 @@
       "Ety/PAD"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-12"
   },
   {
     "uuid": "34D16B02-D66E-45AA-A661-8560172C76F1",
@@ -37392,7 +37392,7 @@
       "plural": "bair brathed"
     },
     "gender": "",
-    "category": "place",
+    "category": "places",
     "ids_chapter": "the house",
     "type": "compound",
     "source": "",
@@ -37420,7 +37420,7 @@
     "notes": "Literal gloss for a cookhouse.",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-07-25"
+    "last_modified": "2026-12-12"
   },
   {
     "uuid": "A3C75808-43EF-4508-9A02-E157825D56B7",
@@ -37443,7 +37443,7 @@
       "plural": "brethstem"
     },
     "gender": "",
-    "category": "place",
+    "category": "places",
     "ids_chapter": "the house",
     "type": "neologism",
     "source": "Celephinnel",
@@ -37516,7 +37516,7 @@
     "notes": "Neologism based on Chinese 厨房 (chúfáng), meaning \"cook room\". Combining Ancient Telerin \"bratʰ\" and \"stambē\".",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-07-23"
+    "last_modified": "2026-12-12"
   },
   {
     "uuid": "DDC2370E-8001-4597-903D-53EDB0DF4A4D",
@@ -37539,7 +37539,7 @@
       "plural": "bair hûd"
     },
     "gender": "",
-    "category": "place",
+    "category": "places",
     "ids_chapter": "the house",
     "type": "compound",
     "source": "",
@@ -37567,7 +37567,7 @@
     "notes": "Literal gloss for a meeting house.",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-07-25"
+    "last_modified": "2026-12-12"
   },
   {
     "uuid": "A0D86D11-2AEC-4FE7-9424-026D2FAED56C",
@@ -37591,7 +37591,7 @@
       "plural": "sem"
     },
     "gender": "",
-    "category": "place",
+    "category": "places",
     "ids_chapter": "the house",
     "type": "attested",
     "source": "Tolkien",
@@ -37626,7 +37626,7 @@
     "notes": "",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-07-31"
+    "last_modified": "2026-12-12"
   },
   {
     "uuid": "E2D696AB-E126-47E4-BCD4-E3A63C165F23",
@@ -38584,7 +38584,7 @@
       "plural": "peli"
     },
     "gender": "",
-    "category": "place",
+    "category": "places",
     "ids_chapter": "agriculture and vegetation",
     "type": "attested",
     "source": "Tolkien",
@@ -38639,7 +38639,7 @@
       "PE17/95"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-12"
   },
   {
     "uuid": "3EE2F341-3FF5-442D-A076-7EE43E3FA2C4",
@@ -38658,7 +38658,7 @@
     ],
     "inflection": null,
     "gender": "",
-    "category": "place",
+    "category": "places",
     "ids_chapter": "agriculture and vegetation",
     "type": "attested",
     "source": "Tolkien",
@@ -38759,7 +38759,7 @@
       "PE19/91-92"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-12"
   },
   {
     "uuid": "FD48030C-2DDB-42CC-972F-1FA9EF3472B5",
@@ -38781,8 +38781,8 @@
     ],
     "inflection": null,
     "gender": "",
-    "category": "place",
-    "ids_chapter": "place",
+    "category": "places",
+    "ids_chapter": "places",
     "type": "attested",
     "source": "Tolkien",
     "status": "",
@@ -38880,7 +38880,7 @@
       "PE19/91"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-12"
   },
   {
     "uuid": "4CA359F9-B745-4EE1-B1CF-5078F64DBD9D",
@@ -38905,7 +38905,7 @@
       "plural": "sent"
     },
     "gender": "",
-    "category": "place",
+    "category": "places",
     "ids_chapter": "agriculture and vegetation",
     "type": "attested",
     "source": "Tolkien",
@@ -38974,7 +38974,7 @@
       "VT42/20"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-12"
   },
   {
     "uuid": "7A1E83AD-8A2D-4F35-BB30-5D6F3C61B58E",
@@ -40147,7 +40147,7 @@
       "plural": "ioew"
     },
     "gender": "",
-    "category": "food",
+    "category": "food and drink",
     "ids_chapter": "agriculture and vegetation",
     "type": "restored",
     "source": "Noldorin",
@@ -40227,7 +40227,7 @@
       "EtyAC/YAB"
     ],
     "hidden": "",
-    "last_modified": "2026-11-18"
+    "last_modified": "2026-12-12"
   },
   {
     "uuid": "8F58E068-8C0C-4113-B42C-C01815638B4F",
@@ -40250,7 +40250,7 @@
       "plural": "blyss"
     },
     "gender": "",
-    "category": "food",
+    "category": "food and drink",
     "ids_chapter": "agriculture and vegetation",
     "type": "restored",
     "source": "Gnomish",
@@ -40303,7 +40303,7 @@
       "GL/23"
     ],
     "hidden": "",
-    "last_modified": "2026-11-18"
+    "last_modified": "2026-12-12"
   },
   {
     "uuid": "73FF34CB-4048-45C7-BCF4-29C37196D7DE",
@@ -40326,7 +40326,7 @@
       "plural": "lysc"
     },
     "gender": "",
-    "category": "food",
+    "category": "food and drink",
     "ids_chapter": "agriculture and vegetation",
     "type": "restored",
     "source": "Gnomish",
@@ -40356,7 +40356,7 @@
       "GL/54"
     ],
     "hidden": "",
-    "last_modified": "2026-11-25"
+    "last_modified": "2026-12-12"
   },
   {
     "uuid": "38F10636-EF83-4CDF-97F7-3B743C9A0ED9",
@@ -45162,7 +45162,7 @@
   },
   {
     "uuid": "81A842F3-E119-4E0D-94A7-18FF37C394E3",
-    "id": "cad",
+    "id": "cad-preposition",
     "mutation_marker": "",
     "sindarin": "cad",
     "spellings": [],
@@ -45213,7 +45213,7 @@
       "PM/136"
     ],
     "hidden": "Might be mixed up with \"after place\", \"behind\"",
-    "last_modified": "2026-07-24"
+    "last_modified": "2026-12-12"
   },
   {
     "uuid": "FA235EF3-2706-4690-93C0-80A17907A68A",
@@ -52697,7 +52697,7 @@
     ],
     "inflection": null,
     "gender": "",
-    "category": "things",
+    "category": "thing",
     "ids_chapter": "emotions and values",
     "type": "attested",
     "source": "Tolkien",
@@ -52763,7 +52763,7 @@
       "S/219"
     ],
     "hidden": "",
-    "last_modified": "2026-10-24"
+    "last_modified": "2026-12-12"
   },
   {
     "uuid": "C2948620-74D8-4A2B-9012-C11DF825D4D8",
@@ -54976,7 +54976,7 @@
       "plural": "pith"
     },
     "gender": "",
-    "category": "things",
+    "category": "thing",
     "ids_chapter": "speech and language",
     "type": "attested",
     "source": "Tolkien",
@@ -55079,7 +55079,7 @@
       "VT44/26"
     ],
     "hidden": "Suffix -tā has vowel lengthened owing to influence of dā “the passive result of an action”",
-    "last_modified": "2026-10-23"
+    "last_modified": "2026-12-12"
   },
   {
     "uuid": "648372A1-3264-454C-ADA8-2F950A514957",
@@ -55307,7 +55307,7 @@
       "plural": "erthyr"
     },
     "gender": "",
-    "category": "place",
+    "category": "places",
     "ids_chapter": "social and political relations",
     "type": "attested",
     "source": "Tolkien",
@@ -55403,7 +55403,7 @@
       "PE17/28"
     ],
     "hidden": "",
-    "last_modified": "2026-07-24"
+    "last_modified": "2026-12-12"
   },
   {
     "uuid": "EE4C5626-E157-4C5B-BFD4-C6162FA0EEB2",
@@ -55424,7 +55424,7 @@
       "plural": "berdyr"
     },
     "gender": "",
-    "category": "place",
+    "category": "places",
     "ids_chapter": "social and political relations",
     "type": "attested",
     "source": "Tolkien",
@@ -55468,7 +55468,7 @@
       "PE17/164"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-12"
   },
   {
     "uuid": "E59A326C-8254-4CBC-A164-627E55307839",
@@ -55494,7 +55494,7 @@
       "plural": "cerais"
     },
     "gender": "",
-    "category": "place",
+    "category": "places",
     "ids_chapter": "social and political relations",
     "type": "attested",
     "source": "Tolkien",
@@ -55561,7 +55561,7 @@
       "RC/311"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-12"
   },
   {
     "uuid": "BE6AE095-E637-437C-B9CB-B07F1601770F",
@@ -55585,7 +55585,7 @@
       "plural": "gebil"
     },
     "gender": "",
-    "category": "place",
+    "category": "places",
     "ids_chapter": "social and political relations",
     "type": "attested",
     "source": "Tolkien",
@@ -55630,7 +55630,7 @@
       "RC/241"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-12"
   },
   {
     "uuid": "2EADB0AB-950E-46E4-A337-0F7223B1E6ED",
@@ -58320,7 +58320,7 @@
       "plural": "baumair"
     },
     "gender": "",
-    "category": "place",
+    "category": "places",
     "ids_chapter": "law",
     "type": "neologism",
     "source": "Celephinnel",
@@ -58439,7 +58439,7 @@
     "notes": "Neologism coined based on Hebrew בית משפט (beit mishpat) \"house of judgment\" and Japanese 裁判所 (saibansho) \"place of judgment\". The components are \"baudh [mb-]\" and \"bâr [mb-]\", based on Angmar \"Iron Home\" and skipping the [au] to [o] rule based on \"Bauglir [mb-]\".",
     "references": [],
     "hidden": "forgotten",
-    "last_modified": "2026-10-14"
+    "last_modified": "2026-12-12"
   },
   {
     "uuid": "1B0DB61E-2874-467B-BDCB-3103C656BD6D",
@@ -59656,7 +59656,7 @@
       "plural": "ioen"
     },
     "gender": "",
-    "category": "place",
+    "category": "places",
     "ids_chapter": "religion and belief",
     "type": "restored",
     "source": "Noldorin",
@@ -59727,7 +59727,7 @@
       "Ety/YAN"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-12"
   },
   {
     "uuid": "A48DA711-9CCA-4E2C-9DE4-0529D986525D",
@@ -59750,7 +59750,7 @@
       "plural": "ennedail"
     },
     "gender": "",
-    "category": "place",
+    "category": "places",
     "ids_chapter": "religion and belief",
     "type": "neologism",
     "source": "Celephinnel",
@@ -59842,7 +59842,7 @@
     "notes": "Based on Japanese 供物台 (kumotsudai), \"offering stand/platform\".",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-12"
   },
   {
     "uuid": "B38D69A1-1022-43D1-B533-611AB89CD147",
@@ -63252,8 +63252,8 @@
     ],
     "inflection": null,
     "gender": "",
-    "category": "",
-    "ids_chapter": "",
+    "category": "food and drink",
+    "ids_chapter": "food and drink",
     "type": "neologism",
     "source": "Celephinnel",
     "status": "",
@@ -63306,6 +63306,1681 @@
     "notes": "Verb for taking part in a festive meal, like Portuguese banquetear from banquete \"banquet\". The proposed *meryā- uses the m-initial form of √M(B)ER preserved in Tolkien's mereth \"feast\". Quenya merya \"festive\" provides the model for combining the root with -yā, and Noldorin telia- \"to play\" shows how the same ending can form a verb for an activity the subject takes part in.",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-12-09"
+    "last_modified": "2026-12-12"
+  },
+  {
+    "uuid": "C8B562B6-5FC5-4E21-9E5B-0B5403710423",
+    "id": "ubolas",
+    "mutation_marker": "",
+    "sindarin": "úbolas",
+    "spellings": [],
+    "ipa": "uː'bo.las",
+    "tengwar": "",
+    "cirth": "D2bacf",
+    "english": [
+      "inability"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "úbolas",
+      "singular": "",
+      "plural": "úbelais"
+    },
+    "gender": "",
+    "category": "traits",
+    "ids_chapter": "traits",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "u",
+        "pol"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "",
+    "conception": "",
+    "longman": "false",
+    "ref": "",
+    "notes": "Neologism following the same pattern as English inability, with a negative prefix attached directly to the noun for \"ability\". Sindarin ú- expresses lack, as in Tolkien's Udalraph \"Stirrupless\". It softens the initial p of polas to b, just as Tolkien's úbed \"not saying\" shows the same change from ped- \"speak\".",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-12"
+  },
+  {
+    "uuid": "E9F23AD3-52ED-48DA-9C94-80C0EF0C9BE5",
+    "id": "polas",
+    "mutation_marker": "",
+    "sindarin": "polas",
+    "spellings": [],
+    "ipa": "'po.las",
+    "tengwar": "",
+    "cirth": "1bacf",
+    "english": [
+      "ability"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "polas",
+      "singular": "",
+      "plural": "pelais"
+    },
+    "gender": "",
+    "category": "traits",
+    "ids_chapter": "traits",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "pol"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "",
+    "conception": "",
+    "longman": "true",
+    "ref": "",
+    "notes": "Neologism following the model of Ancient Greek δύναμις (dýnamis) \"capacity\", from δύναμαι (dýnamai) \"be able\". The proposed primitive form ✶polassē combines Tolkien\"s √POL \"have physical power and ability\" with the abstract ending that gives Sindarin -as. The noun extends the root's physical sense to the practical capacity to do something.",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-12"
+  },
+  {
+    "uuid": "B769274E-5580-45DA-85C1-6FF7972E6869",
+    "id": "barthas",
+    "mutation_marker": "mb-",
+    "sindarin": "barthas",
+    "spellings": [],
+    "ipa": "'bar.θas",
+    "tengwar": "",
+    "cirth": "2cR0cf",
+    "english": [
+      "punishment"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "barthas",
+      "singular": "",
+      "plural": "berthais"
+    },
+    "gender": "",
+    "category": "law",
+    "ids_chapter": "law",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "mbarat"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "",
+    "conception": "",
+    "longman": "true",
+    "ref": "",
+    "notes": "Barthas is a Neo-Sindarin noun meaning \"punishment, penalty for wrongdoing\". It comes from reconstructed ✶mbartassē, combining the stem behind Tolkien's Noldorin bartha- \"to doom\", used here in the sense \"to sentence\", with the ancestor of the noun ending -as. The sense follows Ancient Greek δίκη (díkē) \"judgement\", based on the word used in Aesop's tale \"The Eagle and the Fox\", in which it denotes the penalty the eagle incurs for breaking faith. The same shift from judgement to the penalty someone undergoes gives barthas its meaning.",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-12"
+  },
+  {
+    "uuid": "014E1D96-CB91-4E56-9F28-AA37B0C8BAD7",
+    "id": "ragas",
+    "mutation_marker": "",
+    "sindarin": "ragas",
+    "spellings": [],
+    "ipa": "'ra.gas",
+    "tengwar": "",
+    "cirth": "Rcrcf",
+    "english": [
+      "violation",
+      "breach",
+      "infringement"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "ragas",
+      "singular": "",
+      "plural": "regais"
+    },
+    "gender": "",
+    "category": "law",
+    "ids_chapter": "law",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "rak"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "violation, infringement; breach of a rule, agreement or bond of trust",
+    "ids_code": "",
+    "conception": "",
+    "longman": "false",
+    "ref": "",
+    "notes": "Neologism meaning \"violation, breach of a rule, agreement or bond of trust\". It is coined from ✶rakassē \"a breaking\", combining the stem behind Tolkien's Quenya rac- \"break\" and the restored Neo-Sindarin rag- with the ancestor of the noun ending -as. The metaphor follows English breach and Portuguese infração, the latter from Latin infrāctiō \"a breaking\". It also follows Greek παρασπονδέω (paraspondéō) \"break faith\" for betrayal of trust or friendship.",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-12"
+  },
+  {
+    "uuid": "50885F7C-4EB2-410A-8F7C-4E65EBDA3616",
+    "id": "aeanna",
+    "mutation_marker": "",
+    "sindarin": "aeanna-",
+    "spellings": [],
+    "ipa": "ae.'a.na",
+    "tengwar": "",
+    "cirth": "czc@@cI",
+    "english": [
+      "sacrifice"
+    ],
+    "grammar": [
+      "verb"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "beliefs",
+    "ids_chapter": "beliefs",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "ayan"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": {
+      "class": "derived",
+      "irregular": false
+    },
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "",
+    "conception": "",
+    "longman": "false",
+    "ref": "",
+    "notes": "This word can be understood as a late Sindarin verb formed from aeant \"a sacrifice\". The noun was inspired by Latin sacrificium and the idea behind sacrificāre, from sacer \"sacred\" and facere \"to make\". It expresses \"something made sacred\" through √AYA(N) and ✶-ta. The verb takes aeann-, the stem visible in the plural aeanni, and adds the verbal ending -a, as in lach \"flame\" → lacha- \"to flame\". The resulting verb means \"to make a ritual offering of something\", a sense Sindarin speakers might have coined on encountering the practice among Men.",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-12"
+  },
+  {
+    "uuid": "D9B7443F-BEFA-4F81-AB85-B791C2E78779",
+    "id": "mellonnas",
+    "mutation_marker": "",
+    "sindarin": "mellonnas",
+    "spellings": [],
+    "ipa": "'me.lo.nas",
+    "tengwar": "",
+    "cirth": "6zaab@@cf",
+    "english": [
+      "friendship"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "mellonnas",
+      "singular": "",
+      "plural": "mellennais"
+    },
+    "gender": "",
+    "category": "social",
+    "ids_chapter": "social",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "mel"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "",
+    "conception": "",
+    "longman": "false",
+    "ref": "",
+    "notes": "Mellonnas is a Neo-Sindarin noun for \"friendship\", formed on the same principle as English friendship and Ancient Greek φιλία (philía), from φίλος (phílos) \"friend\". The proposed ancestral form ✶meln.ond.assē combines the reconstructed stem behind Tolkien's mellon \"friend\" with the ancestor of the abstract noun ending -as. The double nn comes from older nd inside the word. Tolkien's Perian \"Halfling\" and its collective Periannath show the same pattern of single n at the end of a word and double nn before a suffix.",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-12"
+  },
+  {
+    "uuid": "CE0DE0B7-5639-4E59-819C-B6FC3CBE7E98",
+    "id": "cad-verb",
+    "mutation_marker": "",
+    "sindarin": "cad-",
+    "spellings": [],
+    "ipa": "kad",
+    "tengwar": "",
+    "cirth": "ec9I",
+    "english": [
+      "shape",
+      "form"
+    ],
+    "grammar": [
+      "verb"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "grammar",
+    "ids_chapter": "grammar",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "kat"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": {
+      "class": "basic",
+      "irregular": false
+    },
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "to take shape, to form",
+    "ids_code": "",
+    "conception": "",
+    "longman": "maybe",
+    "ref": "",
+    "notes": "Neo-Sindarin intransitive verb meaning \"to take shape, to form\", built on Tolkien's √KAT \"shape\". The same stem appears with et- \"out\" in Tolkien's echad- \"to shape out, fashion\". In the coinage, the bare stem describes what happens to the thing acquiring form, as in \"clouds formed\". Its proposed past agant comes from ✶a.kantē, with the vowel augment a- and a nasal infix. Tolkien's discarded past form edagant for echad- provides a close parallel (PE 17, p. 42).",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-12"
+  },
+  {
+    "uuid": "A5FEA2FE-E670-462A-8105-DD86816D8F82",
+    "id": "tenn",
+    "mutation_marker": "",
+    "sindarin": "tenn",
+    "spellings": [],
+    "ipa": "ten",
+    "tengwar": "",
+    "cirth": "8z@@",
+    "english": [
+      "yet"
+    ],
+    "grammar": [
+      "adverb"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "grammar",
+    "ids_chapter": "grammar",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "ten"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "",
+    "conception": "",
+    "longman": "true",
+    "ref": "",
+    "notes": "Neologism meaning \"yet, as yet\", literally \"up to the point in question\". It parallels Latin adhūc \"up to here, thus far\", the source of Spanish aún, in applying a spatial limit to time. The reconstructed form *ten.na joins Tolkien's √TEN \"point aimed at\" to the directional suffix -na \"to\", on the model of Quenya tenna \"up to, as far as\". Tolkien's tensi \"up to now\" and tenta \"up to then\" show how this idea can express \"yet\". With tenn, the sentence supplies the time in question, so in \"they were not yet able to fly\", it means \"by that point in the story\".",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-12"
+  },
+  {
+    "uuid": "37DECEC1-65AA-462A-B282-261898EF39FE",
+    "id": "ragassa",
+    "mutation_marker": "",
+    "sindarin": "ragassa-",
+    "spellings": [],
+    "ipa": "'ra.ga.sa",
+    "tengwar": "",
+    "cirth": "RcrchcI",
+    "english": [
+      "violate",
+      "breach",
+      "infringe"
+    ],
+    "grammar": [
+      "verb"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "law",
+    "ids_chapter": "law",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "rak"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": {
+      "class": "derived",
+      "irregular": false
+    },
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "to violate or breach a law, oath or agreement",
+    "ids_code": "",
+    "conception": "",
+    "longman": "false",
+    "ref": "",
+    "notes": "Neo-Sindarin verb that pairs with another neologism \"ragas\". The meaning being \"to violate or breach a law, oath or agreement\". English inspired the formation: the noun breach, which goes back to a word for an act of breaking, gave rise to the verb to breach. The Sindarin verb likewise builds on ragas \"violation\", coined from reconstructed ✶rak.assē \"a breaking\", with √RAK \"break\" as in Tolkien's Quenya rac- (The Monsters and the Critics, p. 223). The stem ragass- takes the verbal ending -a, following the pattern of Sindarin lach \"flame\" and lacha- \"to flame\" (lacho, Unfinished Tales, p. 65). The double ss survives before the ending but shortens to s at the end of the noun, following Tolkien's account of final double consonants in polysyllables (The Lord of the Rings, Appendix E).",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-12"
+  },
+  {
+    "uuid": "3EAB9AFE-FB25-4330-B169-7950F3E2E0D6",
+    "id": "enu",
+    "mutation_marker": "",
+    "sindarin": "enu",
+    "spellings": [],
+    "ipa": "'e.nu",
+    "tengwar": "",
+    "cirth": "z@S",
+    "english": [
+      "even"
+    ],
+    "grammar": [
+      "adverb"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "grammar",
+    "ids_chapter": "grammar",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "en"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "",
+    "conception": "",
+    "longman": "true",
+    "ref": "",
+    "notes": "This is an adverb conceived as an inherited word. Its proposed ancestor, ✶en.wā \"yet, still\", is based on √EN \"go on doing\" and modelled on Tolkien's Quenya enwa \"yet\" in Löa Yucainen. The proposed development is ✶enwā → enwa → enw → enu. The final ā shortened and dropped, leaving w to become u after n, as in Tolkien's gwanu (PE17, p. 148). The older sense \"still\" takes on a concessive force before pi \"if\", giving enu pi \"even if\", much as Portuguese ainda \"still\" does in ainda que.",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-12"
+  },
+  {
+    "uuid": "BE326465-F0A7-48AA-9935-E692AE0D1D79",
+    "id": "enu",
+    "mutation_marker": "",
+    "sindarin": "enu pi",
+    "spellings": [],
+    "ipa": "",
+    "tengwar": " ",
+    "cirth": "z@S`1l",
+    "english": [
+      "even if"
+    ],
+    "grammar": [
+      "expression"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "grammar",
+    "ids_chapter": "grammar",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "en",
+        "kwi"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "",
+    "conception": "",
+    "longman": "false",
+    "ref": "",
+    "notes": "",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-12"
+  },
+  {
+    "uuid": "E7970923-9325-4B2F-906C-850EFC7C02C9",
+    "id": "annant",
+    "mutation_marker": "",
+    "sindarin": "annant",
+    "spellings": [],
+    "ipa": "'a.nant",
+    "tengwar": "",
+    "cirth": "c@@c@8",
+    "english": [
+      "nevertheless"
+    ],
+    "grammar": [
+      "adverb"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "grammar",
+    "ids_chapter": "grammar",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "ndan"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "",
+    "conception": "",
+    "longman": "false",
+    "ref": "",
+    "notes": "Tolkien used Quenya ananta \"but yet, and yet\" in Fíriel's Song and recorded it as ✶a.nanta under √(N)DAN \"back, return\". Taking ✶a.ndanta as a reconstructed starting point gives Sindarin annant. Medial nd becomes nn, as in Annûn \"sunset\", and final -nta gives -nt, as in estent \"short\".",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-12"
+  },
+  {
+    "uuid": "F7A13B50-3A6B-45E7-946F-AB78948A1203",
+    "id": "gwesgas",
+    "mutation_marker": "",
+    "sindarin": "gwesgas",
+    "spellings": [],
+    "ipa": "'gʷes.gas",
+    "tengwar": "",
+    "cirth": "ozfrcf",
+    "english": [
+      "weakness"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "gwesgas",
+      "singular": "",
+      "plural": "gwesgais"
+    },
+    "gender": "",
+    "category": "traits",
+    "ids_chapter": "traits",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [],
+      "primitive": null,
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "",
+    "conception": "",
+    "longman": "false",
+    "ref": "",
+    "notes": "Neologism inspired by Portuguese fraqueza, formed from fraco \"weak\" and -eza. Tolkien recorded Early Noldorin gwesg \"weakly\" (PE 13, p. 146), and Paul Strack proposed using it as an adjective \"weak\" in Neo-Sindarin. Adding the abstract suffix -as, as in Tolkien's bregol \"violent\" → bregolas \"fierceness\", gives gwesgas \"the state of being weak\". Like fraqueza, it can also refer to a particular weak point.",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-12"
+  },
+  {
+    "uuid": "ED552760-78A8-498F-9CE9-14C3FE468D89",
+    "id": "ian",
+    "mutation_marker": "",
+    "sindarin": "ian",
+    "spellings": [],
+    "ipa": "jan",
+    "tengwar": "",
+    "cirth": "$c@",
+    "english": [
+      "to whom"
+    ],
+    "grammar": [
+      "pronoun"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "grammar",
+    "ids_chapter": "grammar",
+    "type": "neologism",
+    "source": "Unknown",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [],
+      "primitive": null,
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 4,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "",
+    "conception": "",
+    "longman": "false",
+    "ref": "",
+    "notes": "This neologism is built on the Eldarin relative stem ✶ya based on Quenya yanna for \"whither\". Tolkien's Early Quenya yan \"to whom\" (PE 16, p. 92) gives a closer parallel for the recipient sense.",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-12"
+  },
+  {
+    "uuid": "AA95DEAF-D93B-4050-A507-806582F43104",
+    "id": "dae",
+    "mutation_marker": "",
+    "sindarin": "dae",
+    "spellings": [],
+    "ipa": "dae",
+    "tengwar": "",
+    "cirth": "9cz",
+    "english": [
+      "very"
+    ],
+    "grammar": [
+      "adverb"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "grammar",
+    "ids_chapter": "grammar",
+    "type": "restored",
+    "source": "Noldorin",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "659939235",
+    "etymology": {
+      "root_refs": [],
+      "primitive": null,
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "",
+    "conception": "",
+    "longman": "true",
+    "ref": "",
+    "notes": "Word with dubious etymology.",
+    "references": [
+      "EtyAC/DAƷ"
+    ],
+    "hidden": "",
+    "last_modified": "2026-12-12"
+  },
+  {
+    "uuid": "D75899E0-EA11-4371-9F94-2F0D74FC702A",
+    "id": "toss",
+    "mutation_marker": "",
+    "sindarin": "toss",
+    "spellings": [],
+    "ipa": "tos",
+    "tengwar": "",
+    "cirth": "8bh",
+    "english": [
+      "bush",
+      "tree (low)"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "toss",
+      "singular": "",
+      "plural": "tuis"
+    },
+    "gender": "",
+    "category": "nature",
+    "ids_chapter": "nature",
+    "type": "restored",
+    "source": "Noldorin",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "1660842505",
+    "etymology": {
+      "root_refs": [
+        "tus"
+      ],
+      "primitive": {
+        "form": "tussā",
+        "eldamo_id": "1326195615"
+      },
+      "development": [
+        {
+          "form": "tussā",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2753394075"
+        },
+        {
+          "form": "tussa",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1593810649"
+        },
+        {
+          "form": "tossa",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "813787869"
+        },
+        {
+          "form": "toss",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=tussa%3A&off=4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D"
+    },
+    "cognates": {
+      "quenya": "tussa"
+    },
+    "conjugation": null,
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "bush, low-growing tree",
+    "ids_code": "",
+    "conception": "",
+    "longman": "true",
+    "ref": "",
+    "notes": "",
+    "references": [
+      "Ety/ÓR-NI, TUS"
+    ],
+    "hidden": "",
+    "last_modified": "2026-12-12"
+  },
+  {
+    "uuid": "E1E2F117-B13F-47DF-8B97-C74FE43F03AF",
+    "id": "onna",
+    "mutation_marker": "",
+    "sindarin": "onna-",
+    "spellings": [],
+    "ipa": "'o.na",
+    "tengwar": "",
+    "cirth": "b@@cI",
+    "english": [
+      "give birth"
+    ],
+    "grammar": [
+      "verb"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "nature",
+    "ids_chapter": "nature",
+    "type": "attested",
+    "source": "Tolkien",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "1459843839",
+    "etymology": {
+      "root_refs": [
+        "ono"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": {
+      "class": "derived",
+      "irregular": false
+    },
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "to give birth",
+    "ids_code": "",
+    "conception": "",
+    "longman": "true",
+    "ref": "",
+    "notes": "",
+    "references": [
+      "WJ/387"
+    ],
+    "hidden": "longman has \"birth\"",
+    "last_modified": "2026-12-12"
+  },
+  {
+    "uuid": "5E0C5D4B-C1E9-4636-98C5-3AB3778CE9FE",
+    "id": "hida",
+    "mutation_marker": "",
+    "sindarin": "hída-",
+    "spellings": [],
+    "ipa": "'hiː.da",
+    "tengwar": "",
+    "cirth": ".ll9cI",
+    "english": [
+      "happen"
+    ],
+    "grammar": [
+      "verb"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "actions",
+    "ids_chapter": "actions",
+    "type": "neologism",
+    "source": "Elaran",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "3632901929",
+    "etymology": {
+      "root_refs": [
+        "skey"
+      ],
+      "primitive": null,
+      "development": [
+        {
+          "form": "skejtā",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "113345945"
+        },
+        {
+          "form": "skeitā",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2753394075"
+        },
+        {
+          "form": "skeita",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "798037075"
+        },
+        {
+          "form": "sxeita",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1942848653"
+        },
+        {
+          "form": "sxīta",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "3841187313"
+        },
+        {
+          "form": "xīta",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "4287595571"
+        },
+        {
+          "form": "hīta",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2240258959"
+        },
+        {
+          "form": "hīda",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=skejta%3A&off=4YMLLL%2CD4SY8V%2CDGIAQL%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D#rule-111SIVJ"
+    },
+    "cognates": {},
+    "conjugation": {
+      "class": "derived",
+      "irregular": false
+    },
+    "confidence": 5,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "",
+    "conception": "",
+    "longman": "true",
+    "ref": "",
+    "notes": "",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-12"
+  },
+  {
+    "uuid": "A8AB7AAD-1831-4BD1-9BAD-2F8B1E1BDDF4",
+    "id": "gurth",
+    "mutation_marker": "ng-",
+    "sindarin": "gurth",
+    "spellings": [],
+    "ipa": "gurθ",
+    "tengwar": "",
+    "cirth": "rSR0",
+    "english": [
+      "death"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "gurth",
+      "singular": "",
+      "plural": "gyrth"
+    },
+    "gender": "",
+    "category": "nature",
+    "ids_chapter": "nature",
+    "type": "attested",
+    "source": "Tolkien",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "1295019719",
+    "etymology": {
+      "root_refs": [
+        "ngur"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {
+      "quenya": "urtu"
+    },
+    "conjugation": null,
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "",
+    "conception": "",
+    "longman": "true",
+    "ref": "",
+    "notes": "",
+    "references": [
+      "SA/gurth",
+      "UT/39"
+    ],
+    "hidden": "",
+    "last_modified": "2026-12-12"
+  },
+  {
+    "uuid": "CF208806-BEC8-421C-B83D-840B201F9479",
+    "id": "acharn",
+    "mutation_marker": "",
+    "sindarin": "acharn",
+    "spellings": [],
+    "ipa": "'a.xarn",
+    "tengwar": "",
+    "cirth": "ctcR@",
+    "english": [
+      "vengeance",
+      "revenge"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "acharn",
+      "singular": "",
+      "plural": "echern"
+    },
+    "gender": "",
+    "category": "conflict",
+    "ids_chapter": "conflict",
+    "type": "attested",
+    "source": "Tolkien",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "2144715711",
+    "etymology": {
+      "root_refs": [],
+      "primitive": null,
+      "development": [],
+      "elements": [
+        {
+          "form": "achar-",
+          "gloss": "to avenge, do back, react, requite",
+          "type": "verb"
+        },
+        {
+          "form": "AK",
+          "gloss": "hostile return",
+          "type": "root."
+        }
+      ],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "vengeance, (an act of) revenge",
+    "ids_code": "",
+    "conception": "",
+    "longman": "false",
+    "ref": "",
+    "notes": "",
+    "references": [
+      "PE13/139"
+    ],
+    "hidden": "",
+    "last_modified": "2026-12-12"
+  },
+  {
+    "uuid": "0007D1F0-2B9B-455E-85B4-8E7E230692D9",
+    "id": "haer",
+    "mutation_marker": "",
+    "sindarin": "haer",
+    "spellings": [],
+    "ipa": "'ha.er",
+    "tengwar": "",
+    "cirth": ".czR",
+    "english": [
+      "distant",
+      "remote"
+    ],
+    "grammar": [
+      "adjective"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "physics",
+    "ids_chapter": "physics",
+    "type": "attested",
+    "source": "Tolkien",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "4047219659",
+    "etymology": {
+      "root_refs": [
+        "khay"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "distant, remote",
+    "ids_code": "",
+    "conception": "",
+    "longman": "true",
+    "ref": "",
+    "notes": "",
+    "references": [
+      "PE17/25"
+    ],
+    "hidden": "longman has \"distant\"",
+    "last_modified": "2026-12-12"
+  },
+  {
+    "uuid": "5A51FF98-D3EE-4A20-B598-F5490AB0DFB9",
+    "id": "toltha",
+    "mutation_marker": "",
+    "sindarin": "toltha-",
+    "spellings": [],
+    "ipa": "'tol.θa",
+    "tengwar": "",
+    "cirth": "8ba0cI",
+    "english": [
+      "fetch"
+    ],
+    "grammar": [
+      "verb"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "actions",
+    "ids_chapter": "actions",
+    "type": "restored",
+    "source": "Noldorin",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "2508158043",
+    "etymology": {
+      "root_refs": [
+        "tul"
+      ],
+      "primitive": {
+        "form": "tultā-",
+        "eldamo_id": "2529644837"
+      },
+      "development": [
+        {
+          "form": "tultā",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2753394075"
+        },
+        {
+          "form": "tulta",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1683955225"
+        },
+        {
+          "form": "tultʰa",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "883570327"
+        },
+        {
+          "form": "tulθa",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2740073851"
+        },
+        {
+          "form": "tolθa",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=tulta%3A&off=4YMLLL%2CD4SY8V%2CDGIAQL%2CLB2XLT%2CPCIKVX%2CQCWW61%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DKAAQF%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D#rule-1DKAAQF"
+    },
+    "cognates": {
+      "quenya": "tulta-"
+    },
+    "conjugation": {
+      "class": "derived",
+      "irregular": false
+    },
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "to fetch",
+    "ids_code": "",
+    "conception": "",
+    "longman": "false",
+    "ref": "",
+    "notes": "",
+    "references": [
+      "Ety/TUL"
+    ],
+    "hidden": "",
+    "last_modified": "2026-12-12"
+  },
+  {
+    "uuid": "DEF54A9C-BE37-41DF-A89A-046DC5B7F0E0",
+    "id": "sul",
+    "mutation_marker": "",
+    "sindarin": "sûl",
+    "spellings": [],
+    "ipa": "suːl",
+    "tengwar": "",
+    "cirth": "fDa",
+    "english": [
+      "strong wind"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "sûl",
+      "singular": "",
+      "plural": "suil"
+    },
+    "gender": "",
+    "category": "nature",
+    "ids_chapter": "nature",
+    "type": "attested",
+    "source": "Tolkien",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "893682655",
+    "etymology": {
+      "root_refs": [
+        "suu"
+      ],
+      "primitive": {
+        "form": "sūli",
+        "eldamo_id": "3979216479"
+      },
+      "development": [
+        {
+          "form": "sūli",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "3064357955"
+        },
+        {
+          "form": "sūle",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "813787869"
+        },
+        {
+          "form": "sūl",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=su%3Ali&off=4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D"
+    },
+    "cognates": {
+      "quenya": "súrë"
+    },
+    "conjugation": null,
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "",
+    "conception": "",
+    "longman": "maybe",
+    "ref": "",
+    "notes": "",
+    "references": [
+      "NM/237",
+      "PE17/15, 124",
+      "SA/sûl"
+    ],
+    "hidden": "longman has \"wind\"",
+    "last_modified": "2026-12-12"
+  },
+  {
+    "uuid": "A408D307-15C8-4E91-9C3C-84B5CA9ACFF3",
+    "id": "talaf",
+    "mutation_marker": "",
+    "sindarin": "talaf",
+    "spellings": [],
+    "ipa": "'ta.laf",
+    "tengwar": "",
+    "cirth": "8cac3",
+    "english": [
+      "floor"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "nature",
+    "ids_chapter": "nature",
+    "type": "restored",
+    "source": "Noldorin",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "2518664961",
+    "etymology": {
+      "root_refs": [
+        "talam"
+      ],
+      "primitive": {
+        "form": "talam",
+        "eldamo_id": "799093223"
+      },
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {
+      "quenya": "talan"
+    },
+    "conjugation": null,
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "",
+    "conception": "",
+    "longman": "false",
+    "ref": "",
+    "notes": "",
+    "references": [
+      "Ety/TAL"
+    ],
+    "hidden": "",
+    "last_modified": "2026-12-12"
+  },
+  {
+    "uuid": "81686A64-699A-4A1B-BFC3-A5CBC996EFCE",
+    "id": "anglenna",
+    "mutation_marker": "",
+    "sindarin": "anglenna-",
+    "spellings": [],
+    "ipa": "'an.gle.na",
+    "tengwar": "",
+    "cirth": "cdaz@@cI",
+    "english": [
+      "approach"
+    ],
+    "grammar": [
+      "verb"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "actions",
+    "ids_chapter": "actions",
+    "type": "attested",
+    "source": "Tolkien",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "1686866509",
+    "etymology": {
+      "root_refs": [
+        "ana",
+        "led"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [
+        {
+          "form": "an",
+          "gloss": "to, for",
+          "type": "preposition"
+        },
+        {
+          "form": "glenna-",
+          "gloss": "to go, travel",
+          "type": "verb"
+        }
+      ],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": {
+      "class": "derived",
+      "irregular": false
+    },
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "to approach",
+    "ids_code": "",
+    "conception": "",
+    "longman": "false",
+    "ref": "",
+    "notes": "",
+    "references": [
+      "AotM/62",
+      "SD/129"
+    ],
+    "hidden": "",
+    "last_modified": "2026-12-12"
+  },
+  {
+    "uuid": "DB3CA7EB-B588-4114-BF72-064B9D2E5868",
+    "id": "ammad",
+    "mutation_marker": "",
+    "sindarin": "ammad-",
+    "spellings": [],
+    "ipa": "'a.mad",
+    "tengwar": "",
+    "cirth": "c66c9I",
+    "english": [
+      "devour"
+    ],
+    "grammar": [
+      "verb"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "actions",
+    "ids_chapter": "actions",
+    "type": "neologism",
+    "source": "Paul Strack",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "1977634409",
+    "etymology": {
+      "root_refs": [
+        "mat"
+      ],
+      "primitive": null,
+      "development": [
+        {
+          "form": "ammat",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2240258959"
+        },
+        {
+          "form": "ammad",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": {
+      "class": "basic",
+      "irregular": false
+    },
+    "confidence": 5,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "to devour",
+    "ids_code": "",
+    "conception": "",
+    "longman": "false",
+    "ref": "",
+    "notes": "",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-12"
+  },
+  {
+    "uuid": "71AF7AAB-4248-4C92-9D70-24CEF50FB888",
+    "id": "othra",
+    "mutation_marker": "",
+    "sindarin": "othra-",
+    "spellings": [],
+    "ipa": "'o.θra",
+    "tengwar": "",
+    "cirth": "b0RcI",
+    "english": [
+      "escape"
+    ],
+    "grammar": [
+      "verb"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "actions",
+    "ids_chapter": "actions",
+    "type": "",
+    "source": "",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [],
+      "primitive": null,
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": {
+      "class": "derived",
+      "irregular": false
+    },
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "",
+    "conception": "",
+    "longman": "true",
+    "ref": "",
+    "notes": "",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-12"
+  },
+  {
+    "uuid": "4A1E1119-7F6B-4C6F-82DC-CA0E053C88F2",
+    "id": "balaen",
+    "mutation_marker": "",
+    "sindarin": "balaen",
+    "spellings": [],
+    "ipa": "'ba.laen",
+    "tengwar": "",
+    "cirth": "2cacz@",
+    "english": [
+      "divine"
+    ],
+    "grammar": [
+      "adjective"
+    ],
+    "inflection": {
+      "base": "balaen",
+      "singular": "",
+      "plural": "belaen"
+    },
+    "gender": "",
+    "category": "beliefs",
+    "ids_chapter": "beliefs",
+    "type": "neologism",
+    "source": "Unknown",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "1373209611",
+    "etymology": {
+      "root_refs": [
+        "bal"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {
+      "quenya": "valaina"
+    },
+    "conjugation": null,
+    "confidence": 4,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "",
+    "conception": "",
+    "longman": "false",
+    "ref": "",
+    "notes": "",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-12"
   }
 ]
