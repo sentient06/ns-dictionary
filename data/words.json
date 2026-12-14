@@ -63556,9 +63556,46 @@
         "rak"
       ],
       "primitive": null,
-      "development": [],
+      "development": [
+        {
+          "form": "rakassē",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2753394075"
+        },
+        {
+          "form": "rakasse",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "813787869"
+        },
+        {
+          "form": "rakass",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2240258959"
+        },
+        {
+          "form": "ragass",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1742178057"
+        },
+        {
+          "form": "ragas",
+          "eldamo_id": ""
+        }
+      ],
       "elements": [],
-      "quettamorphosis_url": ""
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=raka.sse%3A&off=4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D&mb=111SIVJ%3A0#rule-111SIVJ"
     },
     "cognates": {},
     "conjugation": null,
@@ -63574,7 +63611,7 @@
     "notes": "Neologism meaning \"violation, breach of a rule, agreement or bond of trust\". It is coined from ✶rakassē \"a breaking\", combining the stem behind Tolkien's Quenya rac- \"break\" and the restored Neo-Sindarin rag- with the ancestor of the noun ending -as. The metaphor follows English breach and Portuguese infração, the latter from Latin infrāctiō \"a breaking\". It also follows Greek παρασπονδέω (paraspondéō) \"break faith\" for betrayal of trust or friendship.",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-12-12"
+    "last_modified": "2026-12-14"
   },
   {
     "uuid": "50885F7C-4EB2-410A-8F7C-4E65EBDA3616",
