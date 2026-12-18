@@ -33428,6 +33428,88 @@
     "last_modified": "2026-11-27"
   },
   {
+    "uuid": "98F36BC9-F77A-4CE7-B637-041B526A1C61",
+    "id": "palasg",
+    "mutation_marker": "",
+    "sindarin": "palasg",
+    "spellings": [],
+    "ipa": "'pa.lasg",
+    "tengwar": "",
+    "cirth": "1cacfr",
+    "english": [
+      "shoulderblade"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "palasg",
+      "singular": "",
+      "plural": "pelesg"
+    },
+    "gender": "",
+    "category": "body",
+    "ids_chapter": "the body",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "pal"
+      ],
+      "primitive": null,
+      "development": [
+        {
+          "form": "palaskō",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2753394075"
+        },
+        {
+          "form": "palasko",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "813787869"
+        },
+        {
+          "form": "palask",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1759587217"
+        },
+        {
+          "form": "palasg",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=pal.asko%3A&off=4YMLLL%2CD4SY8V%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D&on=LB2XLT"
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "shoulderblade, (lit.) \"broad bone\"",
+    "ids_code": "4.301",
+    "conception": "Key-2016-1310-676",
+    "longman": "false",
+    "ref": "",
+    "notes": "Neo-Sindarin noun for the shoulder blade, literally 'broad bone'. The image comes from Ancient Greek ὠμοπλάτη (ōmoplátē) 'flat part of the shoulder', the source of French omoplate and Portuguese omoplata. Finnish lapaluu and Turkish kürek kemiği 'shovel bone' provide parallels for making 'bone' explicit. The proposed early compound *pál-askō combines Tolkien's √PAL 'wide, broad', also used in plad 'flat of the hand', with ✶askō, a reconstructed ancestor of Early Noldorin asg 'bone'. The conjectural stress on the first syllable accounts for the surviving first a, while final sk gives sg as in Sindarin rasg 'wain'.",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-18"
+  },
+  {
     "uuid": "FFE4A8CE-B35F-4C7B-A2FC-25E48C6AAE3C",
     "id": "tyg",
     "mutation_marker": "",
@@ -35829,6 +35911,127 @@
     "references": [],
     "hidden": "",
     "last_modified": "2026-12-08"
+  },
+  {
+    "uuid": "B22A883E-C1F3-4729-98BE-55F0FCCBD6EE",
+    "id": "pall",
+    "mutation_marker": "",
+    "sindarin": "pall",
+    "spellings": [],
+    "ipa": "pal",
+    "tengwar": "",
+    "cirth": "1ca",
+    "english": [
+      "plate"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "pall",
+      "singular": "",
+      "plural": "pail"
+    },
+    "gender": "",
+    "category": "thing",
+    "ids_chapter": "food and drink",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "pal"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [
+        {
+          "form": "PAL",
+          "gloss": "wide, broad, extended",
+          "type": "root"
+        },
+        {
+          "form": "-dā",
+          "gloss": "product of an action",
+          "type": "suffix"
+        }
+      ],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "5.320",
+    "conception": "Key-2016-1310-550",
+    "longman": "true",
+    "ref": "",
+    "notes": "This word takes its inspiration from words that name the vessel by its flatness. English plate originally meant a flat piece of metal, while Portuguese prato and Spanish plato go back through Vulgar Latin to Greek πλατύς (platýs) 'broad, flat'. Tolkien's Common Eldarin ✶palda 'flat surface' (PE21/80) provides the starting point. Its predicted Sindarin reflex pall follows the same ld → lð → ll development as ✶kuldā → coll 'hollow'. The proposed semantic shift is from 'flat surface' to the flat vessel a diner eats from.",
+    "references": [],
+    "hidden": "plate",
+    "last_modified": "2026-12-18"
+  },
+  {
+    "uuid": "424C55F4-CB1F-4A78-9B26-C3E02A736BF9",
+    "id": "tolph",
+    "mutation_marker": "",
+    "sindarin": "tolph",
+    "spellings": [],
+    "ipa": "tolf",
+    "tengwar": "",
+    "cirth": "8ba3",
+    "english": [
+      "bowl"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "tolph",
+      "singular": "",
+      "plural": "tylph"
+    },
+    "gender": "",
+    "category": "thing",
+    "ids_chapter": "food and drink",
+    "type": "neologism",
+    "source": "Paul Strack",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "1786797511",
+    "etymology": {
+      "root_refs": [
+        "slpl"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {
+      "quenya": "tolpo"
+    },
+    "conjugation": null,
+    "confidence": 5,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "5.330",
+    "conception": "Key-2016-1310-548",
+    "longman": "true",
+    "ref": "",
+    "notes": "Word reconstructed from Quenya \"tolpo\", but with unclear etymology.",
+    "references": [
+      "GL/66"
+    ],
+    "hidden": "bowl",
+    "last_modified": "2026-12-18"
   },
   {
     "uuid": "519283EA-EBD1-49B1-AA5F-95BBFE3FC8B3",
