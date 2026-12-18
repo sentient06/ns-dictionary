@@ -26573,6 +26573,106 @@
     "last_modified": "2026-12-05"
   },
   {
+    "uuid": "4C7BB243-FC88-424B-85E2-4870A2392B84",
+    "id": "gaellin",
+    "mutation_marker": "",
+    "sindarin": "gaellin",
+    "spellings": [],
+    "ipa": "'gae.lin",
+    "tengwar": "",
+    "cirth": "rczaal@",
+    "english": [
+      "lagoon"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "geography",
+    "ids_chapter": "the physical world",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [],
+      "primitive": null,
+      "development": [
+        {
+          "form": "gairlinjē",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2753394075"
+        },
+        {
+          "form": "gairlinje",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1288402337"
+        },
+        {
+          "form": "gaillinje",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1679623085"
+        },
+        {
+          "form": "gaillinie",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "813787869"
+        },
+        {
+          "form": "gaillini",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2399289739"
+        },
+        {
+          "form": "gaillin",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "941153689"
+        },
+        {
+          "form": "gaellin",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=gair.linye%3A&off=4YMLLL%2CD4SY8V%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D&on=LB2XLT#rule-D4SY8V"
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "lagoon, (lit.) sea-pool",
+    "ids_code": "1.341",
+    "conception": "Key-2016-1310-943",
+    "longman": "false",
+    "ref": "",
+    "notes": "Neo-Sindarin noun meaning literally 'sea-pool'. It follows the model of Welsh morlyn 'sea-lake', from môr 'sea' and llyn 'lake', and echoes the development of English lagoon from Latin lacūna 'hollow, pool' through Italian laguna. The proposed early compound *gair-linyē joins the stem of Tolkien's gaı̯ră 'sea' with a reconstructed ancestor of lin 'pool, mere', the element found in Linaewen 'Lake of Birds'. The ai becomes ae as in gaı̯ră → gaer, and rl assimilates to ll as in glawar-lin → Glewellin 'Song of Gold'. A later compound formed directly from gaer and lin could yield gaerlin, retaining rl as Tolkien's aerlinn 'holy song' does.",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-18"
+  },
+  {
     "uuid": "BF24F2EC-4AA0-4569-8D7F-1C74A67E28FB",
     "id": "taw",
     "mutation_marker": "",
@@ -27679,6 +27779,63 @@
     ],
     "hidden": "",
     "last_modified": "2026-12-02"
+  },
+  {
+    "uuid": "7244DF5D-7813-438C-B14F-C95F729BF820",
+    "id": "hanar",
+    "mutation_marker": "",
+    "sindarin": "hanar",
+    "spellings": [],
+    "ipa": "'ha.nar",
+    "tengwar": "",
+    "cirth": ".c@cR",
+    "english": [
+      "brother"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "hanar",
+      "singular": "",
+      "plural": "henair"
+    },
+    "gender": "",
+    "category": "people",
+    "ids_chapter": "kinship",
+    "type": "attested",
+    "source": "Tolkien",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "3973339289",
+    "etymology": {
+      "root_refs": [
+        "khan"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {
+      "quenya": "háno"
+    },
+    "conjugation": null,
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "brother, male sibling",
+    "ids_code": "2.440",
+    "conception": "Key-2016-1310-869",
+    "longman": "true",
+    "ref": "",
+    "notes": "",
+    "references": [
+      "VT47/14"
+    ],
+    "hidden": "",
+    "last_modified": "2026-12-18"
   },
   {
     "uuid": "91850CD0-31CB-4BFF-B7A5-56D79165044B",
@@ -30215,6 +30372,205 @@
     ],
     "hidden": "",
     "last_modified": "2026-12-05"
+  },
+  {
+    "uuid": "2084D155-41CE-43AC-9AB8-657B1023AB4D",
+    "id": "holl",
+    "mutation_marker": "",
+    "sindarin": "holl",
+    "spellings": [],
+    "ipa": "hol",
+    "tengwar": "",
+    "cirth": ".baa",
+    "english": [
+      "cock",
+      "rooster"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "holl",
+      "singular": "",
+      "plural": "hyll"
+    },
+    "gender": "",
+    "category": "animals",
+    "ids_chapter": "animals",
+    "type": "neologism",
+    "source": "Gábor Lőrinczi",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "2284239669",
+    "etymology": {
+      "root_refs": [
+        "khol"
+      ],
+      "primitive": {
+        "form": "khollō̆",
+        "eldamo_id": "1569054615"
+      },
+      "development": [
+        {
+          "form": "kʰollō",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2753394075"
+        },
+        {
+          "form": "kʰollo",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "883570327"
+        },
+        {
+          "form": "xollo",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "813787869"
+        },
+        {
+          "form": "xoll",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "4287595571"
+        },
+        {
+          "form": "holl",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=%EA%9D%81ollo%3A&off=4YMLLL%2CD4SY8V%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D&on=LB2XLT"
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "cock, rooster",
+    "ids_code": "3.520",
+    "conception": "Key-2016-1310-790",
+    "longman": "false",
+    "ref": "",
+    "notes": "",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-18"
+  },
+  {
+    "uuid": "8D61C54B-F090-42E7-AE49-989AE21E3CC0",
+    "id": "huil",
+    "mutation_marker": "",
+    "sindarin": "huil",
+    "spellings": [],
+    "ipa": "hujl",
+    "tengwar": "",
+    "cirth": ".Sla",
+    "english": [
+      "hen"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "animals",
+    "ids_chapter": "animals",
+    "type": "reconstructed",
+    "source": "Gnomish",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "2558846895",
+    "etymology": {
+      "root_refs": [
+        "khol"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "3.540",
+    "conception": "Key-2016-1310-789",
+    "longman": "true",
+    "ref": "",
+    "notes": "This is a homonym of huil \"bitch\". Use \"porochuil\" to avoid collisions.",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-18"
+  },
+  {
+    "uuid": "8BF8DADE-C697-406F-A1DD-373BED06D4C1",
+    "id": "porochuil",
+    "mutation_marker": "",
+    "sindarin": "porochuil",
+    "spellings": [],
+    "ipa": "'po.ro.xuil",
+    "tengwar": "",
+    "cirth": "1bRbtSla",
+    "english": [
+      "hen"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "porochuil",
+      "singular": "",
+      "plural": "perechuil"
+    },
+    "gender": "",
+    "category": "animals",
+    "ids_chapter": "animals",
+    "type": "reconstructed",
+    "source": "Gnomish",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "1941876921",
+    "etymology": {
+      "root_refs": [
+        "porok",
+        "khol"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 4,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "3.540",
+    "conception": "Key-2016-1310-789",
+    "longman": "true",
+    "ref": "",
+    "notes": "This is a neologism to prevent collisions between huil \"hen\" and huil \"bitch\". But it is also based on Gnomish porogwil. It means literally \"fowl hen\".",
+    "references": [
+      "GL/64, 74"
+    ],
+    "hidden": "",
+    "last_modified": "2026-12-18"
   },
   {
     "uuid": "254FD266-7C83-4945-BA24-8DA721466AC1",
@@ -54010,6 +54366,90 @@
     "references": [],
     "hidden": "",
     "last_modified": "2026-10-23"
+  },
+  {
+    "uuid": "153D5872-B696-424E-B528-CD3ECD6D9BE5",
+    "id": "gola",
+    "mutation_marker": "ng-",
+    "sindarin": "gola-",
+    "spellings": [],
+    "ipa": "'go.la",
+    "tengwar": "",
+    "cirth": "rbacI",
+    "english": [
+      "study"
+    ],
+    "grammar": [
+      "verb"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "mind",
+    "ids_chapter": "cognition",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "ngol"
+      ],
+      "primitive": null,
+      "development": [
+        {
+          "form": "ŋgolā",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1989991061"
+        },
+        {
+          "form": "golā",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2753394075"
+        },
+        {
+          "form": "gola",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [
+        {
+          "form": "ÑGOL",
+          "gloss": "knowledge, wisdom, lore",
+          "type": "root"
+        },
+        {
+          "form": "-ā",
+          "gloss": "",
+          "type": "active verbal suffix"
+        }
+      ],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=NGgola%3A&off=4YMLLL%2CD4SY8V%2CDGIAQL%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D#rule-DGIAQL"
+    },
+    "cognates": {},
+    "conjugation": {
+      "class": "derived",
+      "irregular": false
+    },
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "to study",
+    "ids_code": "17.242",
+    "conception": "Key-2016-1310-1111",
+    "longman": "maybe",
+    "ref": "",
+    "notes": "Neologism meaning \"to study\", in the sense of applying oneself to a subject. Its inspiration is Latin studēre \"to apply oneself, be diligent\", the source family of English study and Portuguese estudar. Ancient Greek μελετάω [meletáō] offers an independent parallel, with senses ranging from \"attend to\" to \"practise, study\". The reconstructed *ñgol-ā combines √ÑGOL \"knowledge, lore\" with Tolkien's active verbal suffix -ā. Tolkien's related Quenya nólë already means \"long study (of any subject)\" (WJ/383), grounding the sense in Eldarin. The initial ñg- gives Sindarin g- as in golodh \"lore-master\", and the verb retains final -a as in gala- \"grow\".",
+    "references": [],
+    "hidden": "longman has study (v/n?)",
+    "last_modified": "2026-12-18"
   },
   {
     "uuid": "1193D74F-9E44-4CF0-BBBB-C0CE534CA613",
