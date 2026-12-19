@@ -27965,6 +27965,124 @@
     "last_modified": "2026-12-18"
   },
   {
+    "uuid": "48B865E5-EE6F-467A-9B66-E87A96904AF8",
+    "id": "hanar-einior",
+    "mutation_marker": "",
+    "sindarin": "hanar einior",
+    "spellings": [],
+    "ipa": "",
+    "tengwar": " ",
+    "cirth": ".c@cR zl@lbR",
+    "english": [
+      "brother (older, elder)"
+    ],
+    "grammar": [
+      "expression"
+    ],
+    "inflection": {
+      "base": "hanar einior",
+      "singular": "",
+      "plural": "henair einyr"
+    },
+    "gender": "",
+    "category": "people",
+    "ids_chapter": "kinship",
+    "type": "compound",
+    "source": "",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [],
+      "primitive": null,
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "elder brother, older brother",
+    "ids_code": "2.444",
+    "conception": "Key-2016-1310-868",
+    "longman": "false",
+    "ref": "",
+    "notes": "",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-19"
+  },
+  {
+    "uuid": "4F27BD1C-6CD3-4912-B644-25FC93FF672A",
+    "id": "einior",
+    "mutation_marker": "",
+    "sindarin": "einior",
+    "spellings": [],
+    "ipa": "'ei.njor",
+    "tengwar": "",
+    "cirth": "zl@lbR",
+    "english": [
+      "elder"
+    ],
+    "grammar": [
+      "adjective"
+    ],
+    "inflection": {
+      "base": "einior",
+      "singular": "",
+      "plural": "einyr"
+    },
+    "gender": "",
+    "category": "traits",
+    "ids_chapter": "traits",
+    "type": "attested",
+    "source": "Tolkien",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "4213449137",
+    "etymology": {
+      "root_refs": [
+        "a",
+        "ya"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [
+        {
+          "form": "an-",
+          "gloss": "intensive prefix",
+          "type": "prefix"
+        },
+        {
+          "form": "iaur",
+          "gloss": "old",
+          "type": "adjective"
+        }
+      ],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "",
+    "conception": "",
+    "longman": "false",
+    "ref": "",
+    "notes": "",
+    "references": [
+      "PM/358"
+    ],
+    "hidden": "",
+    "last_modified": "2026-12-19"
+  },
+  {
     "uuid": "91850CD0-31CB-4BFF-B7A5-56D79165044B",
     "id": "anu",
     "mutation_marker": "",
