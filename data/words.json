@@ -26673,6 +26673,133 @@
     "last_modified": "2026-12-18"
   },
   {
+    "uuid": "670EDFEA-B467-464D-86FB-6E6489C2CD21",
+    "id": "gaerbin",
+    "mutation_marker": "",
+    "sindarin": "gaerbin",
+    "spellings": [],
+    "ipa": "'gaer.bin",
+    "tengwar": "",
+    "cirth": "rczR2l@",
+    "english": [
+      "reef"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "geography",
+    "ids_chapter": "the physical world",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "gayar",
+        "kwin"
+      ],
+      "primitive": null,
+      "development": [
+        {
+          "form": "gairakwindē",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "171120983"
+        },
+        {
+          "form": "gairapindē",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2753394075"
+        },
+        {
+          "form": "gairapinde",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "3958031275"
+        },
+        {
+          "form": "gairepinde",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "813787869"
+        },
+        {
+          "form": "gairepind",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2240258959"
+        },
+        {
+          "form": "gairebind",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2749565259"
+        },
+        {
+          "form": "gairbind",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "941153689"
+        },
+        {
+          "form": "gaerbind",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "868023175"
+        },
+        {
+          "form": "gaerbinn",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1742178057"
+        },
+        {
+          "form": "gaerbin",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=gaira.kwinde%3A&off=4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D#rule-2TVPSN"
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "reef, (lit.) sea-ridge",
+    "ids_code": "1.342",
+    "conception": "Key-2016-1310-942",
+    "longman": "false",
+    "ref": "",
+    "notes": "This word is conceived as an ancient compound of gaer \"sea\" and pind \"crest, ridge\", from the primitive form ✶gaira-kwindē, literally \"sea-ridge\". The construction is inspired by the Germanic metaphor found in Old Norse rif \"rib, reef\", from which English reef ultimately derives. The ridge metaphor was favoured over that of a causeway, found in Arabic and Welsh, because it describes the geological formation itself without implying a particular composition or function. The proposed phonological development involves the regular labialisation of kw to p, intervocalic voicing, medial vowel loss and the eventual reduction of final nd to n. The preservation of the diphthong ae follows the precedent of Tolkien's attested Gaerdil \"Sea-lover\".",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-19"
+  },
+  {
     "uuid": "BF24F2EC-4AA0-4569-8D7F-1C74A67E28FB",
     "id": "taw",
     "mutation_marker": "",
@@ -50912,6 +51039,140 @@
     "last_modified": "2026-12-09"
   },
   {
+    "uuid": "B53B8BCE-BC7A-48EA-9751-FD81D9F47EEA",
+    "id": "posta",
+    "mutation_marker": "",
+    "sindarin": "posta-",
+    "spellings": [],
+    "ipa": "'pos.ta",
+    "tengwar": "",
+    "cirth": "1bf8cI",
+    "english": [
+      "cease",
+      "stop",
+      "end"
+    ],
+    "grammar": [
+      "verb"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "coordination",
+    "ids_chapter": "time",
+    "type": "neologism",
+    "source": "Eldamo",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "1606803209",
+    "etymology": {
+      "root_refs": [
+        "put"
+      ],
+      "primitive": null,
+      "development": [
+        {
+          "form": "pustā",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2753394075"
+        },
+        {
+          "form": "pusta",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1593810649"
+        },
+        {
+          "form": "posta",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=pusta%3A&off=4YMLLL%2CD4SY8V%2CDGIAQL%2CHF6JVP%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D#rule-DGIAQL"
+    },
+    "cognates": {
+      "quenya": "pusta-"
+    },
+    "conjugation": {
+      "class": "derived",
+      "irregular": false
+    },
+    "confidence": 5,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "to cease, bring or come to an end; stop smt",
+    "ids_code": "14.280",
+    "conception": "Key-2016-1310-4",
+    "longman": "false",
+    "ref": "",
+    "notes": "Neologism particularly well supported by Quenya pusta- and Noldorin post, with the regular lowering of short u to o. It emphasises the discontinuation of an activity, process or state, as opposed to dar- \"stop\", which emphasises the interruption or halting of movement or activity.",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-19"
+  },
+  {
+    "uuid": "8BEB1A6C-8466-4471-9B08-783496D0D813",
+    "id": "dar",
+    "mutation_marker": "",
+    "sindarin": "dar-",
+    "spellings": [],
+    "ipa": "dar",
+    "tengwar": "",
+    "cirth": "9cRI",
+    "english": [
+      "stop",
+      "halt",
+      "interrupt"
+    ],
+    "grammar": [
+      "verb"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "coordination",
+    "ids_chapter": "time",
+    "type": "attested",
+    "source": "Tolkien",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "1939403845",
+    "etymology": {
+      "root_refs": [
+        "dar"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": {
+      "class": "basic",
+      "irregular": false
+    },
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "to stop, to halt, to interrupt smt",
+    "ids_code": "14.280",
+    "conception": "Key-2016-1310-4",
+    "longman": "true",
+    "ref": "",
+    "notes": "This verb emphasises the interruption or halting of movement or activity, as opposed to posta- \"cease\", which emphasises the discontinuation of an activity, process or state.",
+    "references": [
+      "LotR/342",
+      "PE17/18, 51"
+    ],
+    "hidden": "longman has stop",
+    "last_modified": "2026-12-19"
+  },
+  {
     "uuid": "67674670-DF11-4C90-A5A2-DD2B65FE6CCE",
     "id": "lael",
     "mutation_marker": "",
@@ -52357,6 +52618,131 @@
     ],
     "hidden": "",
     "last_modified": "2026-10-23"
+  },
+  {
+    "uuid": "7588FDE6-DC1C-4CE5-84BF-6732DF0CBB28",
+    "id": "din",
+    "mutation_marker": "",
+    "sindarin": "dîn",
+    "spellings": [],
+    "ipa": "diːn",
+    "tengwar": "",
+    "cirth": "9ll@",
+    "english": [
+      "silence",
+      "quiet",
+      "noiselessness"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "traits",
+    "ids_chapter": "sense perception",
+    "type": "attested",
+    "source": "Tolkien",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "2828762165",
+    "etymology": {
+      "root_refs": [
+        "din"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "15.460",
+    "conception": "Key-2016-1310-1015",
+    "longman": "true",
+    "ref": "",
+    "notes": "Word famously appearing in \"Amon Dîn\".",
+    "references": [
+      "LB/354",
+      "PE17/95, 98",
+      "RC/551",
+      "SA/dîn",
+      "WJI/Taur-na-Chardhîn"
+    ],
+    "hidden": "longman has both quiet and silence",
+    "last_modified": "2026-12-19"
+  },
+  {
+    "uuid": "EF7413AC-DC48-443F-BADD-BDE29813AA32",
+    "id": "dinen",
+    "mutation_marker": "",
+    "sindarin": "dínen",
+    "spellings": [],
+    "ipa": "'diː.nen",
+    "tengwar": "",
+    "cirth": "9ll@z@",
+    "english": [
+      "silent",
+      "quiet",
+      "noiseless"
+    ],
+    "grammar": [
+      "adjective"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "traits",
+    "ids_chapter": "traits",
+    "type": "attested",
+    "source": "Tolkien",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "3982252469",
+    "etymology": {
+      "root_refs": [
+        "din"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [
+        {
+          "form": "dîn",
+          "gloss": "silence",
+          "type": "noun"
+        },
+        {
+          "form": "-en",
+          "gloss": "",
+          "type": "adjective suffix"
+        }
+      ],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "",
+    "conception": "",
+    "longman": "true",
+    "ref": "",
+    "notes": "Adjective form of dîn \"silence\".",
+    "references": [
+      "NM/364",
+      "PE17/98",
+      "RC/551",
+      "S/121",
+      "WJ/333"
+    ],
+    "hidden": "",
+    "last_modified": "2026-12-19"
   },
   {
     "uuid": "35BEC6D8-2B5C-4DC7-98AE-4E886E1F31EC",
