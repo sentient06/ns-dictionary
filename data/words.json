@@ -29071,8 +29071,8 @@
     ],
     "inflection": null,
     "gender": "",
-    "category": "",
-    "ids_chapter": "",
+    "category": "animals",
+    "ids_chapter": "animals",
     "type": "",
     "source": "",
     "status": "",
@@ -29099,7 +29099,7 @@
     "notes": "",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-10-19"
+    "last_modified": "2026-12-19"
   },
   {
     "uuid": "B88610C3-E3D2-42E4-9586-96DA4445BB93",
@@ -44706,6 +44706,88 @@
     "longman": "true",
     "ref": "",
     "notes": "This neologism is a denominal verb formed from ogod \"knee\", a Neo-Sindarin reconstruction adapted from Gnomish octha (GL/62), cognate with Early Qenya okka (QL/70). The construction follows a remarkably widespread linguistic pattern whereby the verb for kneeling is derived directly from the noun for knee, as exemplified by English kneel, German knien, Portuguese ajoelhar, Spanish arrodillarse, French s'agenouiller and Finnish polvistua. The verbal suffix -a follows the precedent of Sindarin lach \"flame\" and lacha- \"to flame\" (UT/65). The resulting verb is intransitive and semantically neutral, describing the physical act of kneeling without necessarily implying submission, reverence or worship. Its formation within Sindarin avoids relying upon the uncertain primitive ancestry of ogod. (Yet a hypothetical ✶okotā would better account for ogod, following the precedent of ✶lepetā → lebed.)",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-19"
+  },
+  {
+    "uuid": "927983FF-8E54-4340-9899-0ACFAC278948",
+    "id": "hag",
+    "mutation_marker": "",
+    "sindarin": "hag-",
+    "spellings": [],
+    "ipa": "hag",
+    "tengwar": "",
+    "cirth": ".crI",
+    "english": [
+      "crouch",
+      "squat"
+    ],
+    "grammar": [
+      "verb"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "actions",
+    "ids_chapter": "motion",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "khak"
+      ],
+      "primitive": null,
+      "development": [
+        {
+          "form": "kʰak",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "883570327"
+        },
+        {
+          "form": "xak",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "4287595571"
+        },
+        {
+          "form": "hak",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2240258959"
+        },
+        {
+          "form": "hag",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=%EA%9D%81ak&off=4YMLLL%2CD4SY8V%2CHF6JVP%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D#rule-HF6JVP"
+    },
+    "cognates": {},
+    "conjugation": {
+      "class": "basic",
+      "irregular": false
+    },
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "to crouch, squat",
+    "ids_code": "10.413",
+    "conception": "Key-2016-1310-230",
+    "longman": "false",
+    "ref": "",
+    "notes": "Neologism derived from the Neo-Eldarin root √KHAK \"squat\", proposed by Paul Strack to preserve a family of words recorded in Tolkien's Gnomish Lexicon (GL/47), notably Early Quenya haka- \"to squat\" and Gnomish hag- \"to sit, sit down\". The semantic association between sitting and crouching is also found in Russian приседать, Latin subsīdere and German hocken. The verb is formed directly from the reconstructed primitive stem ✶khak-, with initial kh becoming h and intervocalic k becoming g in inflected forms. Although the root is not attested in Tolkien's later writings, its restoration allows us to distinguish crouching from ordinary sitting and kneeling while preserving Tolkien's original lexical material with minimal conjecture.",
     "references": [],
     "hidden": "",
     "last_modified": "2026-12-19"
@@ -66333,5 +66415,62 @@
     "references": [],
     "hidden": "",
     "last_modified": "2026-12-12"
+  },
+  {
+    "uuid": "AC0B66CD-A96D-49E4-B99E-4D69C2E54CC0",
+    "id": "leng",
+    "mutation_marker": "",
+    "sindarin": "leng",
+    "spellings": [],
+    "ipa": "leŋ",
+    "tengwar": "",
+    "cirth": "azu",
+    "english": [
+      "way",
+      "manner",
+      "fashion",
+      "method",
+      "means"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "leng",
+      "singular": "",
+      "plural": "ling"
+    },
+    "gender": "",
+    "category": "coordination",
+    "ids_chapter": "coordination",
+    "type": "neologism",
+    "source": "Rínor",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "leng"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 5,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "way, manner, fashion, method, means",
+    "ids_code": "",
+    "conception": "",
+    "longman": "true",
+    "ref": "",
+    "notes": "This is an existing Neo-Sindarin neologism proposed by Rínor, derived from Tolkien's root √LEÑ (PE17/74), which also yielded Quenya lé \"way, method, manner\", lengë \"gesture, characteristic look, gesture or trait\" and lenga- \"to behave\". The Sindarin form can be reconstructed from the fortified primitive form ✶leŋge, parallel to Quenya lengë, through regular final vowel loss and the simplification of final [ŋg] to [ŋ]. Its broader meaning is justified by the semantics of the root and the attested Quenya lé. The adoption of leng also provides a useful lexical distinction between the physical sense of men \"road, way\" and the abstract manner or method by which something is accomplished.",
+    "references": [],
+    "hidden": "longman has way, manner, fashion, method and means",
+    "last_modified": "2026-12-19"
   }
 ]
