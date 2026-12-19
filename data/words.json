@@ -33510,6 +33510,129 @@
     "last_modified": "2026-12-18"
   },
   {
+    "uuid": "6C3899D7-A9A3-471D-BDFF-0EA1E3F87656",
+    "id": "amothiant",
+    "mutation_marker": "",
+    "sindarin": "amothiant",
+    "spellings": [],
+    "ipa": "a.'mo.θiant",
+    "tengwar": "",
+    "cirth": "c6b0lc@8",
+    "english": [
+      "collarbone"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "amothiant",
+      "singular": "",
+      "plural": "emethient"
+    },
+    "gender": "",
+    "category": "body",
+    "ids_chapter": "the body",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "am",
+        "yan"
+      ],
+      "primitive": null,
+      "development": [
+        {
+          "form": "ammotsjanta",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1683955225"
+        },
+        {
+          "form": "ammotsjantʰa",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "883570327"
+        },
+        {
+          "form": "ammotsjanθa",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1516403107"
+        },
+        {
+          "form": "ammoθθjanθa",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1679623085"
+        },
+        {
+          "form": "ammoθθianθa",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "813787869"
+        },
+        {
+          "form": "ammoθθianθ",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1531741019"
+        },
+        {
+          "form": "ammoθθiant",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "3689144303"
+        },
+        {
+          "form": "amoθθiant",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1206014597"
+        },
+        {
+          "form": "amoθiant",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=ammots.janta&off=PE%2CAT%2C4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2CYKI8YX%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HEULU5%2C1HVL2UT%2C1RZ3P2T%2C1TGICH7%2C1X9M9DD%2C1XN4L2D#rule-1TGICH7"
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "4.302",
+    "conception": "Key-2016-1310-675",
+    "longman": "false",
+    "ref": "",
+    "notes": "This word was conceived as a compound of amoth \"shoulder\" and iant \"bridge\", inspired by Welsh pont yr ysgwydd and Bezhta qejas t'ijo, both literally meaning \"bridge of the shoulder\", as well as comparable constructions in Imbabura Quechua and Turkic languages. This metaphor was favoured over that of a \"key\", whose widespread occurrence is largely attributable to the diffusion of Greek κλείς and Latin clavicula, rather than independent lexical innovations. The bridge metaphor describes the anatomical function of the clavicle, connecting the shoulder girdle to the sternum. The word is conceived as an Old Sindarin compound, formed after primitive [ts] had become [θθ], thereby avoiding the development of [sj] into [xʲ]. Its unaffected vowels are presumed to have been preserved or analogically restored owing to the recognisability of its constituent elements, following the precedent of rochbin (WJ/376).",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-19"
+  },
+  {
     "uuid": "FFE4A8CE-B35F-4C7B-A2FC-25E48C6AAE3C",
     "id": "tyg",
     "mutation_marker": "",
@@ -37542,6 +37665,318 @@
     "references": [],
     "hidden": "",
     "last_modified": "2026-12-12"
+  },
+  {
+    "uuid": "0D1424F8-0C28-4D77-A605-5BDDCBD34983",
+    "id": "lain",
+    "mutation_marker": "",
+    "sindarin": "lain",
+    "spellings": [],
+    "ipa": "lain",
+    "tengwar": "",
+    "cirth": "acl@",
+    "english": [
+      "thread",
+      "warp"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "thing",
+    "ids_chapter": "clothing and grooming",
+    "type": "attested",
+    "source": "Tolkien",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "4133314395",
+    "etymology": {
+      "root_refs": [
+        "lan"
+      ],
+      "primitive": null,
+      "development": [
+        {
+          "form": "lanja",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1679623085"
+        },
+        {
+          "form": "lania",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "3958031275"
+        },
+        {
+          "form": "lenia",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "813787869"
+        },
+        {
+          "form": "leni",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2399289739"
+        },
+        {
+          "form": "lein",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1660291111"
+        },
+        {
+          "form": "lain",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=lanja&off=4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D"
+    },
+    "cognates": {
+      "quenya": "lanya"
+    },
+    "conjugation": null,
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "thread, warp",
+    "ids_code": "6.380",
+    "conception": "Key-2016-1310-476",
+    "longman": "true",
+    "ref": "",
+    "notes": "Part of the compound \"hithlain\", the elven rope from The Lord of the Rings.",
+    "references": [
+      "PE17/60"
+    ],
+    "hidden": "longman has thread",
+    "last_modified": "2026-12-19"
+  },
+  {
+    "uuid": "40FA3B64-3BDB-4500-9C18-C48A8521BF11",
+    "id": "esbin",
+    "mutation_marker": "",
+    "sindarin": "esbin",
+    "spellings": [],
+    "ipa": "'es.bin",
+    "tengwar": "",
+    "cirth": "zf2l@",
+    "english": [
+      "thread (thin)",
+      "tress"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "thing",
+    "ids_chapter": "clothing and grooming",
+    "type": "attested",
+    "source": "Tolkien",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "70778061",
+    "etymology": {
+      "root_refs": [
+        "spinid"
+      ],
+      "primitive": {
+        "form": "spini-",
+        "eldamo_id": "2199562043"
+      },
+      "development": [
+        {
+          "form": "s̩pini",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "3064357955"
+        },
+        {
+          "form": "s̩pine",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2107885715"
+        },
+        {
+          "form": "espine",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "813787869"
+        },
+        {
+          "form": "espin",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1759587217"
+        },
+        {
+          "form": "esbin",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=%E1%B9%A3pini&off=4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D"
+    },
+    "cognates": {
+      "quenya": "ipsin"
+    },
+    "conjugation": null,
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "thin thread, tress",
+    "ids_code": "6.380",
+    "conception": "Key-2016-1310-476",
+    "longman": "true",
+    "ref": "",
+    "notes": "",
+    "references": [
+      "PE17/17, 119"
+    ],
+    "hidden": "longman has thread",
+    "last_modified": "2026-12-19"
+  },
+  {
+    "uuid": "768658FE-B14F-43DA-84FD-C7033593E094",
+    "id": "lhe",
+    "mutation_marker": "",
+    "sindarin": "lhê",
+    "spellings": [],
+    "ipa": "l̥eː",
+    "tengwar": "",
+    "cirth": "sx",
+    "english": [
+      "spider silk",
+      "thread (fine)"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "lhê",
+      "singular": "",
+      "plural": "lhî"
+    },
+    "gender": "",
+    "category": "thing",
+    "ids_chapter": "clothing and grooming",
+    "type": "reconstructed",
+    "source": "Noldorin",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "3487771607",
+    "etymology": {
+      "root_refs": [
+        "slig"
+      ],
+      "primitive": null,
+      "development": [
+        {
+          "form": "sligā",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2753394075"
+        },
+        {
+          "form": "sliga",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "3923357111"
+        },
+        {
+          "form": "l̥iga",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1593810649"
+        },
+        {
+          "form": "l̥ega",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1726791627"
+        },
+        {
+          "form": "l̥eɣa",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "813787869"
+        },
+        {
+          "form": "l̥eɣ",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1053424933"
+        },
+        {
+          "form": "l̥ēɣ",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "4164672875"
+        },
+        {
+          "form": "l̥ē",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=sliga%3A&off=4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D"
+    },
+    "cognates": {
+      "quenya": "lia"
+    },
+    "conjugation": null,
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "fine thread, spider silk",
+    "ids_code": "6.380",
+    "conception": "Key-2016-1310-476",
+    "longman": "true",
+    "ref": "",
+    "notes": "",
+    "references": [
+      "Ety/SLIG"
+    ],
+    "hidden": "longman has thread",
+    "last_modified": "2026-12-19"
   },
   {
     "uuid": "CFB3339E-CFCF-4384-9BB6-7E3E72102FF6",
@@ -42538,6 +42973,81 @@
     "last_modified": "2026-11-18"
   },
   {
+    "uuid": "0369F825-D13E-4E37-847D-4F9E9B1938DD",
+    "id": "rov",
+    "mutation_marker": "",
+    "sindarin": "rov-",
+    "spellings": [],
+    "ipa": "rov",
+    "tengwar": "",
+    "cirth": "Rb4I",
+    "english": [
+      "tear"
+    ],
+    "grammar": [
+      "verb"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "actions",
+    "ids_chapter": "basic actions and technology",
+    "type": "reconstructed",
+    "source": "Gnomish",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "155542755",
+    "etymology": {
+      "root_refs": [
+        "rub"
+      ],
+      "primitive": null,
+      "development": [
+        {
+          "form": "rub",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1726791627"
+        },
+        {
+          "form": "ruv",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2740073851"
+        },
+        {
+          "form": "rov",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": {
+      "class": "basic",
+      "irregular": false
+    },
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "to tear, shred",
+    "ids_code": "9.280",
+    "conception": "Key-2016-1310-304",
+    "longman": "true",
+    "ref": "",
+    "notes": "",
+    "references": [
+      "GL/66"
+    ],
+    "hidden": "pt: rasgar",
+    "last_modified": "2026-12-19"
+  },
+  {
     "uuid": "6E795755-03C9-43F5-BC6C-3BD5A66CEFA0",
     "id": "echad",
     "mutation_marker": "",
@@ -44136,6 +44646,69 @@
     "references": [],
     "hidden": "Longman has \"creep\" (v)",
     "last_modified": "2026-12-09"
+  },
+  {
+    "uuid": "153AA142-2411-458B-8F0E-3F31A678BA24",
+    "id": "ogoda",
+    "mutation_marker": "",
+    "sindarin": "ogoda-",
+    "spellings": [],
+    "ipa": "o.'go.da",
+    "tengwar": "",
+    "cirth": "brb9cI",
+    "english": [
+      "kneel"
+    ],
+    "grammar": [
+      "verb"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "actions",
+    "ids_chapter": "motion",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [],
+      "primitive": null,
+      "development": [
+        {
+          "form": "okota",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2240258959"
+        },
+        {
+          "form": "ogoda",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=okota&off=1617ZT%2C4YMLLL%2CD4SY8V%2CDGIAQL%2CHF6JVP%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1A7WZRV%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D#rule-1A7WZRV"
+    },
+    "cognates": {},
+    "conjugation": {
+      "class": "derived",
+      "irregular": false
+    },
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "to kneel",
+    "ids_code": "10.412",
+    "conception": "Key-2016-1310-231",
+    "longman": "true",
+    "ref": "",
+    "notes": "This neologism is a denominal verb formed from ogod \"knee\", a Neo-Sindarin reconstruction adapted from Gnomish octha (GL/62), cognate with Early Qenya okka (QL/70). The construction follows a remarkably widespread linguistic pattern whereby the verb for kneeling is derived directly from the noun for knee, as exemplified by English kneel, German knien, Portuguese ajoelhar, Spanish arrodillarse, French s'agenouiller and Finnish polvistua. The verbal suffix -a follows the precedent of Sindarin lach \"flame\" and lacha- \"to flame\" (UT/65). The resulting verb is intransitive and semantically neutral, describing the physical act of kneeling without necessarily implying submission, reverence or worship. Its formation within Sindarin avoids relying upon the uncertain primitive ancestry of ogod. (Yet a hypothetical ✶okotā would better account for ogod, following the precedent of ✶lepetā → lebed.)",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-19"
   },
   {
     "uuid": "378711CE-9344-44D7-879F-46682CDF82AA",
