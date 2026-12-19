@@ -30607,16 +30607,16 @@
     "swadesh207": null,
     "leipzig_jakarta": null,
     "definition": "fowl, chicken",
-    "ids_code": "3.500",
-    "conception": "Key-2016-1310-792",
-    "longman": "false",
+    "ids_code": "3.500;3.550",
+    "conception": "Key-2016-1310-792;Key-2016-1310-788",
+    "longman": "",
     "ref": "",
     "notes": "",
     "references": [
       "GL/64"
     ],
     "hidden": "",
-    "last_modified": "2026-12-05"
+    "last_modified": "2026-12-19"
   },
   {
     "uuid": "2084D155-41CE-43AC-9AB8-657B1023AB4D",
@@ -33874,6 +33874,111 @@
     "ref": "",
     "notes": "This word was conceived as a compound of amoth \"shoulder\" and iant \"bridge\", inspired by Welsh pont yr ysgwydd and Bezhta qejas t'ijo, both literally meaning \"bridge of the shoulder\", as well as comparable constructions in Imbabura Quechua and Turkic languages. This metaphor was favoured over that of a \"key\", whose widespread occurrence is largely attributable to the diffusion of Greek κλείς and Latin clavicula, rather than independent lexical innovations. The bridge metaphor describes the anatomical function of the clavicle, connecting the shoulder girdle to the sternum. The word is conceived as an Old Sindarin compound, formed after primitive [ts] had become [θθ], thereby avoiding the development of [sj] into [xʲ]. Its unaffected vowels are presumed to have been preserved or analogically restored owing to the recognisability of its constituent elements, following the precedent of rochbin (WJ/376).",
     "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-19"
+  },
+  {
+    "uuid": "4F27BD1C-6CD3-4912-B644-25FC93FF672A",
+    "id": "ranc",
+    "mutation_marker": "",
+    "sindarin": "ranc",
+    "spellings": [],
+    "ipa": "rank",
+    "tengwar": "",
+    "cirth": "Rcue",
+    "english": [
+      "arm"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "ranc",
+      "singular": "",
+      "plural": "renc"
+    },
+    "gender": "",
+    "category": "body",
+    "ids_chapter": "the body",
+    "type": "reconstructed",
+    "source": "Noldorin",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "1448120011",
+    "etymology": {
+      "root_refs": [
+        "rak"
+      ],
+      "primitive": {
+        "form": "ranku",
+        "eldamo_id": "4288838529"
+      },
+      "development": [
+        {
+          "form": "raŋku",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "3064357955"
+        },
+        {
+          "form": "raŋko",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1683955225"
+        },
+        {
+          "form": "raŋkʰo",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "883570327"
+        },
+        {
+          "form": "raŋxo",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "813787869"
+        },
+        {
+          "form": "raŋx",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1531741019"
+        },
+        {
+          "form": "raŋk",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=raNGku&off=4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D#rule-2TVPSN"
+    },
+    "cognates": {
+      "quenya": "ranko"
+    },
+    "conjugation": null,
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "4.310",
+    "conception": "Key-2016-1310-674",
+    "longman": "true",
+    "ref": "",
+    "notes": "",
+    "references": [
+      "Ety/RAK"
+    ],
     "hidden": "",
     "last_modified": "2026-12-19"
   },
