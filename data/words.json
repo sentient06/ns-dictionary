@@ -55194,6 +55194,309 @@
     "last_modified": "2026-10-16"
   },
   {
+    "uuid": "65248AD6-7FAF-40DF-9D70-8EED71F07285",
+    "id": "thangebas",
+    "mutation_marker": "",
+    "sindarin": "thangebas",
+    "spellings": [],
+    "ipa": "'θan.ge.bas",
+    "tengwar": "",
+    "cirth": "0cdz2cf",
+    "english": [
+      "anxiety",
+      "apprehension"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "emotion",
+    "ids_chapter": "emotions and values",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [],
+      "primitive": null,
+      "development": [],
+      "elements": [
+        {
+          "form": "thangeb",
+          "gloss": "anxious, apprehensive",
+          "type": "adjective"
+        },
+        {
+          "form": "-as",
+          "gloss": "",
+          "type": "abstract noun suffix"
+        }
+      ],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "anxiety, apprehension, persistent worry",
+    "ids_code": "16.330",
+    "conception": "Key-2016-1310-1062",
+    "longman": "true",
+    "ref": "",
+    "notes": "Thangebas \"anxiety, apprehension, worry\". This neologism follows the formation of Latin anxietās \"anxiety\" from anxius \"anxious\", the source of English anxiety, French anxiété, Portuguese ansiedade and Spanish ansiedad. It derives from the proposed adjective thangeb \"anxious\" through the addition of the abstract noun suffix -as, following the precedent of Noldorin bregol \"fierce\" → bregolas \"fierceness\" (Ety/MERÉK). The word denotes psychological tension arising from apprehension about an uncertain outcome, distinguishing it from the more general uneasiness expressed by penídhas.",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-20"
+  },
+  {
+    "uuid": "EAD656A2-FDD7-4F44-9312-000FABB35773",
+    "id": "thangeb",
+    "mutation_marker": "",
+    "sindarin": "thangeb",
+    "spellings": [],
+    "ipa": "'θan.geb",
+    "tengwar": "",
+    "cirth": "0cdz2",
+    "english": [
+      "anxious"
+    ],
+    "grammar": [
+      "adjective"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "emotion",
+    "ids_chapter": "emotion",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [],
+      "primitive": null,
+      "development": [
+        {
+          "form": "thaŋgikwā",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "951924569"
+        },
+        {
+          "form": "θaŋgikwā",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "171120983"
+        },
+        {
+          "form": "θaŋgipā",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2753394075"
+        },
+        {
+          "form": "θaŋgipa",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1593810649"
+        },
+        {
+          "form": "θaŋgepa",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "813787869"
+        },
+        {
+          "form": "θaŋgep",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2240258959"
+        },
+        {
+          "form": "θaŋgeb",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [
+        {
+          "form": "thaŋgā",
+          "gloss": "pressure",
+          "type": "noun"
+        },
+        {
+          "form": "-ikwā",
+          "gloss": "",
+          "type": "adjectival suffix"
+        }
+      ],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=thaNGg.ikwa%3A&off=4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C18HPRET%2C19H0Q4R%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D#rule-8YQN4L"
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "",
+    "conception": "",
+    "longman": "true",
+    "ref": "",
+    "notes": "This neologism takes its inspiration from Latin anxius \"anxious, troubled\", derived from angere \"to constrict, choke, distress\". A comparable semantic development occurred in English worry, ultimately from Old English wyrgan \"to strangle\". The Sindarin adjective combines thang \"pressure, oppression\" (PE17/116), from √THAG \"oppress, crush, press\", with the adjectival suffix -eb (WJ/412). The resulting adjective is understood as describing someone experiencing psychological pressure, specialising in the sense \"anxious\", whilst Noldorin baug \"tyrannous, cruel, oppressive\" (Ety/MBAW) remains available for describing external oppression.",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-20"
+  },
+  {
+    "uuid": "6DA6B90F-E427-4C68-817F-D2415FF588CC",
+    "id": "penidhas",
+    "mutation_marker": "",
+    "sindarin": "penídhas",
+    "spellings": [],
+    "ipa": "pe.'niː.ðas",
+    "tengwar": "",
+    "cirth": "1z@ll!cf",
+    "english": [
+      "unease",
+      "disquiet"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "emotion",
+    "ids_chapter": "emotion",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [],
+      "primitive": null,
+      "development": [
+        {
+          "form": "penezdēassē",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "951924569"
+        },
+        {
+          "form": "penezdeassē",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2753394075"
+        },
+        {
+          "form": "penezdeasse",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1249932447"
+        },
+        {
+          "form": "penēdeasse",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1726791627"
+        },
+        {
+          "form": "penēðeasse",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "3889365613"
+        },
+        {
+          "form": "penīðeasse",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "813787869"
+        },
+        {
+          "form": "penīðeass",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2749565259"
+        },
+        {
+          "form": "penīðass",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1742178057"
+        },
+        {
+          "form": "penīðas",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [
+        {
+          "form": "PEN",
+          "gloss": "lack, be without",
+          "type": "root"
+        },
+        {
+          "form": "ezdē",
+          "gloss": "rest, tranquillity",
+          "type": "noun"
+        },
+        {
+          "form": "-ssē",
+          "gloss": "",
+          "type": "abstract noun suffix"
+        }
+      ],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=pen.ezde%3A.asse%3A&off=4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D"
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "unease, disquiet, lack of inner tranquillity",
+    "ids_code": "",
+    "conception": "",
+    "longman": "",
+    "ref": "",
+    "notes": "This neologism follows the widespread conception of unease as an absence of tranquillity, exemplified by English unease, French inquiétude, Russian беспокойство (bespokójstvo) and Mandarin 不安 (bù'ān). It combines the Sindarin privative prefix pen- \"without, lacking\" (PE17/144-145) with îdh \"rest, repose, peace, tranquillity\" (PE19/91, WJ/403-404) and the abstract noun suffix -as. The long vowel of îdh is presumed to have been preserved under stress. The word denotes a general state of inner disquiet, which may arise without any identifiable cause.",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-20"
+  },
+  {
     "uuid": "AD46702A-00A2-458F-BDB0-0835DD791FD8",
     "id": "ninna",
     "mutation_marker": "",
