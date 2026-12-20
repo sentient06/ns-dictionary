@@ -28080,7 +28080,7 @@
       "PM/358"
     ],
     "hidden": "",
-    "last_modified": "2026-12-19"
+    "last_modified": "2026-12-20"
   },
   {
     "uuid": "91850CD0-31CB-4BFF-B7A5-56D79165044B",
@@ -33983,6 +33983,137 @@
     "last_modified": "2026-12-19"
   },
   {
+    "uuid": "70E2F559-18C3-44D2-A063-DFDC9515AC2A",
+    "id": "rangump",
+    "mutation_marker": "",
+    "sindarin": "rangump",
+    "spellings": [],
+    "ipa": "'ran.gump",
+    "tengwar": "",
+    "cirth": "RcdS61",
+    "english": [
+      "armpit"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "rangump",
+      "singular": "",
+      "plural": "rengymp"
+    },
+    "gender": "",
+    "category": "body",
+    "ids_chapter": "the body",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "rak",
+        "unuk"
+      ],
+      "primitive": null,
+      "development": [
+        {
+          "form": "rankunkwē",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2143444883"
+        },
+        {
+          "form": "raŋkuŋkwē",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "171120983"
+        },
+        {
+          "form": "raŋkumpē",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2753394075"
+        },
+        {
+          "form": "raŋkumpe",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1683955225"
+        },
+        {
+          "form": "raŋkʰumpʰe",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "883570327"
+        },
+        {
+          "form": "raŋxumɸe",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "890563133"
+        },
+        {
+          "form": "raŋxumfe",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "813787869"
+        },
+        {
+          "form": "raŋxumf",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1531741019"
+        },
+        {
+          "form": "raŋxump",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2996915415"
+        },
+        {
+          "form": "raŋgump",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=rankunkwe%3A&off=4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D#rule-1DKAAQF"
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "4.312",
+    "conception": "Key-2016-1310-673",
+    "longman": "false",
+    "ref": "",
+    "notes": "This is a Neo-Sindarin noun meaning \"armpit\", literally \"arm-hollow\". The word takes its inspiration from English armpit, the older English arm-hole, Swedish armhåla \"arm-hollow\" and German Achselhöhle \"shoulder-hollow\", all of which name this anatomical feature after the depression formed where the arm meets the torso. This construction was favoured over \"under-shoulder\" because it describes both the location and the physical shape of the body part. The proposed Primitive Eldarin compound ✶rankunkwē combines the reduced stem of Tolkien's ✶ranku \"arm\" (Ety/RAK) with reconstructed ✶unkwē \"hollow, cavity\", the presumed ancestor of Quenya unquë (Ety/UNUK; LotR/1123). The development of [ŋkw] into [mp] follows the precedent of Sindarin nimp and its Quenya cognate ninquë (PE17/168), whilst the medial [ŋx] develops into [ŋg], yielding rangump.",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-20"
+  },
+  {
     "uuid": "FFE4A8CE-B35F-4C7B-A2FC-25E48C6AAE3C",
     "id": "tyg",
     "mutation_marker": "",
@@ -36505,6 +36636,209 @@
     ],
     "hidden": "bowl",
     "last_modified": "2026-12-18"
+  },
+  {
+    "uuid": "93146884-7643-40BE-9AB5-BB0822C2672C",
+    "id": "olf",
+    "mutation_marker": "",
+    "sindarin": "olf",
+    "spellings": [],
+    "ipa": "olv",
+    "tengwar": "",
+    "cirth": "ba4",
+    "english": [
+      "jug",
+      "pitcher"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "olf",
+      "singular": "",
+      "plural": "ylf"
+    },
+    "gender": "",
+    "category": "thing",
+    "ids_chapter": "food and drink",
+    "type": "reconstructed",
+    "source": "Gnomish",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "1838803015",
+    "etymology": {
+      "root_refs": [
+        "ul"
+      ],
+      "primitive": null,
+      "development": [
+        {
+          "form": "ulmā",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2753394075"
+        },
+        {
+          "form": "ulma",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1593810649"
+        },
+        {
+          "form": "olma",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "813787869"
+        },
+        {
+          "form": "olm",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1951379117"
+        },
+        {
+          "form": "olv",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [
+        {
+          "form": "UL",
+          "gloss": "pour, flow",
+          "type": "root"
+        },
+        {
+          "form": "-mā",
+          "gloss": "",
+          "type": "instrumental suffix"
+        }
+      ],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=ul.ma%3A&off=4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D#rule-1DKAAQF"
+    },
+    "cognates": {
+      "quenya": "ulma"
+    },
+    "conjugation": null,
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "jug, pitcher",
+    "ids_code": "5.340",
+    "conception": "Key-2016-1310-549",
+    "longman": "false",
+    "ref": "",
+    "notes": "",
+    "references": [
+      "GL/74",
+      "QL/97"
+    ],
+    "hidden": "",
+    "last_modified": "2026-12-20"
+  },
+  {
+    "uuid": "0FE13768-F8A9-4380-8446-868E488684D2",
+    "id": "thanc",
+    "mutation_marker": "",
+    "sindarin": "thanc",
+    "spellings": [],
+    "ipa": "θank",
+    "tengwar": "",
+    "cirth": "0cue",
+    "english": [
+      "fork"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "thing",
+    "ids_chapter": "food and drink",
+    "type": "proposed",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "stak"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "fork, implement furnished with two or more prongs",
+    "ids_code": "5.390",
+    "conception": "Key-2016-1310-543",
+    "longman": "true",
+    "ref": "",
+    "notes": "The \"fork\" meaning is a semantic extension of Tolkien's thanc \"forked\", found in Orthanc \"Forked Height\" (UT/400), derived from ✶stankā under √STAK \"split, insert\" (Ety/STAK). The proposed development from \"forked\" to \"a forked implement\" takes inspiration from Persian دوشاخ (došāx), meaning both \"two-horned, bifurcated\" and \"pitchfork\". Tolkien himself employed thanc as a noun meaning \"cleft, break, breach\" in Early Noldorin (PE13/165), providing a precedent for its nominal use.",
+    "references": [],
+    "hidden": "multi",
+    "last_modified": "2026-12-20"
+  },
+  {
+    "uuid": "B0C16781-C79D-4647-830E-9CE5F23BF9AE",
+    "id": "thanc",
+    "mutation_marker": "",
+    "sindarin": "thanc",
+    "spellings": [],
+    "ipa": "",
+    "tengwar": "",
+    "cirth": "",
+    "english": [
+      "forked"
+    ],
+    "grammar": [
+      "adjective"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "condition",
+    "ids_chapter": "condition",
+    "type": "attested",
+    "source": "Tolkien",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "2030798103",
+    "etymology": {
+      "root_refs": [],
+      "primitive": null,
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "",
+    "conception": "",
+    "longman": "",
+    "ref": "",
+    "notes": "",
+    "references": [],
+    "hidden": "multi",
+    "last_modified": "2026-12-20"
   },
   {
     "uuid": "519283EA-EBD1-49B1-AA5F-95BBFE3FC8B3",
@@ -41178,6 +41512,67 @@
     "last_modified": "2026-12-08"
   },
   {
+    "uuid": "E24E762F-C772-4A95-93B6-70DD15D82597",
+    "id": "glaethanc",
+    "mutation_marker": "",
+    "sindarin": "glaethanc",
+    "spellings": [],
+    "ipa": "'glae.θank",
+    "tengwar": "",
+    "cirth": "racz0cue",
+    "english": [
+      "pitchfork"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "",
+    "ids_chapter": "",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "lay",
+        "stak"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [
+        {
+          "form": "glae",
+          "gloss": "grass",
+          "type": "noun"
+        },
+        {
+          "form": "thanc",
+          "gloss": "fork",
+          "type": "noun"
+        }
+      ],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "8.260",
+    "conception": "Key-2016-1310-381",
+    "longman": "false",
+    "ref": "",
+    "notes": "This neologism combines Sindarin glae \"grass\" (TT17/33) with the proposed noun thanc \"fork\", literally meaning \"grass-fork\". Its construction takes inspiration from German Heugabel, Finnish heinähanko and Chinese 乾草叉 (gāncǎochā), all meaning \"hay-fork\". The agricultural implement is thus distinguished from other kinds of forks by the material it is principally used to gather, lift and toss. The word is conceived as a Sindarin compound preserving both constituent forms.",
+    "references": [],
+    "hidden": "pitchfork",
+    "last_modified": "2026-12-20"
+  },
+  {
     "uuid": "F4AF8C1A-1C38-4B35-8FE3-7E9866308CBB",
     "id": "redh",
     "mutation_marker": "",
@@ -43396,6 +43791,110 @@
     ],
     "hidden": "pt: rasgar",
     "last_modified": "2026-12-19"
+  },
+  {
+    "uuid": "9C215F60-D92A-450F-9160-8F6D4D31511D",
+    "id": "heltha",
+    "mutation_marker": "",
+    "sindarin": "heltha-",
+    "spellings": [],
+    "ipa": "'hel.θa",
+    "tengwar": "",
+    "cirth": ".za0cI",
+    "english": [
+      "flay",
+      "skin"
+    ],
+    "grammar": [
+      "verb"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "actions",
+    "ids_chapter": "basic actions and technology",
+    "type": "restored",
+    "source": "Noldorin",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "4168921985",
+    "etymology": {
+      "root_refs": [
+        "skel"
+      ],
+      "primitive": {
+        "form": "skelta-",
+        "eldamo_id": "1868594487"
+      },
+      "development": [
+        {
+          "form": "skelta",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "798037075"
+        },
+        {
+          "form": "sxelta",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1683955225"
+        },
+        {
+          "form": "sxeltʰa",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "883570327"
+        },
+        {
+          "form": "sxelθa",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "3841187313"
+        },
+        {
+          "form": "xelθa",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "4287595571"
+        },
+        {
+          "form": "helθa",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=skelta&off=4YMLLL%2CD4SY8V%2CDGIAQL%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1A7WZRV%2C1DKAAQF%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D#rule-1DKAAQF"
+    },
+    "cognates": {},
+    "conjugation": {
+      "class": "derived",
+      "irregular": false
+    },
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "to flay, to skin",
+    "ids_code": "9.290",
+    "conception": "Key-2016-1310-303",
+    "longman": "false",
+    "ref": "",
+    "notes": "",
+    "references": [
+      "Ety/SKEL",
+      "EtyAC/SKEL"
+    ],
+    "hidden": "pt: esfolar",
+    "last_modified": "2026-12-20"
   },
   {
     "uuid": "6E795755-03C9-43F5-BC6C-3BD5A66CEFA0",
