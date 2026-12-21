@@ -39133,6 +39133,115 @@
     "last_modified": "2026-12-21"
   },
   {
+    "uuid": "1F5EB932-2A99-4450-9631-A8B1948A5F96",
+    "id": "som",
+    "mutation_marker": "",
+    "sindarin": "som",
+    "spellings": [],
+    "ipa": "som",
+    "tengwar": "",
+    "cirth": "fb6",
+    "english": [
+      "dye"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "som",
+      "singular": "",
+      "plural": "sym"
+    },
+    "gender": "",
+    "category": "colour",
+    "ids_chapter": "colour",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "sub"
+      ],
+      "primitive": {
+        "form": "submā",
+        "eldamo_id": ""
+      },
+      "development": [
+        {
+          "form": "submā",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "3882201769"
+        },
+        {
+          "form": "sumbā",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2753394075"
+        },
+        {
+          "form": "sumba",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1593810649"
+        },
+        {
+          "form": "somba",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "813787869"
+        },
+        {
+          "form": "somb",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "868023175"
+        },
+        {
+          "form": "somm",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "3689144303"
+        },
+        {
+          "form": "som",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=subma%3A&im=literal&off=4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D"
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "6.390",
+    "conception": "Key-2016-1310-474",
+    "longman": "false",
+    "ref": "",
+    "notes": "The semantic family for this word includes colour/hue, dye, paint, and pigment. It also includes their respective verbs. These were all derived in tamden as crui, som, pelf, and cruivol.\\n\\nThis neologism is inspired by the association between dyeing and immersion found in several unrelated languages. Ancient Greek βάμμα (bámma) \"dye\", from βάπτω (báptō) \"to dip, immerse, dye\", literally describes that in which something is dipped. A comparable association occurs in Indonesian celup \"dye\", mencelup \"to dye by immersion\" and mencelupkan \"to immerse something in a liquid\", as well as Latin tingere \"to wet, soak, dye\". I propose ✶submā, combining √SUB \"sink, especially in water\", which also yielded Q. sumba- \"to submerge\" (PE22/127), with the instrumental suffix ✶-mā (PE17/106). The resulting noun would originally denote a means or medium of immersion, subsequently specialising in substances used for dyeing. The proposed development is submā → som, with homorganic nasal assimilation (VT42/26) and a-affection accounting for the resulting consonant and vowel.",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-21"
+  },
+  {
     "uuid": "CFB3339E-CFCF-4384-9BB6-7E3E72102FF6",
     "id": "bar-verb",
     "mutation_marker": "mb-",
@@ -65834,7 +65943,7 @@
     },
     "gender": "",
     "category": "arts",
-    "ids_chapter": "arts",
+    "ids_chapter": "basic actions and technology",
     "type": "neologism",
     "source": "Celephinnel",
     "status": "",
@@ -65920,14 +66029,14 @@
     "swadesh207": null,
     "leipzig_jakarta": null,
     "definition": "",
-    "ids_code": "",
-    "conception": "",
+    "ids_code": "9.830",
+    "conception": "Key-2016-1310-259",
     "longman": "false",
     "ref": "",
     "notes": "This is a complicated word to explain. There are 4 intertwined concepts that require disambiguation and careful planning. The concepts are \"likeness\", \"portrait\", \"statue\" and \"sculpture\". There is a fundamental difference between the concepts of \"sculpture\" and \"statue\". First, a sculpture is the broad category, but a statue is a sculpture that represents a recognisable figure, normally a person, an animal, a deity, a mythological being, etc. Most European languages have a pair of words equivalent to these two concepts, and most of these words come from Latin statua and sculptura. Latin statua means a figure \"set up\" or \"erect\", limiting the European etymologies to a single metaphor. My next language of interest is Ancient Greek, which seems to contain a plethora of words for types of statues. One of these seemed particularly good because it shares its concept with other languages: εἰκών (eikṓn) \"likeness\", related to ἔοικα (éoika), \"to resemble, be like\"; it could describe a painted portrait, a sculpted likeness or an image more generally. In the eastern languages, a similar concept can be found in Arabic تمثال (timthāl), meaning \"likeness\", which roughly overlaps with Chinese 人像 (rénxiàng) \"human likeness\", Japanese 像 (zō), and Korean 상 (sang), both meaning \"image, likeness\". This seems like a solid enough foundation for a word meaning \"statue\". However, assuming that Eldarin languages had a primitive word for \"likeness\" with a hypothetical semantic narrowing of \"a fashioned likeness, an image\", and a further proposed specialisation for \"statue\", that creates the need of disambiguating that word from \"likeness\" and that word from \"portrait\". So the solution consists of establishing two fundamental neologisms based on the root √EM \"depict, portray\". The primitive of which are ✶emtā and ✶emalē. The former develops the sense of \"statue\", and the later the sense of \"likeness\". Tolkien described the Primitive Elvish suffix ✶-ta/-tā as denoting a \"single product of an action\" (PE17/52), and the suffix ✶-ălē (PE22/138) as an abstract noun suffix. Therefore I've coined ✶emtā meaning the product of \"portrayal\" or \"depiction\", and I propose that it would evolve into \"statue\", and ✶emalē, similarly meaning \"depiction\", which would retain its stronger ties to the root and mean \"likeness\". The modern versions of these words would be ent and eval.",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-12-02"
+    "last_modified": "2026-12-21"
   },
   {
     "uuid": "6FD257D4-7678-4C64-A34D-4400F6F3F860",
@@ -68759,5 +68868,701 @@
     "references": [],
     "hidden": "longman has way, manner, fashion, method and means",
     "last_modified": "2026-12-19"
+  },
+  {
+    "uuid": "5CAD54EE-7169-43D4-BEF7-661B8E10DCAE",
+    "id": "crui",
+    "mutation_marker": "",
+    "sindarin": "crui",
+    "spellings": [],
+    "ipa": "kruj",
+    "tengwar": "",
+    "cirth": "eRSl",
+    "english": [
+      "colour",
+      "hue"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "colour",
+    "ids_chapter": "colour",
+    "type": "restored",
+    "source": "Gnomish",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "koroy"
+      ],
+      "primitive": {
+        "form": "korójē",
+        "eldamo_id": ""
+      },
+      "development": [
+        {
+          "form": "korójē",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "3648128347"
+        },
+        {
+          "form": "krojē",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2753394075"
+        },
+        {
+          "form": "kroje",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "161840619"
+        },
+        {
+          "form": "kroie",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2010669085"
+        },
+        {
+          "form": "kruie",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "813787869"
+        },
+        {
+          "form": "krui",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=koro%27je%3A&im=literal&off=4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D"
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "colour, hue",
+    "ids_code": "15.610",
+    "conception": "Key-2016-1310-1021",
+    "longman": "true",
+    "ref": "",
+    "notes": "The semantic family for this word includes colour/hue, dye, paint, and pigment. It also includes their respective verbs. These were all derived in tamden as crui, som, pelf, and cruivol.\\n\\nThis is a restoration of Gnomish crui \"colour\", appearing alongside cruim \"coloured\" and cruith \"colour, complexion, appearance\" in the Gnomish Lexicon (GL/27). The semantic relationship between colour and outward appearance finds a particularly interesting parallel in Ancient Greek χροιά (khroiá), meaning \"colour, complexion, surface of the skin\". The phonetic resemblance is also noteworthy, although there is no direct evidence that Tolkien consciously drew inspiration from this word. I propose restoring crui as the general Sindarin noun denoting the perceptible quality of colour, reserving derivatives of ᴺ√KWIL for the practical application of colouring substances.\\n\\nReconstruction of the Gnomish antecedent: Tolkien provided no explicit primitive form for Gnomish crui. However, the Gnome Vowels chart (PE15/13) establishes that accented primitive oi developed into ui, while the development of ✶korolda → crôl \"round\" (GL/27) demonstrates the suppression of an unstressed initial vowel in precisely the required consonantal environment. A particularly convincing parallel is G. fluim \"smoke, reek\" (GL/35), for which Eldamo reconstructs foloim → floim → fluim, suggesting a comparable development of koroim → kroim → cruim \"coloured\". I therefore propose the reconstructed root ᴺ√KOROY \"colour\", with the primitive noun ✶korójē. The medial accentuation and heavy second syllable favour the initial vowel suppression described in PE18/87, allowing the proposed Sindarin development korójē → crui. The root, accentuation and nominal termination remain hypothetical.",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-21"
+  },
+  {
+    "uuid": "0E6CF31E-C82F-485F-A227-E6581445E58C",
+    "id": "pelf",
+    "mutation_marker": "",
+    "sindarin": "pelf",
+    "spellings": [],
+    "ipa": "pelv",
+    "tengwar": "",
+    "cirth": "1za4",
+    "english": [
+      "paint"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "pelf",
+      "singular": "",
+      "plural": "pilf"
+    },
+    "gender": "",
+    "category": "colour",
+    "ids_chapter": "basic actions and technology",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "kwil"
+      ],
+      "primitive": {
+        "form": "kwilmā",
+        "eldamo_id": ""
+      },
+      "development": [
+        {
+          "form": "kwilmā",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "171120983"
+        },
+        {
+          "form": "pilmā",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2753394075"
+        },
+        {
+          "form": "pilma",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1593810649"
+        },
+        {
+          "form": "pelma",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "813787869"
+        },
+        {
+          "form": "pelm",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1951379117"
+        },
+        {
+          "form": "pelv",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=kwilma%3A&im=literal&off=4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D"
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "9.880",
+    "conception": "Key-2016-1310-258",
+    "longman": "true",
+    "ref": "",
+    "notes": "The semantic family for this word includes colour/hue, dye, paint, and pigment. It also includes their respective verbs. These were all derived in tamden as crui, som, pelf, and cruivol.\\n\\nA neologism inspired by the formation of Latin pigmentum \"colouring matter, pigment, paint\", derived from pingere \"to colour, paint\", exemplifying the naming of a substance through the action performed with it. I propose ✶kwilmā, combining Paul Strack's restored √KWIL \"colour\", based on √QILI and its derivatives Q. qile \"hue, colour\", qilya- \"adorn, embellish, colour\" (QL/77) and G. cwil \"hue, tint\" (GL/28), with the instrumental suffix ✶-mā (PE17/106, 180), literally \"that with which one colours\". The proposed development contains a-affection accounting for the change of i to e, and the development of final -lm into -lf paralleling S. ylf \"drinking vessel\" from ✶julmā (WJ/416). The word is a proposed cognate of Luinyelle's Q. quilma \"paint\", coined in 2023.",
+    "references": [],
+    "hidden": "longman has paint (VN?)",
+    "last_modified": "2026-12-21"
+  },
+  {
+    "uuid": "5EC256D5-5CC8-4F5D-A0FD-6136A02B4743",
+    "id": "cruivol",
+    "mutation_marker": "",
+    "sindarin": "cruivol",
+    "spellings": [],
+    "ipa": "'kruj.vol",
+    "tengwar": "",
+    "cirth": "eRSl4ba",
+    "english": [
+      "pigment"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "cruivol",
+      "singular": "",
+      "plural": "cruivyl"
+    },
+    "gender": "",
+    "category": "colour",
+    "ids_chapter": "colour",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "koroy",
+        "mul"
+      ],
+      "primitive": {
+        "form": "korójmulu",
+        "eldamo_id": ""
+      },
+      "development": [
+        {
+          "form": "korójmulu",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "3064357955"
+        },
+        {
+          "form": "korójmulo",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "113345945"
+        },
+        {
+          "form": "koróimulo",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "3648128347"
+        },
+        {
+          "form": "kroimulo",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2010669085"
+        },
+        {
+          "form": "kruimulo",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2740073851"
+        },
+        {
+          "form": "kruimolo",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "813787869"
+        },
+        {
+          "form": "kruimol",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1951379117"
+        },
+        {
+          "form": "kruivol",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=koro%27jmulu&im=literal&off=4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D"
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "",
+    "conception": "",
+    "longman": "",
+    "ref": "",
+    "notes": "The semantic family for this word includes colour/hue, dye, paint, and pigment. It also includes their respective verbs. These were all derived in tamden as crui, som, pelf, and cruivol.\\n\\nThis neologism is inspired by German Farbpulver \"colour powder\", a term employed in traditional paint-making to describe powdered colouring matter before its incorporation into a binding medium. This distinction allows separate words for the pigment itself and the prepared paint. I propose the ancient compound ✶korójmulu, combining ᴺ√KOROY \"colour\", reconstructed from G. crui (GL/27), with ✶mulu \"fine powder\", the ancestral stem of Q. mulo (mulu-) \"dust\" (PE21/10-11). The latter is supported by Q. mul (muld-) \"fine powder\", derived from ᴱ√MULU \"grind fine\" (QL/63), and probably related to the later Q. mulë \"meal\" (PE17/115). The proposed development preserves the diphthong ui while lowering the isolated short u of the second element and subsequently leniting intervocalic m to v.",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-21"
+  },
+  {
+    "uuid": "DFB1DBF1-1218-40C4-9B2F-7D36C8238AB4",
+    "id": "cruia",
+    "mutation_marker": "",
+    "sindarin": "cruia-",
+    "spellings": [],
+    "ipa": "kruja",
+    "tengwar": "",
+    "cirth": "eRSlcI",
+    "english": [
+      "colour"
+    ],
+    "grammar": [
+      "verb"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "colour",
+    "ids_chapter": "colour",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "koroy"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "to colour, impart colour to",
+    "ids_code": "",
+    "conception": "",
+    "longman": "",
+    "ref": "",
+    "notes": "This is a neologism based on the reconstructed root ᴺ√KOROY \"colour\", proposed as the ancestor of Gnomish crui \"colour\", cruim \"coloured\" and cruith \"colour, complexion, appearance\" (GL/27). The semantic relationship between the noun and the verb parallels Latin color \"colour\" and colōrāre \"to colour, impart colour to\". I propose the primitive verb ✶korójā-, formed with the active verbal suffix ✶-ā (PE17/104), yielding cruia-. The resulting formation finds a structural parallel in S. cuia- \"to live\", derived from √KOY (PE17/102). The verb is intended to describe the general imparting of colour, whether through natural or artificial means, leaving the specialised processes of dyeing and painting to separate verbs.",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-21"
+  },
+  {
+    "uuid": "287248BC-ED90-40EE-A2E6-39C2BAAFA55C",
+    "id": "somma",
+    "mutation_marker": "",
+    "sindarin": "somma-",
+    "spellings": [],
+    "ipa": "soma",
+    "tengwar": "",
+    "cirth": "fb66cI",
+    "english": [
+      "dye"
+    ],
+    "grammar": [
+      "verb"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "colour",
+    "ids_chapter": "colour",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "sub"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "to dye",
+    "ids_code": "",
+    "conception": "",
+    "longman": "",
+    "ref": "",
+    "notes": "This is proposed as a later denominal formation from som \"dye\", ultimately derived from √SUB \"sink, especially in water\" (PE22/127). Its semantic inspiration follows Ancient Greek βάπτω \"to dip, dye\" and Indonesian mencelup \"to dip, dye by immersion\". The verb is assumed to have developed after the noun ✶submā → som had undergone a-affection and acquired its specialised meaning, preserving its established vowel and restoring the historical medial mm resulting from bm (VT42/26, PE22/148). A structural parallel is found in S. lam \"echo\" and the reconstructed verb lamma- \"to echo\", inferred from Lammad (WJ/192). The analogical formation som(m)- + -a- was preferred over alternatives employing -ia-, which introduce uncertainties concerning the chronology of i-affection and the development of the resulting consonant clusters. This treatment also preserves the distinction from summa- \"to sink\", an independently formed verb retaining the original root vowel.",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-21"
+  },
+  {
+    "uuid": "9BA65BBC-A6E3-4D8B-BDF8-6E3B6F9BF0C7",
+    "id": "pelva",
+    "mutation_marker": "",
+    "sindarin": "pelva-",
+    "spellings": [],
+    "ipa": "'pel.va",
+    "tengwar": "",
+    "cirth": "1za4cI",
+    "english": [
+      "paint (a surface)"
+    ],
+    "grammar": [
+      "verb"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "colour",
+    "ids_chapter": "basic actions and technology",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "kwil"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [
+        {
+          "form": "pelf",
+          "gloss": "paint",
+          "type": "noun"
+        },
+        {
+          "form": "-a-",
+          "gloss": "",
+          "type": "verbal suffix"
+        }
+      ],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "to paint",
+    "ids_code": "9.890",
+    "conception": "Key-2016-1310-256",
+    "longman": "true",
+    "ref": "",
+    "notes": "A neologism derived from another neologism pelf \"paint\", itself derived from √KWIL \"colour\" with the instrumental suffix ✶-mā, comparable to Luinyelle's Q. quilma \"paint\". The distinction between applying paint to a surface and producing an artistic representation is inspired by German streichen \"to paint, coat\" and malen \"to paint, depict\". I propose a relatively recent denominative formation by the addition of the verbal suffix -a- to pelf, comparable to S. lach \"flame\" and lacha- \"to flame\" (UT/65). An ancient verbal formation ✶kwilmā- would be problematic, since a-affection appears generally to have been suppressed in verbal paradigms, possibly through analogy with inflected forms, and might consequently have yielded pilva-. A later derivation preserves the vowel of the established noun, with the alternation between final f and medial v being purely orthographic.",
+    "references": [],
+    "hidden": "longman has paint (VN?)",
+    "last_modified": "2026-12-21"
+  },
+  {
+    "uuid": "B4584DA9-102F-4921-96A0-B2E031C3CB78",
+    "id": "pelvemma",
+    "mutation_marker": "",
+    "sindarin": "pelvemma-",
+    "spellings": [],
+    "ipa": "'pel.ve.ma",
+    "tengwar": "",
+    "cirth": "1za4z66cI",
+    "english": [
+      "paint (a painting)"
+    ],
+    "grammar": [
+      "verb"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "colour",
+    "ids_chapter": "basic actions and technology",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "kwil",
+        "em"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [
+        {
+          "form": "pelf",
+          "gloss": "paint",
+          "type": "noun"
+        },
+        {
+          "form": "emma-",
+          "gloss": "to portray",
+          "type": "verb"
+        }
+      ],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "to paint, portray in paint",
+    "ids_code": "9.890",
+    "conception": "Key-2016-1310-256",
+    "longman": "true",
+    "ref": "",
+    "notes": "A neologism combining ᴺS. pelf \"paint\" with ᴺS. emma- \"to depict, portray\", inspired by the distinction between German streichen \"to coat with paint\" and malen \"to paint a picture\". The second element is an adaptation of Arael's ᴺS. emma- \"to paint, draw\", whose meaning I would broaden to encompass that of Tolkien's original root √EM \"depict, portray\" (PE17/179), thereby preserving its applicability to other forms of artistic representation. Its proposed primitive form ✶embā- finds a particularly close morphological and phonological parallel in ✶tambā́- → N. tamma- \"to knock\" (Ety/TAM, VT46/17). The compound specifies the medium through which the depiction is accomplished, literally meaning \"to portray in paint\". I propose a relatively recent compound, since an ancient formation would probably have prevented the a-affection responsible for the vowel of pelf, potentially yielding pilvemma-, comparable to Tolkien's explanation of gil- in Gil-galad (PE17/152).",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-21"
+  },
+  {
+    "uuid": "B398C191-D70B-45D2-A927-7220D9F51228",
+    "id": "emma",
+    "mutation_marker": "",
+    "sindarin": "emma-",
+    "spellings": [],
+    "ipa": "ema",
+    "tengwar": "",
+    "cirth": "z66cI",
+    "english": [
+      "depict",
+      "portray"
+    ],
+    "grammar": [
+      "verb"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "colour",
+    "ids_chapter": "colour",
+    "type": "repurposed",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "918305449",
+    "etymology": {
+      "root_refs": [
+        "em"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "to depict, portray",
+    "ids_code": "",
+    "conception": "",
+    "longman": "",
+    "ref": "",
+    "notes": "A neologism originally coined by Arael, meaning \"to paint, draw\", derived from √EM \"depict, portray\" (PE17/179). I propose broadening its meaning to reflect the original sense of Tolkien's root, thereby encompassing the representation of a subject through any artistic medium, including drawing, painting, engraving and sculpture. This allows more specialised verbs to be formed by specifying the medium or technique employed, as in ᴺS. pelvemma- \"to portray in paint\". I reconstruct its primitive form as ✶embā-, by analogy with ᴹ√TAM \"knock\" > ᴹ✶tambā́- > N. tamma- \"to knock\" (Ety/TAM, VT46/17), exhibiting the regular assimilation of medial mb to mm.",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-21"
+  },
+  {
+    "uuid": "CB6C816C-16CA-4393-B273-AF0BB5FB9B2C",
+    "id": "pelvem",
+    "mutation_marker": "",
+    "sindarin": "pelvem",
+    "spellings": [],
+    "ipa": "'pel.vem",
+    "tengwar": "",
+    "cirth": "1za4z6",
+    "english": [
+      "painting"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "pelvem",
+      "singular": "",
+      "plural": "pelvim"
+    },
+    "gender": "",
+    "category": "colour",
+    "ids_chapter": "colour",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "kwil",
+        "em"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "painting, painted picture",
+    "ids_code": "",
+    "conception": "",
+    "longman": "",
+    "ref": "",
+    "notes": "A neologism combining ᴺS. pelf \"paint\" with ᴺS. em \"picture, image\", literally meaning \"paint-picture\". Its construction is inspired by compounds such as German Ölbild \"oil painting\", literally \"oil-picture\", in which the medium of representation qualifies the resulting image. I propose a relatively recent compound to preserve the a-affection responsible for the vowel of pelf, with its final f becoming orthographic v in medial position. The noun designates the finished artistic work, corresponding to the verb ᴺS. pelvemma- \"to portray in paint\", whilst its verbal noun pelvemmad describes the activity of painting.",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-21"
+  },
+  {
+    "uuid": "668FAE60-C140-4DF8-8C2C-E6B5D07FEF90",
+    "id": "em",
+    "mutation_marker": "",
+    "sindarin": "em",
+    "spellings": [],
+    "ipa": "em",
+    "tengwar": "",
+    "cirth": "z6",
+    "english": [
+      "picture",
+      "image"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "em",
+      "singular": "",
+      "plural": "im"
+    },
+    "gender": "",
+    "category": "colour",
+    "ids_chapter": "colour",
+    "type": "repurposed",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "2305689881",
+    "etymology": {
+      "root_refs": [
+        "em"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {
+      "quenya": "emma"
+    },
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "picture, image",
+    "ids_code": "",
+    "conception": "",
+    "longman": "",
+    "ref": "",
+    "notes": "A neologism coined by Fiona Jallings as the Sindarin cognate of Q. emma \"picture\", derived from √EM \"depict, portray\" (PE17/179). The Quenya noun appears in Tolkien's indemma \"mind-picture\" and quantemma \"facsimile\", the latter explicitly encompassing visual reproductions accomplished by any means (PE17/174, 179). I propose retaining this broad semantic scope, allowing em to describe a visual representation independently of the medium employed in its creation, while permitting further specialisation through compounds. This approach is already exemplified by ᴺS. aerem \"icon\" and mínem \"motion picture\".",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-21"
   }
 ]
