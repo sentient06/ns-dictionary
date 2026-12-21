@@ -77,6 +77,15 @@ function escapeHtml(s) {
   return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 }
 
+function formatNotes(text) {
+  if (!text) return '';
+  return escapeHtml(text.replace(/\r\n?/g, '\n'))
+    .replace(/\*\*\*([^\s*](?:[^*\n]*?[^\s*])?)\*\*\*/g, '<strong><em>$1</em></strong>')
+    .replace(/\*\*([^\s*](?:[^*\n]*?[^\s*])?)\*\*/g, '<strong>$1</strong>')
+    .replace(/\*([^\s*](?:[^*\n]*?[^\s*])?)\*/g, '<em>$1</em>')
+    .replace(/\n/g, '<br>');
+}
+
 /** Normalize to NFD so stacked combining marks render correctly */
 function nfd(s) {
   return s ? s.normalize('NFD') : '';
@@ -361,6 +370,7 @@ function prepareWordData(word, rootsMap) {
     primitive_eldamo_id,
     has_development,
     development_html,
+    notes_html: formatNotes(word.notes),
     has_elements: !!(word.etymology?.elements?.length),
     has_cognates: cognates_list.length > 0,
     cognates_list,
