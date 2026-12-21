@@ -3078,7 +3078,7 @@
     "gender": "",
     "category": "dimensions",
     "ids_chapter": "spatial relations",
-    "type": "reconstructed",
+    "type": "restored",
     "source": "Noldorin",
     "status": "",
     "noldorin_form": "",
@@ -3106,7 +3106,7 @@
       "PE23/26"
     ],
     "hidden": "",
-    "last_modified": "2026-08-14"
+    "last_modified": "2026-12-21"
   },
   {
     "uuid": "93E41EA9-169C-4B99-AD3B-039815AB2078",
@@ -3695,7 +3695,7 @@
     "gender": "",
     "category": "dimensions",
     "ids_chapter": "spatial relations",
-    "type": "reconstructed",
+    "type": "restored",
     "source": "Noldorin",
     "status": "",
     "noldorin_form": "",
@@ -3786,7 +3786,7 @@
       "RS/462"
     ],
     "hidden": "",
-    "last_modified": "2026-08-14"
+    "last_modified": "2026-12-21"
   },
   {
     "uuid": "7F0201CC-557C-4368-A9B4-564A2B6A8AD9",
@@ -3933,7 +3933,7 @@
     "gender": "",
     "category": "dimensions",
     "ids_chapter": "spatial relations",
-    "type": "reconstructed",
+    "type": "restored",
     "source": "Noldorin",
     "status": "",
     "noldorin_form": "",
@@ -4005,7 +4005,7 @@
       "Ety/AK"
     ],
     "hidden": "Unknown suffix -rā",
-    "last_modified": "2026-08-14"
+    "last_modified": "2026-12-21"
   },
   {
     "uuid": "05576E49-F09D-4B04-9EDA-3E8F259749C9",
@@ -4708,7 +4708,7 @@
     "gender": "",
     "category": "people",
     "ids_chapter": "kinship",
-    "type": "reconstructed",
+    "type": "restored",
     "source": "Noldorin",
     "status": "",
     "noldorin_form": "",
@@ -4796,7 +4796,7 @@
       "Ety/KHER"
     ],
     "hidden": "Unkown suffix -se",
-    "last_modified": "2026-08-14"
+    "last_modified": "2026-12-21"
   },
   {
     "uuid": "890FB401-E5DA-4CB6-A468-212A5D31D3BB",
@@ -4970,7 +4970,7 @@
     "gender": "",
     "category": "people",
     "ids_chapter": "kinship",
-    "type": "reconstructed",
+    "type": "restored",
     "source": "Noldorin",
     "status": "",
     "noldorin_form": "",
@@ -5079,7 +5079,7 @@
       "Ety/KHER"
     ],
     "hidden": "",
-    "last_modified": "2026-08-18"
+    "last_modified": "2026-12-21"
   },
   {
     "uuid": "8EECCF0B-BC16-4494-BCF4-215F6A985FDA",
@@ -5404,7 +5404,7 @@
     "type": "reconstructed",
     "source": "Noldorin",
     "status": "",
-    "noldorin_form": "",
+    "noldorin_form": "lhim",
     "eldamo_id": "2873279651",
     "etymology": {
       "root_refs": [
@@ -5497,7 +5497,7 @@
       "Ety/LIW, LOK"
     ],
     "hidden": "",
-    "last_modified": "2026-12-12"
+    "last_modified": "2026-12-21"
   },
   {
     "uuid": "7736ACC0-8A25-4CCD-8353-6BF3F54558A5",
@@ -8445,7 +8445,7 @@
     "gender": "",
     "category": "body",
     "ids_chapter": "the body",
-    "type": "reconstructed",
+    "type": "restored",
     "source": "Noldorin",
     "status": "",
     "noldorin_form": "",
@@ -8478,7 +8478,7 @@
       "PE13/137, 160"
     ],
     "hidden": "",
-    "last_modified": "2026-08-12"
+    "last_modified": "2026-12-21"
   },
   {
     "uuid": "6A2839C5-0D72-42C3-B1C8-C9EFB12D21E9",
@@ -8506,7 +8506,7 @@
     "type": "reconstructed",
     "source": "Noldorin",
     "status": "",
-    "noldorin_form": "",
+    "noldorin_form": "thalf",
     "eldamo_id": "2187777449",
     "etymology": {
       "root_refs": [],
@@ -8595,7 +8595,7 @@
       "PE13/153"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-21"
   },
   {
     "uuid": "AA9C1C08-BC77-45BE-A3ED-D69C1C5E6B3E",
@@ -8623,7 +8623,7 @@
     "type": "reconstructed",
     "source": "Noldorin",
     "status": "",
-    "noldorin_form": "",
+    "noldorin_form": "blé",
     "eldamo_id": "2512514975",
     "etymology": {
       "root_refs": [
@@ -8716,7 +8716,7 @@
       "PE13/139"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-21"
   },
   {
     "uuid": "B7EC34A1-8C93-41BF-9C92-E0D909A63D1C",
@@ -8744,7 +8744,7 @@
     "type": "reconstructed",
     "source": "Noldorin",
     "status": "",
-    "noldorin_form": "",
+    "noldorin_form": "blé",
     "eldamo_id": "2512514975",
     "etymology": {
       "root_refs": [
@@ -8837,7 +8837,7 @@
       "PE13/139"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-21"
   },
   {
     "uuid": "10255EDF-93F0-42D1-883E-1C948B15A288",
@@ -10026,7 +10026,7 @@
     "gender": "",
     "category": "body",
     "ids_chapter": "the body",
-    "type": "reconstructed",
+    "type": "restored",
     "source": "Noldorin",
     "status": "",
     "noldorin_form": "",
@@ -10122,7 +10122,7 @@
       "Ety/NEÑ-WI"
     ],
     "hidden": "",
-    "last_modified": "2026-11-27"
+    "last_modified": "2026-12-21"
   },
   {
     "uuid": "2B819CA0-9A5F-4B27-8FC1-6743A21502C4",
@@ -10262,7 +10262,7 @@
     "type": "reconstructed",
     "source": "Noldorin",
     "status": "",
-    "noldorin_form": "",
+    "noldorin_form": "bunn",
     "eldamo_id": "320573233",
     "etymology": {
       "root_refs": [],
@@ -10285,7 +10285,7 @@
     "notes": "",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-21"
   },
   {
     "uuid": "3038151B-0044-4993-A42B-5F8C166F2479",
@@ -10313,7 +10313,7 @@
     "type": "reconstructed",
     "source": "Noldorin",
     "status": "",
-    "noldorin_form": "",
+    "noldorin_form": "bunn",
     "eldamo_id": "320573233",
     "etymology": {
       "root_refs": [
@@ -10374,7 +10374,7 @@
       "Ety/MBUD"
     ],
     "hidden": "",
-    "last_modified": "2026-11-27"
+    "last_modified": "2026-12-21"
   },
   {
     "uuid": "2978AF6C-D0CE-4A6A-B631-8E5A56E5DA8E",
@@ -11714,7 +11714,7 @@
     "type": "reconstructed",
     "source": "Noldorin",
     "status": "",
-    "noldorin_form": "",
+    "noldorin_form": "girdh",
     "eldamo_id": "1411126939",
     "etymology": {
       "root_refs": [],
@@ -11771,7 +11771,7 @@
       "PE13/144, 161"
     ],
     "hidden": "",
-    "last_modified": "2026-10-24"
+    "last_modified": "2026-12-21"
   },
   {
     "uuid": "2703D957-8FE3-4D68-B046-A0F6DA5B8EAD",
@@ -12088,7 +12088,7 @@
     "type": "reconstructed",
     "source": "Noldorin",
     "status": "",
-    "noldorin_form": "",
+    "noldorin_form": "alm",
     "eldamo_id": "3591368295",
     "etymology": {
       "root_refs": [
@@ -12115,7 +12115,7 @@
       "PE13/136"
     ],
     "hidden": "Longman has \"back\" (generic)",
-    "last_modified": "2026-08-19"
+    "last_modified": "2026-12-21"
   },
   {
     "uuid": "F108F0EE-4B25-493D-9AAB-38771D087703",
@@ -12136,7 +12136,7 @@
     "gender": "",
     "category": "body",
     "ids_chapter": "the body",
-    "type": "reconstructed",
+    "type": "restored",
     "source": "Noldorin",
     "status": "",
     "noldorin_form": "",
@@ -12214,7 +12214,7 @@
       "PE13/154"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-21"
   },
   {
     "uuid": "88725EBC-4576-4FA6-B762-BA5C9190378B",
@@ -12242,7 +12242,7 @@
     "type": "reconstructed",
     "source": "Noldorin",
     "status": "",
-    "noldorin_form": "",
+    "noldorin_form": "ambos",
     "eldamo_id": "1263784737",
     "etymology": {
       "root_refs": [],
@@ -12268,7 +12268,7 @@
       "GL/19, 27"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-21"
   },
   {
     "uuid": "0D89F5EA-74AD-40CF-8F82-7CB806B3FABB",
@@ -12819,7 +12819,7 @@
     "gender": "",
     "category": "actions",
     "ids_chapter": "the body",
-    "type": "reconstructed",
+    "type": "restored",
     "source": "Noldorin",
     "status": "",
     "noldorin_form": "",
@@ -12874,7 +12874,7 @@
       "PE13/162-163"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-21"
   },
   {
     "uuid": "6D285BEC-BF8F-43D3-9745-A2185DF00ED3",
@@ -15246,7 +15246,7 @@
     "type": "reconstructed",
     "source": "Noldorin",
     "status": "",
-    "noldorin_form": "",
+    "noldorin_form": "har-",
     "eldamo_id": "1733413989",
     "etymology": {
       "root_refs": [
@@ -15278,7 +15278,7 @@
       "AotH/56"
     ],
     "hidden": "",
-    "last_modified": "2026-10-24"
+    "last_modified": "2026-12-21"
   },
   {
     "uuid": "42402FA9-442C-4CBD-8D3B-696320863E2F",
@@ -16578,7 +16578,7 @@
     "type": "reconstructed",
     "source": "Noldorin",
     "status": "",
-    "noldorin_form": "",
+    "noldorin_form": "lhoda-",
     "eldamo_id": "4219826861",
     "etymology": {
       "root_refs": [
@@ -16632,7 +16632,7 @@
       "EtyAC/LUT"
     ],
     "hidden": "",
-    "last_modified": "2026-11-03"
+    "last_modified": "2026-12-21"
   },
   {
     "uuid": "FFB873C6-1503-4216-84F4-B1919DFBB9E4",
@@ -21898,7 +21898,7 @@
     "type": "reconstructed",
     "source": "Noldorin",
     "status": "",
-    "noldorin_form": "",
+    "noldorin_form": "foeg",
     "eldamo_id": "3029467531",
     "etymology": {
       "root_refs": [
@@ -21999,7 +21999,7 @@
       "Ety/SPAY"
     ],
     "hidden": "Longman has bad, mean, poor",
-    "last_modified": "2026-07-30"
+    "last_modified": "2026-12-21"
   },
   {
     "uuid": "7F4180C1-22BA-477E-BA9F-D8205BCDA05A",
@@ -22366,7 +22366,7 @@
     "type": "reconstructed",
     "source": "Noldorin",
     "status": "",
-    "noldorin_form": "",
+    "noldorin_form": "hmael",
     "eldamo_id": "",
     "etymology": {
       "root_refs": [],
@@ -22381,7 +22381,7 @@
     "swadesh100": null,
     "swadesh207": null,
     "leipzig_jakarta": null,
-    "definition": "",
+    "definition": "a stain, unwanted mark",
     "ids_code": "",
     "conception": "",
     "longman": "",
@@ -22389,7 +22389,7 @@
     "notes": "",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-21"
   },
   {
     "uuid": "EA0E160E-F77E-4525-BA50-459C3188E109",
@@ -30314,7 +30314,7 @@
     "type": "reconstructed",
     "source": "Noldorin",
     "status": "",
-    "noldorin_form": "",
+    "noldorin_form": "bregil",
     "eldamo_id": "1183869111",
     "etymology": {
       "root_refs": [
@@ -30379,7 +30379,7 @@
     "notes": "",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-10-28"
+    "last_modified": "2026-12-21"
   },
   {
     "uuid": "1869605B-51BB-4899-98E0-26D862C04806",
@@ -34095,7 +34095,7 @@
     "type": "reconstructed",
     "source": "Noldorin",
     "status": "",
-    "noldorin_form": "",
+    "noldorin_form": "rhanc",
     "eldamo_id": "1448120011",
     "etymology": {
       "root_refs": [
@@ -34172,7 +34172,7 @@
       "Ety/RAK"
     ],
     "hidden": "",
-    "last_modified": "2026-12-19"
+    "last_modified": "2026-12-21"
   },
   {
     "uuid": "70E2F559-18C3-44D2-A063-DFDC9515AC2A",
@@ -35691,7 +35691,7 @@
     "type": "reconstructed",
     "source": "Noldorin",
     "status": "",
-    "noldorin_form": "",
+    "noldorin_form": "faus",
     "eldamo_id": "1043773193",
     "etymology": {
       "root_refs": [
@@ -35720,7 +35720,7 @@
       "PE13/143"
     ],
     "hidden": "",
-    "last_modified": "2026-08-15"
+    "last_modified": "2026-12-21"
   },
   {
     "uuid": "C7DDEFC1-E174-4EE6-8352-78A8A294D600",
@@ -37105,13 +37105,13 @@
     "conception": "Key-2016-1310-549",
     "longman": "false",
     "ref": "",
-    "notes": "",
+    "notes": "The plural of \"olf\" is \"ylf\", which is the word for \"cup\" in both singular and plural. It is a genuine case of plural homonymy, made particularly inconvenient by both words belonging to the same semantic field. A possible solution is to employing the augmentative suffix -on on olf, since a jug is generally a larger vessel. In the singular it would be \"olvon\" and in the plural, \"elvyn\".",
     "references": [
       "GL/74",
       "QL/97"
     ],
     "hidden": "",
-    "last_modified": "2026-12-20"
+    "last_modified": "2026-12-21"
   },
   {
     "uuid": "BD46879F-92A0-489F-825E-2670A3D6BD84",
@@ -37207,7 +37207,7 @@
     "conception": "Key-2016-1310-547",
     "longman": "true",
     "ref": "",
-    "notes": "",
+    "notes": "The plural of \"olf\", the word for \"jug, pitcher\" is also \"ylf\". It is a genuine case of plural homonymy, made particularly inconvenient by both words belonging to the same semantic field. A possible solution is to employing the augmentative suffix -on on olf, since a jug is generally a larger vessel. In the singular it would be \"olvon\" and in the plural, \"elvyn\".",
     "references": [
       "WJ/416"
     ],
@@ -39040,7 +39040,7 @@
     "type": "reconstructed",
     "source": "Noldorin",
     "status": "",
-    "noldorin_form": "",
+    "noldorin_form": "thlê",
     "eldamo_id": "3487771607",
     "etymology": {
       "root_refs": [
@@ -39130,7 +39130,7 @@
       "Ety/SLIG"
     ],
     "hidden": "longman has thread",
-    "last_modified": "2026-12-19"
+    "last_modified": "2026-12-21"
   },
   {
     "uuid": "CFB3339E-CFCF-4384-9BB6-7E3E72102FF6",
@@ -41996,10 +41996,14 @@
     "grammar": [
       "noun"
     ],
-    "inflection": null,
+    "inflection": {
+      "base": "glaethanc",
+      "singular": "",
+      "plural": "glaethenc"
+    },
     "gender": "",
-    "category": "",
-    "ids_chapter": "",
+    "category": "tool",
+    "ids_chapter": "agriculture and vegetation",
     "type": "neologism",
     "source": "Celephinnel",
     "status": "",
@@ -42040,7 +42044,7 @@
     "notes": "This neologism combines Sindarin glae \"grass\" (TT17/33) with the proposed noun thanc \"fork\", literally meaning \"grass-fork\". Its construction takes inspiration from German Heugabel, Finnish heinähanko and Chinese 乾草叉 (gāncǎochā), all meaning \"hay-fork\". The agricultural implement is thus distinguished from other kinds of forks by the material it is principally used to gather, lift and toss. The word is conceived as a Sindarin compound preserving both constituent forms.",
     "references": [],
     "hidden": "pitchfork",
-    "last_modified": "2026-12-20"
+    "last_modified": "2026-12-21"
   },
   {
     "uuid": "F4AF8C1A-1C38-4B35-8FE3-7E9866308CBB",
@@ -42064,7 +42068,7 @@
     "type": "reconstructed",
     "source": "Noldorin",
     "status": "",
-    "noldorin_form": "",
+    "noldorin_form": "rhedh-",
     "eldamo_id": "218472163",
     "etymology": {
       "root_refs": [
@@ -42125,7 +42129,7 @@
       "Ety/RED"
     ],
     "hidden": "",
-    "last_modified": "2026-08-17"
+    "last_modified": "2026-12-21"
   },
   {
     "uuid": "2D571317-9B86-4574-9310-B123CB93EC0C",
@@ -45525,7 +45529,7 @@
     "type": "reconstructed",
     "source": "Noldorin",
     "status": "",
-    "noldorin_form": "",
+    "noldorin_form": "nuv-",
     "eldamo_id": "2900548937",
     "etymology": {
       "root_refs": [
@@ -45581,7 +45585,7 @@
       "PE13/151, 161"
     ],
     "hidden": "",
-    "last_modified": "2026-11-18"
+    "last_modified": "2026-12-21"
   },
   {
     "uuid": "282A94A9-00C1-4476-B0F3-708C78547C66",
@@ -45815,7 +45819,7 @@
     "type": "reconstructed",
     "source": "Noldorin",
     "status": "",
-    "noldorin_form": "",
+    "noldorin_form": "rhenia-",
     "eldamo_id": "429730693",
     "etymology": {
       "root_refs": [
@@ -45888,7 +45892,7 @@
       "Ety/RAM"
     ],
     "hidden": "Longman has \"sail\", not clear whether v or n",
-    "last_modified": "2026-11-25"
+    "last_modified": "2026-12-21"
   },
   {
     "uuid": "C0795845-BE68-4F5E-9117-4278F2884868",
@@ -47407,7 +47411,7 @@
     "type": "reconstructed",
     "source": "Noldorin",
     "status": "",
-    "noldorin_form": "",
+    "noldorin_form": "bagarth",
     "eldamo_id": "1253489419",
     "etymology": {
       "root_refs": [
@@ -47435,7 +47439,7 @@
       "GL/21"
     ],
     "hidden": "",
-    "last_modified": "2026-11-30"
+    "last_modified": "2026-12-21"
   },
   {
     "uuid": "57CB91B0-D845-4C96-A9E6-04A07367DAEB",
@@ -48324,7 +48328,7 @@
     "type": "reconstructed",
     "source": "Noldorin",
     "status": "",
-    "noldorin_form": "",
+    "noldorin_form": "haf-",
     "eldamo_id": "2065886281",
     "etymology": {
       "root_refs": [
@@ -48356,7 +48360,7 @@
       "EtyAC/KHAM"
     ],
     "hidden": "",
-    "last_modified": "2026-10-03"
+    "last_modified": "2026-12-21"
   },
   {
     "uuid": "0C732AC9-7F03-4F90-9C36-9DEC37FA51F1",
@@ -51408,7 +51412,7 @@
     "type": "reconstructed",
     "source": "Noldorin",
     "status": "",
-    "noldorin_form": "",
+    "noldorin_form": "lhagr",
     "eldamo_id": "2767761975",
     "etymology": {
       "root_refs": [
@@ -51441,7 +51445,7 @@
       "EtyAC/LAK²"
     ],
     "hidden": "",
-    "last_modified": "2026-07-27"
+    "last_modified": "2026-12-21"
   },
   {
     "uuid": "D1CB3E2F-59D7-4B01-B5CC-8549DCB3679C",
