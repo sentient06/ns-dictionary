@@ -26800,6 +26800,67 @@
     "last_modified": "2026-12-19"
   },
   {
+    "uuid": "4CDA2221-AE2C-4A83-9816-F060667F6FB8",
+    "id": "rast-geography",
+    "mutation_marker": "",
+    "sindarin": "rast",
+    "spellings": [],
+    "ipa": "rast",
+    "tengwar": "",
+    "cirth": "Rcf8",
+    "english": [
+      "cape (geography)",
+      "headland",
+      "point (geography)",
+      "promontory",
+      "shore"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "rast",
+      "singular": "",
+      "plural": "rest"
+    },
+    "gender": "",
+    "category": "geography",
+    "ids_chapter": "the physical world",
+    "type": "attested",
+    "source": "Tolkien",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "3930209269",
+    "etymology": {
+      "root_refs": [
+        "ras"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {
+      "quenya": "hresta"
+    },
+    "conjugation": null,
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "cape; headland, peninsula or promontory extending into a body of water, usually a sea; shore",
+    "ids_code": "1.343",
+    "conception": "Key-2016-1310-941",
+    "longman": "false",
+    "ref": "",
+    "notes": "",
+    "references": [
+      "WJ/190"
+    ],
+    "hidden": "",
+    "last_modified": "2026-12-21"
+  },
+  {
     "uuid": "BF24F2EC-4AA0-4569-8D7F-1C74A67E28FB",
     "id": "taw",
     "mutation_marker": "",
@@ -27945,7 +28006,8 @@
       "quettamorphosis_url": ""
     },
     "cognates": {
-      "quenya": "háno"
+      "quenya": "háno",
+      "telerin": "hanna"
     },
     "conjugation": null,
     "confidence": null,
@@ -27962,7 +28024,7 @@
       "VT47/14"
     ],
     "hidden": "",
-    "last_modified": "2026-12-18"
+    "last_modified": "2026-12-21"
   },
   {
     "uuid": "48B865E5-EE6F-467A-9B66-E87A96904AF8",
@@ -28014,6 +28076,76 @@
     "references": [],
     "hidden": "",
     "last_modified": "2026-12-19"
+  },
+  {
+    "uuid": "7FFD9B8F-9859-42E3-9FBE-F817CD9F01E8",
+    "id": "honeg",
+    "mutation_marker": "",
+    "sindarin": "honeg",
+    "spellings": [],
+    "ipa": "'ho.neg",
+    "tengwar": "",
+    "cirth": ".b@zr",
+    "english": [
+      "brother (younger)"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "honeg",
+      "singular": "",
+      "plural": "henig"
+    },
+    "gender": "",
+    "category": "people",
+    "ids_chapter": "kinship",
+    "type": "attested",
+    "source": "Tolkien",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "3521663585",
+    "etymology": {
+      "root_refs": [
+        "khan"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [
+        {
+          "form": "hawn",
+          "gloss": "brother",
+          "type": "noun"
+        },
+        {
+          "form": "-eg",
+          "gloss": "",
+          "type": "diminutive/singular ending"
+        }
+      ],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {
+      "quenya": "hanno",
+      "telerin": "hannacë"
+    },
+    "conjugation": null,
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "little brother; brother (diminutive)",
+    "ids_code": "2.445",
+    "conception": "Key-2016-1310-867",
+    "longman": "false",
+    "ref": "",
+    "notes": "",
+    "references": [
+      "VT47/14",
+      "VT48/6, 17"
+    ],
+    "hidden": "",
+    "last_modified": "2026-12-21"
   },
   {
     "uuid": "4F27BD1C-6CD3-4912-B644-25FC93FF672A",
@@ -28080,7 +28212,7 @@
       "PM/358"
     ],
     "hidden": "",
-    "last_modified": "2026-12-20"
+    "last_modified": "2026-12-21"
   },
   {
     "uuid": "91850CD0-31CB-4BFF-B7A5-56D79165044B",
@@ -30816,6 +30948,66 @@
     ],
     "hidden": "",
     "last_modified": "2026-12-18"
+  },
+  {
+    "uuid": "6D3A9DFD-19DE-4038-A163-E6CF60D5F0CB",
+    "id": "gwaun",
+    "mutation_marker": "",
+    "sindarin": "gwaun",
+    "spellings": [],
+    "ipa": "gʷawn",
+    "tengwar": "",
+    "cirth": "ocS@",
+    "english": [
+      "goose"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "gwaun",
+      "singular": "",
+      "plural": "gwoen"
+    },
+    "gender": "",
+    "category": "animals",
+    "ids_chapter": "animals",
+    "type": "restored",
+    "source": "Noldorin",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "1965130019",
+    "etymology": {
+      "root_refs": [
+        "waa"
+      ],
+      "primitive": {
+        "form": "wān",
+        "eldamo_id": "3988794615"
+      },
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {
+      "quenya": "ván"
+    },
+    "conjugation": null,
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "3.560",
+    "conception": "Key-2016-1310-787",
+    "longman": "false",
+    "ref": "",
+    "notes": "",
+    "references": [
+      "Ety/WA-N"
+    ],
+    "hidden": "",
+    "last_modified": "2026-12-21"
   },
   {
     "uuid": "254FD266-7C83-4945-BA24-8DA721466AC1",
@@ -34114,6 +34306,183 @@
     "last_modified": "2026-12-20"
   },
   {
+    "uuid": "3F7FB8A0-36F1-4691-83E1-10A7AEE24007",
+    "id": "crig",
+    "mutation_marker": "",
+    "sindarin": "crig",
+    "spellings": [],
+    "ipa": "krig",
+    "tengwar": "",
+    "cirth": "eRlr",
+    "english": [
+      "elbow"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "body",
+    "ids_chapter": "the body",
+    "type": "restored",
+    "source": "Gnomish",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "1431964891",
+    "etymology": {
+      "root_refs": [
+        "rik"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "4.320",
+    "conception": "Key-2016-1310-672",
+    "longman": "true",
+    "ref": "",
+    "notes": "",
+    "references": [
+      "GL/25, 27"
+    ],
+    "hidden": "",
+    "last_modified": "2026-12-21"
+  },
+  {
+    "uuid": "3D1B33BA-BFC0-45B3-9ADD-BF7755F73BE4",
+    "id": "molif",
+    "mutation_marker": "",
+    "sindarin": "molif",
+    "spellings": [],
+    "ipa": "'mo.liv",
+    "tengwar": "",
+    "cirth": "6bal3",
+    "english": [
+      "wrist"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "molif",
+      "singular": "",
+      "plural": "melif"
+    },
+    "gender": "",
+    "category": "body",
+    "ids_chapter": "the body",
+    "type": "attested",
+    "source": "Tolkien",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "2405578811",
+    "etymology": {
+      "root_refs": [
+        "mah",
+        "lim"
+      ],
+      "primitive": {
+        "form": "mā-limi",
+        "eldamo_id": "2193098833"
+      },
+      "development": [
+        {
+          "form": "mālimi",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "3064357955"
+        },
+        {
+          "form": "mālime",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2858643115"
+        },
+        {
+          "form": "mǭlime",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "558704171"
+        },
+        {
+          "form": "maulime",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "813787869"
+        },
+        {
+          "form": "maulim",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "567222053"
+        },
+        {
+          "form": "molim",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1951379117"
+        },
+        {
+          "form": "moliv",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [
+        {
+          "form": "maw",
+          "gloss": "hand",
+          "type": "noun"
+        },
+        {
+          "form": "lîf",
+          "gloss": "link",
+          "type": "noun"
+        }
+      ],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=ma%3A.limi&off=4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D"
+    },
+    "cognates": {
+      "quenya": "málimë",
+      "telerin": "málimë"
+    },
+    "conjugation": null,
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "wrist, (lit.) hand-link",
+    "ids_code": "4.321",
+    "conception": "Key-2016-1310-671",
+    "longman": "true",
+    "ref": "",
+    "notes": "",
+    "references": [
+      "VT47/6"
+    ],
+    "hidden": "",
+    "last_modified": "2026-12-21"
+  },
+  {
     "uuid": "FFE4A8CE-B35F-4C7B-A2FC-25E48C6AAE3C",
     "id": "tyg",
     "mutation_marker": "",
@@ -36743,6 +37112,107 @@
     ],
     "hidden": "",
     "last_modified": "2026-12-20"
+  },
+  {
+    "uuid": "BD46879F-92A0-489F-825E-2670A3D6BD84",
+    "id": "ylf",
+    "mutation_marker": "",
+    "sindarin": "ylf",
+    "spellings": [],
+    "ipa": "jlv",
+    "tengwar": "",
+    "cirth": "La3",
+    "english": [
+      "cup"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "thing",
+    "ids_chapter": "food and drink",
+    "type": "attested",
+    "source": "Tolkien",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "1789842635",
+    "etymology": {
+      "root_refs": [
+        "yul"
+      ],
+      "primitive": {
+        "form": "yulmā",
+        "eldamo_id": "3892783617"
+      },
+      "development": [
+        {
+          "form": "julmā",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2753394075"
+        },
+        {
+          "form": "julma",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "659168127"
+        },
+        {
+          "form": "ȳlma",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "813787869"
+        },
+        {
+          "form": "ȳlm",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2083930569"
+        },
+        {
+          "form": "ylm",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1951379117"
+        },
+        {
+          "form": "ylv",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=yulma%3A&off=4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CQCWW61%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D#rule-QCWW61"
+    },
+    "cognates": {
+      "quenya": "yulma"
+    },
+    "conjugation": null,
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "cup, drinking vessel",
+    "ids_code": "5.350",
+    "conception": "Key-2016-1310-547",
+    "longman": "true",
+    "ref": "",
+    "notes": "",
+    "references": [
+      "WJ/416"
+    ],
+    "hidden": "longman has cup",
+    "last_modified": "2026-12-21"
   },
   {
     "uuid": "0FE13768-F8A9-4380-8446-868E488684D2",
@@ -57135,6 +57605,96 @@
     "references": [],
     "hidden": "",
     "last_modified": "2026-10-23"
+  },
+  {
+    "uuid": "A0B5BDB2-A0AA-4401-8277-9DC2E22515B0",
+    "id": "parvon",
+    "mutation_marker": "",
+    "sindarin": "parvon",
+    "spellings": [],
+    "ipa": "'par.von",
+    "tengwar": "",
+    "cirth": "1cR4b@",
+    "english": [
+      "learner",
+      "pupil",
+      "student"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "mind",
+    "ids_chapter": "cognition",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "par"
+      ],
+      "primitive": null,
+      "development": [
+        {
+          "form": "parmondo",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2794740763"
+        },
+        {
+          "form": "parmond",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "868023175"
+        },
+        {
+          "form": "parmonn",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1742178057"
+        },
+        {
+          "form": "parmon",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1951379117"
+        },
+        {
+          "form": "parvon",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=parmondo&off=4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D"
+    },
+    "cognates": {
+      "quenya": "parmo"
+    },
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "(lit.) learner; pupil, student",
+    "ids_code": "17.260",
+    "conception": "Key-2016-1310-1113",
+    "longman": "true",
+    "ref": "",
+    "notes": "This word is derived from the proposed primitive ✶parmō, combining √PAR \"learn\", specifically through spoken or written instruction (PE17/180), with ✶mō \"person\" (VT47/35), compare ᴺQ. parmo \"student\". The regular loss of final vowels would have rendered ✶parmō indistinguishable from ✶parmā \"book\", both yielding S. parf. To avoid this homonymy, the original agentive suffix is assumed to have been reinforced with -ndo in Old Sindarin, yielding parmo(ndo) > parvon, by analogy with Tolkien's ON. sthabro(ndo) > N. thavron \"carpenter\" (Ety/STAB).",
+    "references": [],
+    "hidden": "longman has pupil and student",
+    "last_modified": "2026-12-21"
   },
   {
     "uuid": "4CB216E4-E748-43EA-8110-D0F0BA12CC75",
