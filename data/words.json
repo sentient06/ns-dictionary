@@ -27099,7 +27099,7 @@
   },
   {
     "uuid": "3C01FA4F-6699-461B-B7FF-9CCA9394D86B",
-    "id": "pen",
+    "id": "pen-pronoun",
     "mutation_marker": "",
     "sindarin": "pen",
     "spellings": [],
@@ -27109,7 +27109,9 @@
     "english": [
       "one",
       "somebody",
+      "someone",
       "anybody",
+      "anyone",
       "person"
     ],
     "grammar": [
@@ -27148,7 +27150,7 @@
     "swadesh100": null,
     "swadesh207": null,
     "leipzig_jakarta": null,
-    "definition": "one, somebody, anybody",
+    "definition": "one, somebody, someone, anybody, anyone",
     "ids_code": "2.1",
     "conception": "Key-2016-1310-893",
     "longman": "false",
@@ -27159,7 +27161,7 @@
       "WJ/362, 376"
     ],
     "hidden": "",
-    "last_modified": "2026-10-29"
+    "last_modified": "2026-12-22"
   },
   {
     "uuid": "B4DF3C31-639B-4E88-80D5-2F044F95CD0B",
@@ -28212,7 +28214,7 @@
       "PM/358"
     ],
     "hidden": "",
-    "last_modified": "2026-12-21"
+    "last_modified": "2026-12-22"
   },
   {
     "uuid": "91850CD0-31CB-4BFF-B7A5-56D79165044B",
@@ -61814,7 +61816,7 @@
     "category": "tool",
     "ids_chapter": "warfare and hunting",
     "type": "neologism",
-    "source": "Unknown",
+    "source": "David Salo",
     "status": "",
     "noldorin_form": "",
     "eldamo_id": "1763151841",
@@ -61857,7 +61859,7 @@
     "notes": "",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-10-16"
+    "last_modified": "2026-12-22"
   },
   {
     "uuid": "4612570D-7694-4EFB-9F34-D5B08201090F",
@@ -69564,5 +69566,619 @@
     "references": [],
     "hidden": "",
     "last_modified": "2026-12-21"
+  },
+  {
+    "uuid": "ADE311C1-BD45-495D-9E0D-CA1179948E8D",
+    "id": "pinan",
+    "mutation_marker": "",
+    "sindarin": "pinan",
+    "spellings": [],
+    "ipa": "ˈpi.nan",
+    "tengwar": "",
+    "cirth": "1l@c@",
+    "english": [
+      "insect"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "pinan",
+      "singular": "",
+      "plural": "pinain"
+    },
+    "gender": "",
+    "category": "animals",
+    "ids_chapter": "animals",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "pin"
+      ],
+      "primitive": null,
+      "development": [
+        {
+          "form": "pinana",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "813787869"
+        },
+        {
+          "form": "pinan",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=pinana&im=literal&off=PE%2C4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D#rule-DGIAQL"
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "insect, little creature",
+    "ids_code": "3.810",
+    "conception": "Key-2016-1310-750",
+    "longman": "true",
+    "ref": "",
+    "notes": "A neologism derived from √PIN \"little\", literally interpreted as \"little creature\", inspired by Q. pin \"little thing, mite\" (QL/73) and particularly by Tolkien's later ✶pī \"small insect, fly\" (VT47/35). I propose the primitive form ✶pinana, modelled upon ✶laman(a) \"animal\" (WJ/416), ᴹ✶khugan \"hound\" (Ety/KHUGAN) and ✶srāban \"wild beast\" (PE17/78), all of which designate animals through characteristic attributes. The derivation of ✶khugan from √KHUG \"bark, bay\" is particularly relevant, as its characteristic vowel precludes an explanation of the following a through ómataina \"vocalic extension\", lending support to the interpretation of ✶-an as an independent nominal formative. Although this function remains conjectural, it provides a plausible basis for the proposed construction. The final vowel of ✶pinana is assumed to have survived into Common Eldarin, protecting the preceding nasal until the Sindarin loss of final vowels, following the development of ✶lamana → S. lavan, pl. levain.",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-22"
+  },
+  {
+    "uuid": "874D39E4-B050-41E7-AAAA-611A3A4D28FF",
+    "id": "berminan",
+    "mutation_marker": "",
+    "sindarin": "berminan",
+    "spellings": [],
+    "ipa": "ˈbɛr.mi.nan",
+    "tengwar": "",
+    "cirth": "2zR6l@c@",
+    "english": [
+      "beetle"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "berminan",
+      "singular": "",
+      "plural": "berminain"
+    },
+    "gender": "",
+    "category": "animals",
+    "ids_chapter": "animals",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "bar",
+        "pin"
+      ],
+      "primitive": {
+        "form": "barmapinana",
+        "eldamo_id": ""
+      },
+      "development": [
+        {
+          "form": "barmapinana",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "3958031275"
+        },
+        {
+          "form": "bermepinana",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "813787869"
+        },
+        {
+          "form": "bermepinan",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2240258959"
+        },
+        {
+          "form": "bermebinan",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2749565259"
+        },
+        {
+          "form": "bermbinan",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "868023175"
+        },
+        {
+          "form": "bermminan",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "3868328117"
+        },
+        {
+          "form": "berminan",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": ""
+        },
+        {
+          "form": "berminan",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=barma.pinana&im=literal&off=PE%2C4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2CW9STRH%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1X9M9DD%2C1XN4L2D&on=1RZ3P2T#rule-W9STRH"
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "beetle, (lit.) armoured insect",
+    "ids_code": "",
+    "conception": "",
+    "longman": "false",
+    "ref": "",
+    "notes": "Neologism combining David Salo's S. barf \"armour\" and neologism pinan \"insect\", literally meaning \"armoured insect\", inspired by Chinese 甲蟲 (jiǎchóng) of the same construction. The metaphor refers to the beetle's distinctive hardened forewings (elytra), which protect its more delicate hindwings. A comparable motivation can be found in Finnish kovakuoriainen \"hard-shelled insect\" and Ancient Greek κολεόπτερος (koleópteros) \"sheath-winged\". I propose an ancient compound ✶barma-pinana, undergoing internal i-affection, intervocalic voicing and the loss of the medial vowel at the morpheme boundary, producing bermbinan. The subsequent assimilation of mb to mm and its eventual simplification to m are assumed to have preserved the nasal from spirantisation, yielding berminan.",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-22"
+  },
+  {
+    "uuid": "32046E6E-C652-4C96-BCF7-90A1888723B8",
+    "id": "mug",
+    "mutation_marker": "",
+    "sindarin": "mûg",
+    "spellings": [],
+    "ipa": "muːg",
+    "tengwar": "",
+    "cirth": "6Dr",
+    "english": [
+      "excrement",
+      "faeces",
+      "dung",
+      "manure",
+      "shit"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "mûg",
+      "singular": "",
+      "plural": "muig"
+    },
+    "gender": "",
+    "category": "nature",
+    "ids_chapter": "nature",
+    "type": "reconstructed",
+    "source": "Gnomish",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "3207643483",
+    "etymology": {
+      "root_refs": [
+        "muku"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {
+      "quenya": "múco"
+    },
+    "conjugation": null,
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "excrement, faeces, dung; manure",
+    "ids_code": "",
+    "conception": "",
+    "longman": "",
+    "ref": "",
+    "notes": "This word has been reconstructed by Paul Strack to mean \"dung\", or animal faeces. I think he may have been unnecessarily restrictive in this interpretation. Tolkien used Latin glosses for the root and Quenya equivalents of this word, which differs from English. We should distinguish meaning from register: English has several words for essentially the same substance, differentiated by their context and social acceptability, whereas Latin *stercus* and *cacāre* are all-encompassing. There is good reason to extend its meaning to human and Elvish faeces, and this is the meaning suggested in this entry.",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-22"
+  },
+  {
+    "uuid": "7DFF3D8B-C264-44CD-A404-7A68100EF56D",
+    "id": "berminan-mug",
+    "mutation_marker": "",
+    "sindarin": "berminan mûg",
+    "spellings": [],
+    "ipa": "",
+    "tengwar": " ",
+    "cirth": "2zR6l@c@ 6Dr",
+    "english": [
+      "dung beetle"
+    ],
+    "grammar": [
+      "expression"
+    ],
+    "inflection": {
+      "base": "berminan mûg",
+      "singular": "",
+      "plural": "berminain mûg"
+    },
+    "gender": "",
+    "category": "nature",
+    "ids_chapter": "nature",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [],
+      "primitive": null,
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "",
+    "conception": "",
+    "longman": "false",
+    "ref": "",
+    "notes": "",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-22"
+  },
+  {
+    "uuid": "A8CDCD6B-B168-4C68-BA1A-5DA192ECA141",
+    "id": "ruida",
+    "mutation_marker": "",
+    "sindarin": "ruida-",
+    "spellings": [],
+    "ipa": "ˈruj.da",
+    "tengwar": "",
+    "cirth": "RSl9cI",
+    "english": [
+      "pursue",
+      "chase"
+    ],
+    "grammar": [
+      "verb"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "actions",
+    "ids_chapter": "motion",
+    "type": "reconstructed",
+    "source": "Gnomish",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "1909317709",
+    "etymology": {
+      "root_refs": [
+        "roy"
+      ],
+      "primitive": null,
+      "development": [
+        {
+          "form": "rojtā",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "113345945"
+        },
+        {
+          "form": "roitā",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2753394075"
+        },
+        {
+          "form": "roita",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2010669085"
+        },
+        {
+          "form": "ruita",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2240258959"
+        },
+        {
+          "form": "ruida",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=roj.ta%3A&im=literal&off=4YMLLL%2CD4SY8V%2CDGIAQL%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2CW9STRH%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1X9M9DD%2C1XN4L2D&on=1RZ3P2T#rule-1VHEAH"
+    },
+    "cognates": {
+      "quenya": "roita-"
+    },
+    "conjugation": {
+      "class": "derived",
+      "irregular": false
+    },
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "to chase, to pursue",
+    "ids_code": "10.530",
+    "conception": "Key-2016-1310-211",
+    "longman": "true",
+    "ref": "",
+    "notes": "",
+    "references": [
+      "GL/65",
+      "LT1A/Meássë"
+    ],
+    "hidden": "",
+    "last_modified": "2026-12-22"
+  },
+  {
+    "uuid": "1C148019-997F-4432-BCD4-169FAB78F895",
+    "id": "laboth",
+    "mutation_marker": "",
+    "sindarin": "laboth",
+    "spellings": [],
+    "ipa": "ˈla.boθ",
+    "tengwar": "",
+    "cirth": "ac2b0",
+    "english": [
+      "hare",
+      "rabbit"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "animals",
+    "ids_chapter": "animals",
+    "type": "restored",
+    "source": "Gnomish",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "2409630273",
+    "etymology": {
+      "root_refs": [
+        "lopo"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {
+      "quenya": "lopoldë"
+    },
+    "conjugation": null,
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "3.614",
+    "conception": "Key-2016-1310-772",
+    "longman": "true",
+    "ref": "",
+    "notes": "",
+    "references": [
+      "GL/52"
+    ],
+    "hidden": "",
+    "last_modified": "2026-12-22"
+  },
+  {
+    "uuid": "AC0C0526-B266-49A8-9A24-556D11367B60",
+    "id": "pen",
+    "mutation_marker": "",
+    "sindarin": "pen-",
+    "spellings": [],
+    "ipa": "pen",
+    "tengwar": "",
+    "cirth": "1z@I",
+    "english": [
+      "lack"
+    ],
+    "grammar": [
+      "verb"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "condition",
+    "ids_chapter": "condition",
+    "type": "attested",
+    "source": "Tolkien",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "3999749265",
+    "etymology": {
+      "root_refs": [
+        "pen"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {
+      "quenya": "pen-"
+    },
+    "conjugation": null,
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "",
+    "conception": "",
+    "longman": "true",
+    "ref": "",
+    "notes": "",
+    "references": [
+      "PE17/144, 171, 173"
+    ],
+    "hidden": "",
+    "last_modified": "2026-12-22"
+  },
+  {
+    "uuid": "FD083F97-D840-4C6E-9B5C-5E3D6E78B3BA",
+    "id": "edraith",
+    "mutation_marker": "",
+    "sindarin": "edraith",
+    "spellings": [],
+    "ipa": "ˈe.drajθ",
+    "tengwar": "",
+    "cirth": "z9Rcl0",
+    "english": [
+      "rescue",
+      "extrication",
+      "recovery"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "conflict",
+    "ids_chapter": "conflict",
+    "type": "attested",
+    "source": "Tolkien",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "2917679883",
+    "etymology": {
+      "root_refs": [
+        "rek"
+      ],
+      "primitive": {
+        "form": "rekti(e)",
+        "eldamo_id": "1347565855"
+      },
+      "development": [
+        {
+          "form": "etrekte",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2794740763"
+        },
+        {
+          "form": "etrekt",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1683955225"
+        },
+        {
+          "form": "etrektʰ",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "883570327"
+        },
+        {
+          "form": "etrexθ",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "4002924749"
+        },
+        {
+          "form": "etreiθ",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2240258959"
+        },
+        {
+          "form": "edreiθ",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1660291111"
+        },
+        {
+          "form": "edraiθ",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [
+        {
+          "form": "et",
+          "gloss": "out (of), forth",
+          "type": "preposition"
+        }
+      ],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=etrekte&im=literal&off=4YMLLL%2CD4SY8V%2CDGIAQL%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2CW9STRH%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1X9M9DD%2C1XN4L2D&on=1RZ3P2T#rule-1VHEAH"
+    },
+    "cognates": {
+      "quenya": "rehtië"
+    },
+    "conjugation": null,
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "",
+    "conception": "",
+    "longman": "false",
+    "ref": "",
+    "notes": "",
+    "references": [
+      "LotR/290, 299",
+      "PE17/38"
+    ],
+    "hidden": "",
+    "last_modified": "2026-12-22"
   }
 ]
