@@ -2352,11 +2352,11 @@
     "notes": ""
   },
   {
-    "id": "wew",
+    "id": "wewe",
     "form": "WĒ/EWE",
     "gloss": "person, being, individual",
     "eldamo_id": "2956196449",
-    "notes": ""
+    "notes": "Not to confuse with √EWE (lamb)."
   },
   {
     "id": "wil",
@@ -2455,5 +2455,391 @@
     "gloss": "sky",
     "eldamo_id": "2569071921",
     "notes": ""
-  }
+  },
+  {
+    "id": "ala",
+    "form": "AL(A)",
+    "gloss": "physically good, blessed, fortunate, prosperous, health, healthy",
+    "eldamo_id": "3010949305",
+    "notes": ""
+  },
+  {
+    "id": "alak",
+    "form": "ALAK",
+    "gloss": "rushing",
+    "eldamo_id": "3825441513",
+    "notes": ""
+  },
+  {
+    "id": "ama",
+    "form": "AMA",
+    "gloss": "addition, increase, plus",
+    "eldamo_id": "2869241159",
+    "notes": "It mostly collides with √AM (up), but a few attested words survive."
+  },
+  {
+    "id": "ar",
+    "form": "AR",
+    "gloss": "beyond, further than; outside; beside, alongside",
+    "eldamo_id": "2119560157",
+    "notes": ""
+  },
+  {
+    "id": "at",
+    "form": "AT",
+    "gloss": "two, double, bi-, di-; back, re-; across, over, lying from side to side",
+    "eldamo_id": "2176818521",
+    "notes": ""
+  },
+  {
+    "id": "dar",
+    "form": "DAR",
+    "gloss": "stay, wait, stop, remain",
+    "eldamo_id": "2963990143",
+    "notes": ""
+  },
+  {
+    "id": "ewel",
+    "form": "EW(EL)",
+    "gloss": "lamb",
+    "eldamo_id": "3324113115",
+    "notes": "Not to confuse with √WĒ/EWE (person, being, individual)."
+  },
+  {
+    "id": "kan",
+    "form": "KAN",
+    "gloss": "cry aloud",
+    "eldamo_id": "1188333779",
+    "notes": ""
+  },
+  {
+    "id": "kas",
+    "form": "KAS",
+    "gloss": "head",
+    "eldamo_id": "1330885043",
+    "notes": ""
+  },
+  {
+    "id": "kaw",
+    "form": "KAW",
+    "gloss": "shelter",
+    "eldamo_id": "585932595",
+    "notes": ""
+  },
+  {
+    "id": "khal",
+    "form": "KHAL",
+    "gloss": "raise; lift up or extend upwards",
+    "eldamo_id": "1269902703",
+    "notes": ""
+  },
+  {
+    "id": "khan",
+    "form": "KHAN",
+    "gloss": "understand, comprehend",
+    "eldamo_id": "1578688025",
+    "notes": ""
+  },
+
+  {
+    "id": "khaw",
+    "form": "KHAW",
+    "gloss": "rest, lie at ease",
+    "eldamo_id": "2999839153",
+    "notes": ""
+  },
+  {
+    "id": "khol",
+    "form": "KHOL",
+    "gloss": "crow, cry aloud",
+    "eldamo_id": "1449481231",
+    "notes": ""
+  },
+  {
+    "id": "khot",
+    "form": "KHOT",
+    "gloss": "gather, together in confusion, jumble",
+    "eldamo_id": "110188023",
+    "notes": ""
+  },
+  {
+    "id": "kot",
+    "form": "KOT",
+    "gloss": "be wroth, quarrel",
+    "eldamo_id": "848231423",
+    "notes": ""
+  },
+  {
+    "id": "kwod",
+    "form": "KWOD",
+    "gloss": "choke, suffocate, drown",
+    "eldamo_id": "2410926771",
+    "notes": ""
+  },
+  {
+    "id": "lath",
+    "form": "LATH",
+    "gloss": "string, thong",
+    "eldamo_id": "4217566813",
+    "notes": ""
+  },
+  {
+    "id": "lem",
+    "form": "LEM",
+    "gloss": "stay, stick, adhere, remain, tarry",
+    "eldamo_id": "2399262353",
+    "notes": ""
+  },
+  {
+    "id": "lop",
+    "form": "LOP",
+    "gloss": "run (of animals), gallop, lope",
+    "eldamo_id": "2677154533",
+    "notes": ""
+  },
+  {
+    "id": "maha",
+    "form": "MAHA",
+    "gloss": "grasp",
+    "eldamo_id": "1959838983",
+    "notes": ""
+  },
+  {
+    "id": "mbarat",
+    "form": "M(B)ARAT",
+    "gloss": "doom, fate",
+    "eldamo_id": "3548415883",
+    "notes": ""
+  },
+  {
+    "id": "mbas",
+    "form": "MBAS",
+    "gloss": "bake",
+    "eldamo_id": "2464642161",
+    "notes": ""
+  },
+  {
+    "id": "mith",
+    "form": "MITH",
+    "gloss": "grey",
+    "eldamo_id": "3417747207",
+    "notes": ""
+  },
+  {
+    "id": "moo",
+    "form": "MŌ",
+    "gloss": "labour, be afflicted",
+    "eldamo_id": "2747035577",
+    "notes": ""
+  },
+  {
+    "id": "naa",
+    "form": "NĀ",
+    "gloss": "be (the same as another), exist",
+    "eldamo_id": "1458724667",
+    "notes": ""
+  },
+  {
+    "id": "ndam",
+    "form": "(N)DAM",
+    "gloss": "hammer, beat",
+    "eldamo_id": "2957238167",
+    "notes": ""
+  },
+  {
+    "id": "ndu",
+    "form": "NDU",
+    "gloss": "down, under, below; sink, descend, go down",
+    "eldamo_id": "2912052339",
+    "notes": ""
+  },
+  {
+    "id": "nem",
+    "form": "NEM",
+    "gloss": "seem, appear",
+    "eldamo_id": "1733254515",
+    "notes": ""
+  },
+  {
+    "id": "neth",
+    "form": "NETH",
+    "gloss": "(young) woman, female person; sister; fresh, lively, merry",
+    "eldamo_id": "2404050475",
+    "notes": ""
+  },
+  {
+    "id": "ngaw",
+    "form": "ÑGAW",
+    "gloss": "howl",
+    "eldamo_id": "3184130133",
+    "notes": ""
+  },
+  {
+    "id": "nib",
+    "form": "NIB",
+    "gloss": "face, front",
+    "eldamo_id": "1604995621",
+    "notes": "Replaced by NEB"
+  },
+  {
+    "id": "nor",
+    "form": "NOR",
+    "gloss": "run (or leap) of animals or men",
+    "eldamo_id": "2240884575",
+    "notes": ""
+  },
+  {
+    "id": "ono",
+    "form": "NŌ/ONO",
+    "gloss": "beget, give birth to; be born",
+    "eldamo_id": "1599616155",
+    "notes": ""
+  },
+  {
+    "id": "per",
+    "form": "PER",
+    "gloss": "half",
+    "eldamo_id": "2672441621",
+    "notes": ""
+  },
+  {
+    "id": "phen",
+    "form": "PHEN",
+    "gloss": "door",
+    "eldamo_id": "1429547705",
+    "notes": ""
+  },
+  {
+    "id": "pher",
+    "form": "PHER",
+    "gloss": "ready, prompt",
+    "eldamo_id": "4105823733",
+    "notes": ""
+  },
+  {
+    "id": "rak1",
+    "form": "RAK",
+    "gloss": "stretch out, reach",
+    "eldamo_id": "898239153",
+    "notes": "Collides with √RAK (break)"
+  },
+  {
+    "id": "rak2",
+    "form": "RAK",
+    "gloss": "break",
+    "eldamo_id": "392680559",
+    "notes": "Collides with √RAK (reach)"
+  },
+  {
+    "id": "rok",
+    "form": "ROK",
+    "gloss": "horse",
+    "eldamo_id": "1373034821",
+    "notes": ""
+  },
+  {
+    "id": "ruk",
+    "form": "RUK",
+    "gloss": "terrible shapes and the fear they inspire",
+    "eldamo_id": "3550283865",
+    "notes": ""
+  },
+  {
+    "id": "ruy",
+    "form": "RUY",
+    "gloss": "blaze (red)",
+    "eldamo_id": "3090645055",
+    "notes": ""
+  },
+  {
+    "id": "saw",
+    "form": "SAW",
+    "gloss": "disgusting, foul, vile; bad, unhealthy, ill, wretched",
+    "eldamo_id": "3306173763",
+    "notes": ""
+  },
+  {
+    "id": "say",
+    "form": "SAY",
+    "gloss": "know, understand",
+    "eldamo_id": "3626478913",
+    "notes": ""
+  },
+  {
+    "id": "snar",
+    "form": "SNAR",
+    "gloss": "tie",
+    "eldamo_id": "1785447423",
+    "notes": ""
+  },
+  {
+    "id": "stir",
+    "form": "STIR",
+    "gloss": "face",
+    "eldamo_id": "2015886571",
+    "notes": ""
+  },
+  {
+    "id": "stol",
+    "form": "STOL",
+    "gloss": "helmet",
+    "eldamo_id": "2191815453",
+    "notes": ""
+  },
+  {
+    "id": "sub",
+    "form": "SUB",
+    "gloss": "sink",
+    "eldamo_id": "4197524359",
+    "notes": ""
+  },
+  {
+    "id": "taɣ",
+    "form": "TĀ/TAƔ",
+    "gloss": "high",
+    "eldamo_id": "1961849373",
+    "notes": ""
+  },
+  {
+    "id": "thith",
+    "form": "THITH",
+    "gloss": "singe",
+    "eldamo_id": "412024259",
+    "notes": ""
+  },
+  {
+    "id": "unu",
+    "form": "NŪ/UNU",
+    "gloss": "down, under; go down, sink",
+    "eldamo_id": "3208326415",
+    "notes": ""
+  },
+  {
+    "id": "waa",
+    "form": "WĀ",
+    "gloss": "blow; noise of wind, echoic representation of sound of wind",
+    "eldamo_id": "856331853",
+    "notes": ""
+  },
+  {
+    "id": "wel",
+    "form": "WEL",
+    "gloss": "boil, bubble",
+    "eldamo_id": "1736344325",
+    "notes": ""
+  },
+  {
+    "id": "wig",
+    "form": "WIG",
+    "gloss": "foam",
+    "eldamo_id": "4260084709",
+    "notes": ""
+  },
+  {
+    "id": "yen",
+    "form": "YEN",
+    "gloss": "year",
+    "eldamo_id": "1923462847",
+    "notes": ""
+  }  
 ]
