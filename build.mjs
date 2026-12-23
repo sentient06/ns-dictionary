@@ -77,9 +77,23 @@ function escapeHtml(s) {
   return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 }
 
+/** Line breaks may be real newlines or a literal "\n" typed in the spreadsheet. */
+function normalizeBreaks(text) {
+  return text.replace(/\\r\\n|\\n|\r\n?/g, '\n');
+}
+
+/** Notes as plain text, for search and previews: formatting removed, breaks as spaces. */
+function plainNotes(text) {
+  if (!text) return '';
+  return normalizeBreaks(text)
+    .replace(/(\*{1,3})([^\s*](?:[^*\n]*?[^\s*])?)\1/g, '$2')
+    .replace(/\s*\n\s*/g, ' ');
+}
+
+/** Notes as HTML: escaped, with line breaks and *italic* / **bold** / ***both***. */
 function formatNotes(text) {
   if (!text) return '';
-  return escapeHtml(text.replace(/\r\n?/g, '\n'))
+  return escapeHtml(normalizeBreaks(text))
     .replace(/\*\*\*([^\s*](?:[^*\n]*?[^\s*])?)\*\*\*/g, '<strong><em>$1</em></strong>')
     .replace(/\*\*([^\s*](?:[^*\n]*?[^\s*])?)\*\*/g, '<strong>$1</strong>')
     .replace(/\*([^\s*](?:[^*\n]*?[^\s*])?)\*/g, '<em>$1</em>')
@@ -571,7 +585,7 @@ function buildLexicon(words) {
         longman: word.longman || '',
         ref: word.ref || '',
         roots: (word.etymology?.root_refs || []).join(' '),
-        notes: word.notes || '',
+        notes: plainNotes(word.notes),
       })),
     });
   }
