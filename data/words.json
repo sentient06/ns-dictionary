@@ -13043,8 +13043,8 @@
     "swadesh207": 101,
     "leipzig_jakarta": 89,
     "definition": "",
-    "ids_code": "",
-    "conception": "",
+    "ids_code": "15.510",
+    "conception": "Key-2016-1310-1016",
     "longman": "true",
     "ref": "",
     "notes": "",
@@ -13052,7 +13052,7 @@
       "PE17/37, 148, 181"
     ],
     "hidden": "",
-    "last_modified": "2026-07-21"
+    "last_modified": "2026-12-23"
   },
   {
     "uuid": "36F0535E-F859-483C-938C-3E2286C016D2",
@@ -14571,8 +14571,8 @@
     "swadesh207": 117,
     "leipzig_jakarta": null,
     "definition": "rub, scratch, fray",
-    "ids_code": "",
-    "conception": "",
+    "ids_code": "9.310",
+    "conception": "Key-2016-1310-302",
     "longman": "",
     "ref": "",
     "notes": "",
@@ -14580,7 +14580,7 @@
       "GL/42"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-23"
   },
   {
     "uuid": "F7CDC8D9-06D5-49FD-AFCF-D18CEDB136BB",
@@ -15877,14 +15877,14 @@
     "swadesh207": 131,
     "leipzig_jakarta": null,
     "definition": "",
-    "ids_code": "",
-    "conception": "",
+    "ids_code": "9.310",
+    "conception": "Key-2016-1310-302",
     "longman": "",
     "ref": "",
     "notes": "",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-23"
   },
   {
     "uuid": "5DB341BB-AF2E-4195-8B35-55B1492546B7",
@@ -46822,6 +46822,120 @@
     "last_modified": "2026-12-20"
   },
   {
+    "uuid": "2A256BF6-6B8C-496A-A48B-1C32287EEEDD",
+    "id": "cab",
+    "mutation_marker": "",
+    "sindarin": "cab-",
+    "spellings": [],
+    "ipa": "kab",
+    "tengwar": "",
+    "cirth": "ec2I",
+    "english": [
+      "jump",
+      "leap",
+      "spring"
+    ],
+    "grammar": [
+      "verb"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "actions",
+    "ids_chapter": "motion",
+    "type": "attested",
+    "source": "Tolkien",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "2590853153",
+    "etymology": {
+      "root_refs": [
+        "kap"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {
+      "quenya": "kap-"
+    },
+    "conjugation": {
+      "class": "basic",
+      "irregular": false
+    },
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "to jump, leap, spring",
+    "ids_code": "10.430",
+    "conception": "Key-2016-1310-228",
+    "longman": "true",
+    "ref": "",
+    "notes": "",
+    "references": [
+      "S/224"
+    ],
+    "hidden": "pt: saltar, longman has jump",
+    "last_modified": "2026-12-23"
+  },
+  {
+    "uuid": "9E21E9D6-06F0-4D5A-9093-90D9F9D91A44",
+    "id": "laba",
+    "mutation_marker": "",
+    "sindarin": "laba-",
+    "spellings": [],
+    "ipa": "ˈla.ba",
+    "tengwar": "",
+    "cirth": "ac2cI",
+    "english": [
+      "hop"
+    ],
+    "grammar": [
+      "verb"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "actions",
+    "ids_chapter": "motion",
+    "type": "attested",
+    "source": "Tolkien",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "750158433",
+    "etymology": {
+      "root_refs": [
+        "lopo"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {
+      "quenya": "lapa-"
+    },
+    "conjugation": {
+      "class": "derived",
+      "irregular": false
+    },
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "to hop",
+    "ids_code": "10.430",
+    "conception": "Key-2016-1310-228",
+    "longman": "false",
+    "ref": "",
+    "notes": "To perform a small jump, often repeated or performed on one foot.",
+    "references": [
+      "UT/60"
+    ],
+    "hidden": "pt: saltitar",
+    "last_modified": "2026-12-23"
+  },
+  {
     "uuid": "378711CE-9344-44D7-879F-46682CDF82AA",
     "id": "nor",
     "mutation_marker": "",
@@ -48105,6 +48219,82 @@
     "references": [],
     "hidden": "",
     "last_modified": "2026-10-21"
+  },
+  {
+    "uuid": "917D1D62-BB8E-4C73-97C7-FA0101D460D6",
+    "id": "hir",
+    "mutation_marker": "",
+    "sindarin": "hir-",
+    "spellings": [],
+    "ipa": "hir",
+    "tengwar": "",
+    "cirth": ".lRI",
+    "english": [
+      "find",
+      "chance on"
+    ],
+    "grammar": [
+      "verb"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "actions",
+    "ids_chapter": "basic actions and technology",
+    "type": "neologism",
+    "source": "Unknown",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "2994991489",
+    "etymology": {
+      "root_refs": [
+        "khir"
+      ],
+      "primitive": null,
+      "development": [
+        {
+          "form": "kʰir",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "883570327"
+        },
+        {
+          "form": "xir",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "4287595571"
+        },
+        {
+          "form": "hir",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=%EA%9D%81ir&im=literal&off=4YMLLL%2CD4SY8V%2CHF6JVP%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D#rule-HF6JVP"
+    },
+    "cognates": {
+      "quenya": "hir-"
+    },
+    "conjugation": {
+      "class": "basic",
+      "irregular": false
+    },
+    "confidence": 5,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "to find, to chance on",
+    "ids_code": "11.320",
+    "conception": "Key-2016-1310-160",
+    "longman": "true",
+    "ref": "",
+    "notes": "Based on its Quenya cognate. This verb is linked to the idea of illuminating something, \"enlightening\" a thing.",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-23"
   },
   {
     "uuid": "B55963EB-B83A-42F2-BEE8-09E8A169C78A",
@@ -50087,6 +50277,92 @@
     "references": [],
     "hidden": "",
     "last_modified": "2026-12-20"
+  },
+  {
+    "uuid": "93DC88BB-1917-4227-9811-F690D7C59E82",
+    "id": "hol",
+    "mutation_marker": "",
+    "sindarin": "hol-",
+    "spellings": [],
+    "ipa": "hol",
+    "tengwar": "",
+    "cirth": ".baI",
+    "english": [
+      "close",
+      "shut"
+    ],
+    "grammar": [
+      "verb"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "condition",
+    "ids_chapter": "spatial relations",
+    "type": "attested",
+    "source": "Tolkien",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "2845352249",
+    "etymology": {
+      "root_refs": [
+        "skol"
+      ],
+      "primitive": null,
+      "development": [
+        {
+          "form": "skol",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "798037075"
+        },
+        {
+          "form": "sxol",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "3841187313"
+        },
+        {
+          "form": "xol",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "4287595571"
+        },
+        {
+          "form": "hol",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=skol&im=literal&off=4YMLLL%2CD4SY8V%2CHF6JVP%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1JZCE3D%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D#rule-1YWQ1WZ"
+    },
+    "cognates": {
+      "quenya": "holya-"
+    },
+    "conjugation": {
+      "class": "basic",
+      "irregular": false
+    },
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "to close, shut",
+    "ids_code": "12.250",
+    "conception": "Key-2016-1310-105",
+    "longman": "true",
+    "ref": "",
+    "notes": "",
+    "references": [
+      "PE17/98"
+    ],
+    "hidden": "longman has close and shut, but shut can be V or N",
+    "last_modified": "2026-12-23"
   },
   {
     "uuid": "EE8AD4D0-44CD-401F-90E7-98E7B28CDA17",
@@ -52462,7 +52738,8 @@
     "english": [
       "quick",
       "prompt",
-      "ready"
+      "ready",
+      "prepared"
     ],
     "grammar": [
       "adjective"
@@ -52555,7 +52832,7 @@
     "swadesh100": null,
     "swadesh207": null,
     "leipzig_jakarta": null,
-    "definition": "quick, ready, prompt",
+    "definition": "quick, prompt, ready, prepared",
     "ids_code": "14.210",
     "conception": "Key-2016-1310-12",
     "longman": "true",
@@ -52564,8 +52841,8 @@
     "references": [
       "PE17/181"
     ],
-    "hidden": "longman has fast and quick",
-    "last_modified": "2026-08-13"
+    "hidden": "pt: pronto; longman has fast and quick",
+    "last_modified": "2026-12-23"
   },
   {
     "uuid": "B5FAE836-4B50-4AC7-B9E8-B520E2EE1EA3",
@@ -53400,6 +53677,118 @@
     ],
     "hidden": "longman has stop",
     "last_modified": "2026-12-19"
+  },
+  {
+    "uuid": "578796E8-E4B9-4E73-9918-1C5D856C5696",
+    "id": "ferui",
+    "mutation_marker": "",
+    "sindarin": "ferui",
+    "spellings": [],
+    "ipa": "ˈfe.ruj",
+    "tengwar": "",
+    "cirth": "3zRSl",
+    "english": [
+      "readily available",
+      "accessible",
+      "at hand"
+    ],
+    "grammar": [
+      "adjective"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "condition",
+    "ids_chapter": "time",
+    "type": "attested",
+    "source": "Tolkien",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "1754724095",
+    "etymology": {
+      "root_refs": [
+        "pher"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {
+      "quenya": "férima"
+    },
+    "conjugation": null,
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "readily available, accessible, at hand",
+    "ids_code": "14.290",
+    "conception": "Key-2016-1310-3",
+    "longman": "true",
+    "ref": "",
+    "notes": "",
+    "references": [
+      "PE17/181"
+    ],
+    "hidden": "",
+    "last_modified": "2026-12-23"
+  },
+  {
+    "uuid": "B425DE36-1CD9-48A7-BBA3-EB95475A6FFB",
+    "id": "feria",
+    "mutation_marker": "",
+    "sindarin": "feria-",
+    "spellings": [],
+    "ipa": "ˈfe.rja",
+    "tengwar": "",
+    "cirth": "3zRlcI",
+    "english": [
+      "prepare",
+      "ready"
+    ],
+    "grammar": [
+      "verb"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "actions",
+    "ids_chapter": "time",
+    "type": "attested",
+    "source": "Tolkien",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "322881567",
+    "etymology": {
+      "root_refs": [
+        "pher"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {
+      "quenya": "ferya-"
+    },
+    "conjugation": {
+      "class": "derived",
+      "irregular": false
+    },
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "to prepare, make ready",
+    "ids_code": "",
+    "conception": "",
+    "longman": "true",
+    "ref": "",
+    "notes": "",
+    "references": [
+      "PE17/181"
+    ],
+    "hidden": "",
+    "last_modified": "2026-12-23"
   },
   {
     "uuid": "67674670-DF11-4C90-A5A2-DD2B65FE6CCE",
