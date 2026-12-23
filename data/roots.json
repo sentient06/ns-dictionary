@@ -1176,13 +1176,6 @@
     "notes": ""
   },
   {
-    "id": "mō",
-    "form": "MŌ",
-    "gloss": "labour",
-    "eldamo_id": "443862109",
-    "notes": ""
-  },
-  {
     "id": "mul",
     "form": "MUL",
     "gloss": "grind (fine)",
@@ -2841,5 +2834,369 @@
     "gloss": "year",
     "eldamo_id": "1923462847",
     "notes": ""
-  }  
+  },
+  {
+    "id": "a",
+    "form": "A",
+    "gloss": "intensive prefix",
+    "eldamo_id": "1486554277",
+    "notes": ""
+  },
+  {
+    "id": "bal",
+    "form": "BAL",
+    "gloss": "power; powerful, mighty; have power",
+    "eldamo_id": "2795505985",
+    "notes": ""
+  },
+  {
+    "id": "bel",
+    "form": "BEL",
+    "gloss": "strong",
+    "eldamo_id": "1176845407",
+    "notes": ""
+  },
+  {
+    "id": "em",
+    "form": "EM",
+    "gloss": "depict, portray",
+    "eldamo_id": "3355749073",
+    "notes": ""
+  },
+  {
+    "id": "kalpa",
+    "form": "KALPA",
+    "gloss": "water-vessel",
+    "eldamo_id": "2272537133",
+    "notes": ""
+  },
+  {
+    "id": "kat",
+    "form": "KAT",
+    "gloss": "shape",
+    "eldamo_id": "2218388755",
+    "notes": ""
+  },
+  {
+    "id": "khab",
+    "form": "KHAB",
+    "gloss": "heap up, pile up",
+    "eldamo_id": "1021486877",
+    "notes": ""
+  },
+  {
+    "id": "khak",
+    "form": "KHAK",
+    "gloss": "squat",
+    "eldamo_id": "2195547089",
+    "notes": ""
+  },
+  {
+    "id": "khim",
+    "form": "KHIM",
+    "gloss": "adhere",
+    "eldamo_id": "1444473691",
+    "notes": ""
+  },
+  {
+    "id": "khop",
+    "form": "KHOP",
+    "gloss": "harbour, bay",
+    "eldamo_id": "4005820327",
+    "notes": ""
+  },
+  {
+    "id": "koroy",
+    "form": "KOROY",
+    "gloss": "colour, hue",
+    "eldamo_id": "",
+    "notes": ""
+  },
+  {
+    "id": "kwar",
+    "form": "KWAR",
+    "gloss": "press together, squeeze, wring, clench; clenched hand, fist",
+    "eldamo_id": "189223987",
+    "notes": ""
+  },
+  {
+    "id": "kwil",
+    "form": "KWIL",
+    "gloss": "colour",
+    "eldamo_id": "2158330367",
+    "notes": ""
+  },
+  {
+    "id": "kwin",
+    "form": "KWIN",
+    "gloss": "crest, salient or top edge",
+    "eldamo_id": "240567747",
+    "notes": ""
+  },
+  {
+    "id": "lap",
+    "form": "LAP",
+    "gloss": "fold, bend",
+    "eldamo_id": "1155887701",
+    "notes": ""
+  },
+  {
+    "id": "led",
+    "form": "LED",
+    "gloss": "go, proceed",
+    "eldamo_id": "1772134687",
+    "notes": ""
+  },
+  {
+    "id": "leng",
+    "form": "LEÑ",
+    "gloss": "way, method, manner",
+    "eldamo_id": "2356139855",
+    "notes": ""
+  },
+  {
+    "id": "lik",
+    "form": "LIK",
+    "gloss": "glide, slip, slide, drip",
+    "eldamo_id": "2071154627",
+    "notes": ""
+  },
+  {
+    "id": "lim",
+    "form": "LIM",
+    "gloss": "link, join",
+    "eldamo_id": "3846162981",
+    "notes": ""
+  },
+  {
+    "id": "lopo",
+    "form": "LOPO",
+    "gloss": "run (of animals), lope",
+    "eldamo_id": "1664635643",
+    "notes": ""
+  },
+  {
+    "id": "mbakh",
+    "form": "MBAKH",
+    "gloss": "exchange",
+    "eldamo_id": "2888127845",
+    "notes": ""
+  },
+  {
+    "id": "mbaw",
+    "form": "MBAW",
+    "gloss": "compel, force, subject, oppress",
+    "eldamo_id": "640965851",
+    "notes": ""
+  },
+  {
+    "id": "mber",
+    "form": "M(B)ER",
+    "gloss": "feast, festive",
+    "eldamo_id": "3818864254",
+    "notes": ""
+  },
+  {
+    "id": "met",
+    "form": "MET",
+    "gloss": "end, finality",
+    "eldamo_id": "1279874959",
+    "notes": ""
+  },
+  {
+    "id": "milik",
+    "form": "MILIK",
+    "gloss": "greed, lust",
+    "eldamo_id": "2471490339",
+    "notes": ""
+  },
+  {
+    "id": "muku",
+    "form": "MUKU",
+    "gloss": "defecate",
+    "eldamo_id": "1377425231",
+    "notes": ""
+  },
+  {
+    "id": "nek",
+    "form": "NEK",
+    "gloss": "divide, separate, part; deprive",
+    "eldamo_id": "1545663547",
+    "notes": ""
+  },
+  {
+    "id": "ngur",
+    "form": "ÑGUR",
+    "gloss": "death; to die",
+    "eldamo_id": "1276529063",
+    "notes": ""
+  },
+  {
+    "id": "par",
+    "form": "PAR",
+    "gloss": "learn; arrange",
+    "eldamo_id": "2576731971",
+    "notes": ""
+  },
+  {
+    "id": "pat",
+    "form": "PAT",
+    "gloss": "open, wide, spreading",
+    "eldamo_id": "4091808167",
+    "notes": ""
+  },
+  {
+    "id": "pen",
+    "form": "PEN",
+    "gloss": "lack, be without, have not",
+    "eldamo_id": "3417392209",
+    "notes": ""
+  },
+  {
+    "id": "porok",
+    "form": "POROK",
+    "gloss": "hen",
+    "eldamo_id": "774504769",
+    "notes": ""
+  },
+  {
+    "id": "put",
+    "form": "PUT",
+    "gloss": "stop, halt, pause",
+    "eldamo_id": "2267974909",
+    "notes": ""
+  },
+  {
+    "id": "raw",
+    "form": "RAW",
+    "gloss": "roar",
+    "eldamo_id": "337340035",
+    "notes": ""
+  },
+  {
+    "id": "rik",
+    "form": "RIK",
+    "gloss": "twist",
+    "eldamo_id": "2165436611",
+    "notes": ""
+  },
+  {
+    "id": "roy",
+    "form": "ROY",
+    "gloss": "chase",
+    "eldamo_id": "2653543743",
+    "notes": ""
+  },
+  {
+    "id": "rub",
+    "form": "RUB",
+    "gloss": "burst asunder",
+    "eldamo_id": "99040777",
+    "notes": ""
+  },
+  {
+    "id": "seld",
+    "form": "SEL(D)",
+    "gloss": "child",
+    "eldamo_id": "1646481185",
+    "notes": ""
+  },
+  {
+    "id": "skey",
+    "form": "SKEY",
+    "gloss": "pass (happening)",
+    "eldamo_id": "1735259367",
+    "notes": ""
+  },
+  {
+    "id": "slig",
+    "form": "SLIG",
+    "gloss": "entwine, thread",
+    "eldamo_id": "2958641403",
+    "notes": ""
+  },
+  {
+    "id": "slik",
+    "form": "SLIK",
+    "gloss": "creep",
+    "eldamo_id": "3800605353",
+    "notes": ""
+  },
+  {
+    "id": "slpl",
+    "form": "SḶPḶ",
+    "gloss": "lick up",
+    "eldamo_id": "1830697857",
+    "notes": ""
+  },
+  {
+    "id": "talam",
+    "form": "TALAM",
+    "gloss": "flat space",
+    "eldamo_id": "3117442679",
+    "notes": ""
+  },
+  {
+    "id": "talat",
+    "form": "TALAT",
+    "gloss": "to slip (down), collapse, fall in ruin; slipping, sliding, falling down; ground (bottom)",
+    "eldamo_id": "3350170053",
+    "notes": ""
+  },
+  {
+    "id": "tel",
+    "form": "TEL",
+    "gloss": "close, end, complete, come to an end",
+    "eldamo_id": "3002499789",
+    "notes": ""
+  },
+  {
+    "id": "ten",
+    "form": "TEN",
+    "gloss": "direction; point (toward); end (in sense of point aimed at)",
+    "eldamo_id": "482541777",
+    "notes": ""
+  },
+  {
+    "id": "tuk",
+    "form": "TUK",
+    "gloss": "draw, bring",
+    "eldamo_id": "3020334759",
+    "notes": ""
+  },
+  {
+    "id": "tus",
+    "form": "TUS",
+    "gloss": "bush",
+    "eldamo_id": "4085303719",
+    "notes": ""
+  },
+  {
+    "id": "ul",
+    "form": "UL",
+    "gloss": "pour (out), flow",
+    "eldamo_id": "2518000351",
+    "notes": ""
+  },
+  {
+    "id": "ulu",
+    "form": "ULU",
+    "gloss": "pour, flow fast",
+    "eldamo_id": "333827783",
+    "notes": ""
+  },
+  {
+    "id": "unuk",
+    "form": "UNUK",
+    "gloss": "hollow",
+    "eldamo_id": "2461972215",
+    "notes": ""
+  },
+  {
+    "id": "yul",
+    "form": "YUL",
+    "gloss": "drink",
+    "eldamo_id": "375573695",
+    "notes": ""
+  }
 ]
