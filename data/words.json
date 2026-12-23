@@ -17860,7 +17860,7 @@
     "eldamo_id": "",
     "etymology": {
       "root_refs": [
-        "wa",
+        "waa",
         "kwa"
       ],
       "primitive": null,
@@ -18002,7 +18002,7 @@
     "notes": "Neologism for describing a rough sea, based on Russian бурный, German stürmisch and Portuguese tempestuoso. Literally \"stormy\", or \"storm-full\".",
     "references": [],
     "hidden": "Longman has \"rough\"",
-    "last_modified": "2026-11-03"
+    "last_modified": "2026-12-23"
   },
   {
     "uuid": "26827AC3-50B0-4629-941D-B87F3C4FD225",
@@ -31012,6 +31012,126 @@
     "last_modified": "2026-12-21"
   },
   {
+    "uuid": "1C148019-997F-4432-BCD4-169FAB78F895",
+    "id": "laboth",
+    "mutation_marker": "",
+    "sindarin": "laboth",
+    "spellings": [],
+    "ipa": "ˈla.boθ",
+    "tengwar": "",
+    "cirth": "ac2b0",
+    "english": [
+      "hare",
+      "rabbit"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "animals",
+    "ids_chapter": "animals",
+    "type": "restored",
+    "source": "Gnomish",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "2409630273",
+    "etymology": {
+      "root_refs": [
+        "lopo"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {
+      "quenya": "lopoldë"
+    },
+    "conjugation": null,
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "3.614",
+    "conception": "Key-2016-1310-772",
+    "longman": "true",
+    "ref": "",
+    "notes": "",
+    "references": [
+      "GL/52"
+    ],
+    "hidden": "",
+    "last_modified": "2026-12-22"
+  },
+  {
+    "uuid": "ADE311C1-BD45-495D-9E0D-CA1179948E8D",
+    "id": "pinan",
+    "mutation_marker": "",
+    "sindarin": "pinan",
+    "spellings": [],
+    "ipa": "ˈpi.nan",
+    "tengwar": "",
+    "cirth": "1l@c@",
+    "english": [
+      "insect"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "pinan",
+      "singular": "",
+      "plural": "pinain"
+    },
+    "gender": "",
+    "category": "animals",
+    "ids_chapter": "animals",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "pin"
+      ],
+      "primitive": null,
+      "development": [
+        {
+          "form": "pinana",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "813787869"
+        },
+        {
+          "form": "pinan",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=pinana&im=literal&off=PE%2C4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D#rule-DGIAQL"
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "insect, little creature",
+    "ids_code": "3.810",
+    "conception": "Key-2016-1310-750",
+    "longman": "true",
+    "ref": "",
+    "notes": "A neologism derived from √PIN \"little\", literally interpreted as \"little creature\", inspired by Q. pin \"little thing, mite\" (QL/73) and particularly by Tolkien's later ✶pī \"small insect, fly\" (VT47/35). I propose the primitive form ✶pinana, modelled upon ✶laman(a) \"animal\" (WJ/416), ᴹ✶khugan \"hound\" (Ety/KHUGAN) and ✶srāban \"wild beast\" (PE17/78), all of which designate animals through characteristic attributes. The derivation of ✶khugan from √KHUG \"bark, bay\" is particularly relevant, as its characteristic vowel precludes an explanation of the following a through ómataina \"vocalic extension\", lending support to the interpretation of ✶-an as an independent nominal formative. Although this function remains conjectural, it provides a plausible basis for the proposed construction. The final vowel of ✶pinana is assumed to have survived into Common Eldarin, protecting the preceding nasal until the Sindarin loss of final vowels, following the development of ✶lamana → S. lavan, pl. levain.",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-22"
+  },
+  {
     "uuid": "254FD266-7C83-4945-BA24-8DA721466AC1",
     "id": "pinagor",
     "mutation_marker": "",
@@ -38156,7 +38276,7 @@
     "etymology": {
       "root_refs": [
         "dring",
-        "na"
+        "naa"
       ],
       "primitive": null,
       "development": [
@@ -38238,7 +38358,7 @@
     "notes": "Neologism based on Greek πῖλος (pîlos), ultimately meaning \"beaten [thing]\". Greek is the source of Latin pilus, and all its derivations into Proto-Slavic and Proto-Germanic, which caused most European words for \"felt\". I used the root √DRING with the adjectival suffix -en to yield driŋen, and appended PE \"nata\" meaning \"thing\" to yield \"beaten thing\".",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-08-14"
+    "last_modified": "2026-12-23"
   },
   {
     "uuid": "D95E4D3E-31F9-476F-8EFF-78C3185E111E",
@@ -39156,7 +39276,7 @@
     },
     "gender": "",
     "category": "colour",
-    "ids_chapter": "colour",
+    "ids_chapter": "clothing and grooming",
     "type": "neologism",
     "source": "Celephinnel",
     "status": "",
@@ -39241,7 +39361,115 @@
     "notes": "The semantic family for this word includes colour/hue, dye, paint, and pigment. It also includes their respective verbs. These were all derived in tamden as crui, som, pelf, and cruivol.\\n\\nThis neologism is inspired by the association between dyeing and immersion found in several unrelated languages. Ancient Greek βάμμα (bámma) \"dye\", from βάπτω (báptō) \"to dip, immerse, dye\", literally describes that in which something is dipped. A comparable association occurs in Indonesian celup \"dye\", mencelup \"to dye by immersion\" and mencelupkan \"to immerse something in a liquid\", as well as Latin tingere \"to wet, soak, dye\". I propose ✶submā, combining √SUB \"sink, especially in water\", which also yielded Q. sumba- \"to submerge\" (PE22/127), with the instrumental suffix ✶-mā (PE17/106). The resulting noun would originally denote a means or medium of immersion, subsequently specialising in substances used for dyeing. The proposed development is submā → som, with homorganic nasal assimilation (VT42/26) and a-affection accounting for the resulting consonant and vowel.",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-12-21"
+    "last_modified": "2026-12-23"
+  },
+  {
+    "uuid": "3D3A12CA-C0A7-4FE0-8ED2-5C186904AC00",
+    "id": "pem",
+    "mutation_marker": "",
+    "sindarin": "pem",
+    "spellings": [],
+    "ipa": "pem",
+    "tengwar": "",
+    "cirth": "1z6",
+    "english": [
+      "comb"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "pem",
+      "singular": "",
+      "plural": "pim"
+    },
+    "gender": "",
+    "category": "tool",
+    "ids_chapter": "clothing and grooming",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "pekw"
+      ],
+      "primitive": null,
+      "development": [
+        {
+          "form": "pekwmā",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "171120983"
+        },
+        {
+          "form": "pepmā",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "3463937975"
+        },
+        {
+          "form": "pebmā",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2753394075"
+        },
+        {
+          "form": "pebma",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2615312913"
+        },
+        {
+          "form": "pemma",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "813787869"
+        },
+        {
+          "form": "pemm",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "3689144303"
+        },
+        {
+          "form": "pem",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=pekwma%3A&im=literal&off=4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D"
+    },
+    "cognates": {
+      "quenya": "pequen"
+    },
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "6.910",
+    "conception": "Key-2016-1310-443",
+    "longman": "true",
+    "ref": "",
+    "notes": "Neologism derived from ᴺ√PEK(W) \"comb\", proposed by Paul Strack to preserve Tolkien's Early Quenya peqe- \"to comb, card wool, tease\" and peqen \"comb\" (QL/73). The construction draws inspiration from the Indo-European root *peḱ- \"to pluck, comb\", underlying Ancient Greek πέκω \"to comb, card wool\" and κτείς \"comb\", as well as Latin pecten \"comb\". The proposed Ancient Telerin formation ✶pep-mā assumes that kw had already become p before the addition of the instrumental suffix -mā, frequently employed in the names of implements (WJ/416). The subsequent development pm → bm → mm → m follows Tolkien's documented phonological rules (VT42/26), yielding pem. Following the Ancient Greek precedent, the noun may also serve as a generic element in the names of specialised toothed implements.",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-23"
   },
   {
     "uuid": "CFB3339E-CFCF-4384-9BB6-7E3E72102FF6",
@@ -42158,6 +42386,71 @@
     "last_modified": "2026-12-21"
   },
   {
+    "uuid": "2C9F3A79-1759-4A29-82DB-3D96337D3F1D",
+    "id": "logedbem",
+    "mutation_marker": "",
+    "sindarin": "logedbem",
+    "spellings": [],
+    "ipa": "",
+    "tengwar": "",
+    "cirth": "abrz92z6",
+    "english": [
+      "rake"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "logedbem",
+      "singular": "",
+      "plural": "logedbim"
+    },
+    "gender": "",
+    "category": "tool",
+    "ids_chapter": "agriculture and vegetation",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "luk",
+        "pekw"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [
+        {
+          "form": "loged",
+          "gloss": "to haul",
+          "type": "verbal noun"
+        },
+        {
+          "form": "pem",
+          "gloss": "comb",
+          "type": "noun"
+        }
+      ],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "8.270",
+    "conception": "",
+    "longman": "",
+    "ref": "",
+    "notes": "Neo-Sindarin compound literally meaning \"dragging-comb\", inspired by Ancient Greek κτείς \"comb\", whose meaning extended to various toothed implements, including hair combs, carding combs, weaving combs and agricultural rakes, the latter exemplified by κτένας ἑλκητῆρας \"dragging combs\" (Anthologia Graeca 6.297). The word combines loged, the verbal noun of log- \"to haul, drag\", proposed by Paul Strack from √LUK (PE17/28), with pem \"comb\". The soft mutation of pem to bem follows the attested precedent of orodben \"mountaineer\", from orod \"mountain\" and pen \"person\" (WJ/376).",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-23"
+  },
+  {
     "uuid": "F4AF8C1A-1C38-4B35-8FE3-7E9866308CBB",
     "id": "redh",
     "mutation_marker": "",
@@ -44558,6 +44851,228 @@
     "last_modified": "2026-11-29"
   },
   {
+    "uuid": "0E6CF31E-C82F-485F-A227-E6581445E58C",
+    "id": "pelf",
+    "mutation_marker": "",
+    "sindarin": "pelf",
+    "spellings": [],
+    "ipa": "pelv",
+    "tengwar": "",
+    "cirth": "1za4",
+    "english": [
+      "paint"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "pelf",
+      "singular": "",
+      "plural": "pilf"
+    },
+    "gender": "",
+    "category": "colour",
+    "ids_chapter": "basic actions and technology",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "kwil"
+      ],
+      "primitive": {
+        "form": "kwilmā",
+        "eldamo_id": ""
+      },
+      "development": [
+        {
+          "form": "kwilmā",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "171120983"
+        },
+        {
+          "form": "pilmā",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2753394075"
+        },
+        {
+          "form": "pilma",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1593810649"
+        },
+        {
+          "form": "pelma",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "813787869"
+        },
+        {
+          "form": "pelm",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1951379117"
+        },
+        {
+          "form": "pelv",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=kwilma%3A&im=literal&off=4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D"
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "9.880",
+    "conception": "Key-2016-1310-258",
+    "longman": "true",
+    "ref": "",
+    "notes": "The semantic family for this word includes colour/hue, dye, paint, and pigment. It also includes their respective verbs. These were all derived in tamden as crui, som, pelf, and cruivol.\\n\\nA neologism inspired by the formation of Latin pigmentum \"colouring matter, pigment, paint\", derived from pingere \"to colour, paint\", exemplifying the naming of a substance through the action performed with it. I propose ✶kwilmā, combining Paul Strack's restored √KWIL \"colour\", based on √QILI and its derivatives Q. qile \"hue, colour\", qilya- \"adorn, embellish, colour\" (QL/77) and G. cwil \"hue, tint\" (GL/28), with the instrumental suffix ✶-mā (PE17/106, 180), literally \"that with which one colours\". The proposed development contains a-affection accounting for the change of i to e, and the development of final -lm into -lf paralleling S. ylf \"drinking vessel\" from ✶julmā (WJ/416). The word is a proposed cognate of Luinyelle's Q. quilma \"paint\", coined in 2023.",
+    "references": [],
+    "hidden": "longman has paint (VN?)",
+    "last_modified": "2026-12-21"
+  },
+  {
+    "uuid": "9BA65BBC-A6E3-4D8B-BDF8-6E3B6F9BF0C7",
+    "id": "pelva",
+    "mutation_marker": "",
+    "sindarin": "pelva-",
+    "spellings": [],
+    "ipa": "'pel.va",
+    "tengwar": "",
+    "cirth": "1za4cI",
+    "english": [
+      "paint (a surface)"
+    ],
+    "grammar": [
+      "verb"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "colour",
+    "ids_chapter": "basic actions and technology",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "kwil"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [
+        {
+          "form": "pelf",
+          "gloss": "paint",
+          "type": "noun"
+        },
+        {
+          "form": "-a-",
+          "gloss": "",
+          "type": "verbal suffix"
+        }
+      ],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "to paint",
+    "ids_code": "9.890",
+    "conception": "Key-2016-1310-256",
+    "longman": "true",
+    "ref": "",
+    "notes": "A neologism derived from another neologism pelf \"paint\", itself derived from √KWIL \"colour\" with the instrumental suffix ✶-mā, comparable to Luinyelle's Q. quilma \"paint\". The distinction between applying paint to a surface and producing an artistic representation is inspired by German streichen \"to paint, coat\" and malen \"to paint, depict\". I propose a relatively recent denominative formation by the addition of the verbal suffix -a- to pelf, comparable to S. lach \"flame\" and lacha- \"to flame\" (UT/65). An ancient verbal formation ✶kwilmā- would be problematic, since a-affection appears generally to have been suppressed in verbal paradigms, possibly through analogy with inflected forms, and might consequently have yielded pilva-. A later derivation preserves the vowel of the established noun, with the alternation between final f and medial v being purely orthographic.",
+    "references": [],
+    "hidden": "longman has paint (VN?)",
+    "last_modified": "2026-12-21"
+  },
+  {
+    "uuid": "B4584DA9-102F-4921-96A0-B2E031C3CB78",
+    "id": "pelvemma",
+    "mutation_marker": "",
+    "sindarin": "pelvemma-",
+    "spellings": [],
+    "ipa": "'pel.ve.ma",
+    "tengwar": "",
+    "cirth": "1za4z66cI",
+    "english": [
+      "paint (a painting)"
+    ],
+    "grammar": [
+      "verb"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "colour",
+    "ids_chapter": "basic actions and technology",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "kwil",
+        "em"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [
+        {
+          "form": "pelf",
+          "gloss": "paint",
+          "type": "noun"
+        },
+        {
+          "form": "emma-",
+          "gloss": "to portray",
+          "type": "verb"
+        }
+      ],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "to paint, portray in paint",
+    "ids_code": "9.890",
+    "conception": "Key-2016-1310-256",
+    "longman": "true",
+    "ref": "",
+    "notes": "A neologism combining ᴺS. pelf \"paint\" with ᴺS. emma- \"to depict, portray\", inspired by the distinction between German streichen \"to coat with paint\" and malen \"to paint a picture\". The second element is an adaptation of Arael's ᴺS. emma- \"to paint, draw\", whose meaning I would broaden to encompass that of Tolkien's original root √EM \"depict, portray\" (PE17/179), thereby preserving its applicability to other forms of artistic representation. Its proposed primitive form ✶embā- finds a particularly close morphological and phonological parallel in ✶tambā́- → N. tamma- \"to knock\" (Ety/TAM, VT46/17). The compound specifies the medium through which the depiction is accomplished, literally meaning \"to portray in paint\". I propose a relatively recent compound, since an ancient formation would probably have prevented the a-affection responsible for the vowel of pelf, potentially yielding pilvemma-, comparable to Tolkien's explanation of gil- in Gil-galad (PE17/152).",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-21"
+  },
+  {
     "uuid": "AA561654-F52C-4965-B58A-AF29172C4B62",
     "id": "menna",
     "mutation_marker": "",
@@ -46417,6 +46932,101 @@
     ],
     "hidden": "",
     "last_modified": "2026-10-24"
+  },
+  {
+    "uuid": "A8CDCD6B-B168-4C68-BA1A-5DA192ECA141",
+    "id": "ruida",
+    "mutation_marker": "",
+    "sindarin": "ruida-",
+    "spellings": [],
+    "ipa": "ˈruj.da",
+    "tengwar": "",
+    "cirth": "RSl9cI",
+    "english": [
+      "pursue",
+      "chase"
+    ],
+    "grammar": [
+      "verb"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "actions",
+    "ids_chapter": "motion",
+    "type": "reconstructed",
+    "source": "Gnomish",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "1909317709",
+    "etymology": {
+      "root_refs": [
+        "roy"
+      ],
+      "primitive": null,
+      "development": [
+        {
+          "form": "rojtā",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "113345945"
+        },
+        {
+          "form": "roitā",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2753394075"
+        },
+        {
+          "form": "roita",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2010669085"
+        },
+        {
+          "form": "ruita",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2240258959"
+        },
+        {
+          "form": "ruida",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=roj.ta%3A&im=literal&off=4YMLLL%2CD4SY8V%2CDGIAQL%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2CW9STRH%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1X9M9DD%2C1XN4L2D&on=1RZ3P2T#rule-1VHEAH"
+    },
+    "cognates": {
+      "quenya": "roita-"
+    },
+    "conjugation": {
+      "class": "derived",
+      "irregular": false
+    },
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "to chase, to pursue",
+    "ids_code": "10.530",
+    "conception": "Key-2016-1310-211",
+    "longman": "true",
+    "ref": "",
+    "notes": "",
+    "references": [
+      "GL/65",
+      "LT1A/Meássë"
+    ],
+    "hidden": "",
+    "last_modified": "2026-12-22"
   },
   {
     "uuid": "7CB09CD6-C7AB-439C-84B5-805E54DE1409",
@@ -54362,6 +54972,104 @@
     ],
     "hidden": "",
     "last_modified": "2026-12-19"
+  },
+  {
+    "uuid": "5CAD54EE-7169-43D4-BEF7-661B8E10DCAE",
+    "id": "crui",
+    "mutation_marker": "",
+    "sindarin": "crui",
+    "spellings": [],
+    "ipa": "kruj",
+    "tengwar": "",
+    "cirth": "eRSl",
+    "english": [
+      "colour",
+      "hue"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "colour",
+    "ids_chapter": "colour",
+    "type": "restored",
+    "source": "Gnomish",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "koroy"
+      ],
+      "primitive": {
+        "form": "korójē",
+        "eldamo_id": ""
+      },
+      "development": [
+        {
+          "form": "korójē",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "3648128347"
+        },
+        {
+          "form": "krojē",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2753394075"
+        },
+        {
+          "form": "kroje",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "161840619"
+        },
+        {
+          "form": "kroie",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2010669085"
+        },
+        {
+          "form": "kruie",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "813787869"
+        },
+        {
+          "form": "krui",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=koro%27je%3A&im=literal&off=4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D"
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "colour, hue",
+    "ids_code": "15.610",
+    "conception": "Key-2016-1310-1021",
+    "longman": "true",
+    "ref": "",
+    "notes": "The semantic family for this word includes colour/hue, dye, paint, and pigment. It also includes their respective verbs. These were all derived in tamden as crui, som, pelf, and cruivol.\\n\\nThis is a restoration of Gnomish crui \"colour\", appearing alongside cruim \"coloured\" and cruith \"colour, complexion, appearance\" in the Gnomish Lexicon (GL/27). The semantic relationship between colour and outward appearance finds a particularly interesting parallel in Ancient Greek χροιά (khroiá), meaning \"colour, complexion, surface of the skin\". The phonetic resemblance is also noteworthy, although there is no direct evidence that Tolkien consciously drew inspiration from this word. I propose restoring crui as the general Sindarin noun denoting the perceptible quality of colour, reserving derivatives of ᴺ√KWIL for the practical application of colouring substances.\\n\\nReconstruction of the Gnomish antecedent: Tolkien provided no explicit primitive form for Gnomish crui. However, the Gnome Vowels chart (PE15/13) establishes that accented primitive oi developed into ui, while the development of ✶korolda → crôl \"round\" (GL/27) demonstrates the suppression of an unstressed initial vowel in precisely the required consonantal environment. A particularly convincing parallel is G. fluim \"smoke, reek\" (GL/35), for which Eldamo reconstructs foloim → floim → fluim, suggesting a comparable development of koroim → kroim → cruim \"coloured\". I therefore propose the reconstructed root ᴺ√KOROY \"colour\", with the primitive noun ✶korójē. The medial accentuation and heavy second syllable favour the initial vowel suppression described in PE18/87, allowing the proposed Sindarin development korójē → crui. The root, accentuation and nominal termination remain hypothetical.",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-21"
   },
   {
     "uuid": "35BEC6D8-2B5C-4DC7-98AE-4E886E1F31EC",
@@ -67034,7 +67742,7 @@
     "eldamo_id": "",
     "etymology": {
       "root_refs": [
-        "u",
+        "uu",
         "pol"
       ],
       "primitive": null,
@@ -67056,7 +67764,7 @@
     "notes": "Neologism following the same pattern as English inability, with a negative prefix attached directly to the noun for \"ability\". Sindarin ú- expresses lack, as in Tolkien's Udalraph \"Stirrupless\". It softens the initial p of polas to b, just as Tolkien's úbed \"not saying\" shows the same change from ped- \"speak\".",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-12-12"
+    "last_modified": "2026-12-23"
   },
   {
     "uuid": "E9F23AD3-52ED-48DA-9C94-80C0EF0C9BE5",
@@ -68872,205 +69580,6 @@
     "last_modified": "2026-12-19"
   },
   {
-    "uuid": "5CAD54EE-7169-43D4-BEF7-661B8E10DCAE",
-    "id": "crui",
-    "mutation_marker": "",
-    "sindarin": "crui",
-    "spellings": [],
-    "ipa": "kruj",
-    "tengwar": "",
-    "cirth": "eRSl",
-    "english": [
-      "colour",
-      "hue"
-    ],
-    "grammar": [
-      "noun"
-    ],
-    "inflection": null,
-    "gender": "",
-    "category": "colour",
-    "ids_chapter": "colour",
-    "type": "restored",
-    "source": "Gnomish",
-    "status": "",
-    "noldorin_form": "",
-    "eldamo_id": "",
-    "etymology": {
-      "root_refs": [
-        "koroy"
-      ],
-      "primitive": {
-        "form": "korójē",
-        "eldamo_id": ""
-      },
-      "development": [
-        {
-          "form": "korójē",
-          "eldamo_id": ""
-        },
-        {
-          "rule": ">",
-          "eldamo_id": "3648128347"
-        },
-        {
-          "form": "krojē",
-          "eldamo_id": ""
-        },
-        {
-          "rule": ">",
-          "eldamo_id": "2753394075"
-        },
-        {
-          "form": "kroje",
-          "eldamo_id": ""
-        },
-        {
-          "rule": ">",
-          "eldamo_id": "161840619"
-        },
-        {
-          "form": "kroie",
-          "eldamo_id": ""
-        },
-        {
-          "rule": ">",
-          "eldamo_id": "2010669085"
-        },
-        {
-          "form": "kruie",
-          "eldamo_id": ""
-        },
-        {
-          "rule": ">",
-          "eldamo_id": "813787869"
-        },
-        {
-          "form": "krui",
-          "eldamo_id": ""
-        }
-      ],
-      "elements": [],
-      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=koro%27je%3A&im=literal&off=4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D"
-    },
-    "cognates": {},
-    "conjugation": null,
-    "confidence": null,
-    "swadesh100": null,
-    "swadesh207": null,
-    "leipzig_jakarta": null,
-    "definition": "colour, hue",
-    "ids_code": "15.610",
-    "conception": "Key-2016-1310-1021",
-    "longman": "true",
-    "ref": "",
-    "notes": "The semantic family for this word includes colour/hue, dye, paint, and pigment. It also includes their respective verbs. These were all derived in tamden as crui, som, pelf, and cruivol.\\n\\nThis is a restoration of Gnomish crui \"colour\", appearing alongside cruim \"coloured\" and cruith \"colour, complexion, appearance\" in the Gnomish Lexicon (GL/27). The semantic relationship between colour and outward appearance finds a particularly interesting parallel in Ancient Greek χροιά (khroiá), meaning \"colour, complexion, surface of the skin\". The phonetic resemblance is also noteworthy, although there is no direct evidence that Tolkien consciously drew inspiration from this word. I propose restoring crui as the general Sindarin noun denoting the perceptible quality of colour, reserving derivatives of ᴺ√KWIL for the practical application of colouring substances.\\n\\nReconstruction of the Gnomish antecedent: Tolkien provided no explicit primitive form for Gnomish crui. However, the Gnome Vowels chart (PE15/13) establishes that accented primitive oi developed into ui, while the development of ✶korolda → crôl \"round\" (GL/27) demonstrates the suppression of an unstressed initial vowel in precisely the required consonantal environment. A particularly convincing parallel is G. fluim \"smoke, reek\" (GL/35), for which Eldamo reconstructs foloim → floim → fluim, suggesting a comparable development of koroim → kroim → cruim \"coloured\". I therefore propose the reconstructed root ᴺ√KOROY \"colour\", with the primitive noun ✶korójē. The medial accentuation and heavy second syllable favour the initial vowel suppression described in PE18/87, allowing the proposed Sindarin development korójē → crui. The root, accentuation and nominal termination remain hypothetical.",
-    "references": [],
-    "hidden": "",
-    "last_modified": "2026-12-21"
-  },
-  {
-    "uuid": "0E6CF31E-C82F-485F-A227-E6581445E58C",
-    "id": "pelf",
-    "mutation_marker": "",
-    "sindarin": "pelf",
-    "spellings": [],
-    "ipa": "pelv",
-    "tengwar": "",
-    "cirth": "1za4",
-    "english": [
-      "paint"
-    ],
-    "grammar": [
-      "noun"
-    ],
-    "inflection": {
-      "base": "pelf",
-      "singular": "",
-      "plural": "pilf"
-    },
-    "gender": "",
-    "category": "colour",
-    "ids_chapter": "basic actions and technology",
-    "type": "neologism",
-    "source": "Celephinnel",
-    "status": "",
-    "noldorin_form": "",
-    "eldamo_id": "",
-    "etymology": {
-      "root_refs": [
-        "kwil"
-      ],
-      "primitive": {
-        "form": "kwilmā",
-        "eldamo_id": ""
-      },
-      "development": [
-        {
-          "form": "kwilmā",
-          "eldamo_id": ""
-        },
-        {
-          "rule": ">",
-          "eldamo_id": "171120983"
-        },
-        {
-          "form": "pilmā",
-          "eldamo_id": ""
-        },
-        {
-          "rule": ">",
-          "eldamo_id": "2753394075"
-        },
-        {
-          "form": "pilma",
-          "eldamo_id": ""
-        },
-        {
-          "rule": ">",
-          "eldamo_id": "1593810649"
-        },
-        {
-          "form": "pelma",
-          "eldamo_id": ""
-        },
-        {
-          "rule": ">",
-          "eldamo_id": "813787869"
-        },
-        {
-          "form": "pelm",
-          "eldamo_id": ""
-        },
-        {
-          "rule": ">",
-          "eldamo_id": "1951379117"
-        },
-        {
-          "form": "pelv",
-          "eldamo_id": ""
-        }
-      ],
-      "elements": [],
-      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=kwilma%3A&im=literal&off=4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D"
-    },
-    "cognates": {},
-    "conjugation": null,
-    "confidence": 0,
-    "swadesh100": null,
-    "swadesh207": null,
-    "leipzig_jakarta": null,
-    "definition": "",
-    "ids_code": "9.880",
-    "conception": "Key-2016-1310-258",
-    "longman": "true",
-    "ref": "",
-    "notes": "The semantic family for this word includes colour/hue, dye, paint, and pigment. It also includes their respective verbs. These were all derived in tamden as crui, som, pelf, and cruivol.\\n\\nA neologism inspired by the formation of Latin pigmentum \"colouring matter, pigment, paint\", derived from pingere \"to colour, paint\", exemplifying the naming of a substance through the action performed with it. I propose ✶kwilmā, combining Paul Strack's restored √KWIL \"colour\", based on √QILI and its derivatives Q. qile \"hue, colour\", qilya- \"adorn, embellish, colour\" (QL/77) and G. cwil \"hue, tint\" (GL/28), with the instrumental suffix ✶-mā (PE17/106, 180), literally \"that with which one colours\". The proposed development contains a-affection accounting for the change of i to e, and the development of final -lm into -lf paralleling S. ylf \"drinking vessel\" from ✶julmā (WJ/416). The word is a proposed cognate of Luinyelle's Q. quilma \"paint\", coined in 2023.",
-    "references": [],
-    "hidden": "longman has paint (VN?)",
-    "last_modified": "2026-12-21"
-  },
-  {
     "uuid": "5EC256D5-5CC8-4F5D-A0FD-6136A02B4743",
     "id": "cruivol",
     "mutation_marker": "",
@@ -69287,127 +69796,6 @@
     "last_modified": "2026-12-21"
   },
   {
-    "uuid": "9BA65BBC-A6E3-4D8B-BDF8-6E3B6F9BF0C7",
-    "id": "pelva",
-    "mutation_marker": "",
-    "sindarin": "pelva-",
-    "spellings": [],
-    "ipa": "'pel.va",
-    "tengwar": "",
-    "cirth": "1za4cI",
-    "english": [
-      "paint (a surface)"
-    ],
-    "grammar": [
-      "verb"
-    ],
-    "inflection": null,
-    "gender": "",
-    "category": "colour",
-    "ids_chapter": "basic actions and technology",
-    "type": "neologism",
-    "source": "Celephinnel",
-    "status": "",
-    "noldorin_form": "",
-    "eldamo_id": "",
-    "etymology": {
-      "root_refs": [
-        "kwil"
-      ],
-      "primitive": null,
-      "development": [],
-      "elements": [
-        {
-          "form": "pelf",
-          "gloss": "paint",
-          "type": "noun"
-        },
-        {
-          "form": "-a-",
-          "gloss": "",
-          "type": "verbal suffix"
-        }
-      ],
-      "quettamorphosis_url": ""
-    },
-    "cognates": {},
-    "conjugation": null,
-    "confidence": 0,
-    "swadesh100": null,
-    "swadesh207": null,
-    "leipzig_jakarta": null,
-    "definition": "to paint",
-    "ids_code": "9.890",
-    "conception": "Key-2016-1310-256",
-    "longman": "true",
-    "ref": "",
-    "notes": "A neologism derived from another neologism pelf \"paint\", itself derived from √KWIL \"colour\" with the instrumental suffix ✶-mā, comparable to Luinyelle's Q. quilma \"paint\". The distinction between applying paint to a surface and producing an artistic representation is inspired by German streichen \"to paint, coat\" and malen \"to paint, depict\". I propose a relatively recent denominative formation by the addition of the verbal suffix -a- to pelf, comparable to S. lach \"flame\" and lacha- \"to flame\" (UT/65). An ancient verbal formation ✶kwilmā- would be problematic, since a-affection appears generally to have been suppressed in verbal paradigms, possibly through analogy with inflected forms, and might consequently have yielded pilva-. A later derivation preserves the vowel of the established noun, with the alternation between final f and medial v being purely orthographic.",
-    "references": [],
-    "hidden": "longman has paint (VN?)",
-    "last_modified": "2026-12-21"
-  },
-  {
-    "uuid": "B4584DA9-102F-4921-96A0-B2E031C3CB78",
-    "id": "pelvemma",
-    "mutation_marker": "",
-    "sindarin": "pelvemma-",
-    "spellings": [],
-    "ipa": "'pel.ve.ma",
-    "tengwar": "",
-    "cirth": "1za4z66cI",
-    "english": [
-      "paint (a painting)"
-    ],
-    "grammar": [
-      "verb"
-    ],
-    "inflection": null,
-    "gender": "",
-    "category": "colour",
-    "ids_chapter": "basic actions and technology",
-    "type": "neologism",
-    "source": "Celephinnel",
-    "status": "",
-    "noldorin_form": "",
-    "eldamo_id": "",
-    "etymology": {
-      "root_refs": [
-        "kwil",
-        "em"
-      ],
-      "primitive": null,
-      "development": [],
-      "elements": [
-        {
-          "form": "pelf",
-          "gloss": "paint",
-          "type": "noun"
-        },
-        {
-          "form": "emma-",
-          "gloss": "to portray",
-          "type": "verb"
-        }
-      ],
-      "quettamorphosis_url": ""
-    },
-    "cognates": {},
-    "conjugation": null,
-    "confidence": 0,
-    "swadesh100": null,
-    "swadesh207": null,
-    "leipzig_jakarta": null,
-    "definition": "to paint, portray in paint",
-    "ids_code": "9.890",
-    "conception": "Key-2016-1310-256",
-    "longman": "true",
-    "ref": "",
-    "notes": "A neologism combining ᴺS. pelf \"paint\" with ᴺS. emma- \"to depict, portray\", inspired by the distinction between German streichen \"to coat with paint\" and malen \"to paint a picture\". The second element is an adaptation of Arael's ᴺS. emma- \"to paint, draw\", whose meaning I would broaden to encompass that of Tolkien's original root √EM \"depict, portray\" (PE17/179), thereby preserving its applicability to other forms of artistic representation. Its proposed primitive form ✶embā- finds a particularly close morphological and phonological parallel in ✶tambā́- → N. tamma- \"to knock\" (Ety/TAM, VT46/17). The compound specifies the medium through which the depiction is accomplished, literally meaning \"to portray in paint\". I propose a relatively recent compound, since an ancient formation would probably have prevented the a-affection responsible for the vowel of pelf, potentially yielding pilvemma-, comparable to Tolkien's explanation of gil- in Gil-galad (PE17/152).",
-    "references": [],
-    "hidden": "",
-    "last_modified": "2026-12-21"
-  },
-  {
     "uuid": "B398C191-D70B-45D2-A927-7220D9F51228",
     "id": "emma",
     "mutation_marker": "",
@@ -69566,72 +69954,6 @@
     "references": [],
     "hidden": "",
     "last_modified": "2026-12-21"
-  },
-  {
-    "uuid": "ADE311C1-BD45-495D-9E0D-CA1179948E8D",
-    "id": "pinan",
-    "mutation_marker": "",
-    "sindarin": "pinan",
-    "spellings": [],
-    "ipa": "ˈpi.nan",
-    "tengwar": "",
-    "cirth": "1l@c@",
-    "english": [
-      "insect"
-    ],
-    "grammar": [
-      "noun"
-    ],
-    "inflection": {
-      "base": "pinan",
-      "singular": "",
-      "plural": "pinain"
-    },
-    "gender": "",
-    "category": "animals",
-    "ids_chapter": "animals",
-    "type": "neologism",
-    "source": "Celephinnel",
-    "status": "",
-    "noldorin_form": "",
-    "eldamo_id": "",
-    "etymology": {
-      "root_refs": [
-        "pin"
-      ],
-      "primitive": null,
-      "development": [
-        {
-          "form": "pinana",
-          "eldamo_id": ""
-        },
-        {
-          "rule": ">",
-          "eldamo_id": "813787869"
-        },
-        {
-          "form": "pinan",
-          "eldamo_id": ""
-        }
-      ],
-      "elements": [],
-      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=pinana&im=literal&off=PE%2C4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D#rule-DGIAQL"
-    },
-    "cognates": {},
-    "conjugation": null,
-    "confidence": 0,
-    "swadesh100": null,
-    "swadesh207": null,
-    "leipzig_jakarta": null,
-    "definition": "insect, little creature",
-    "ids_code": "3.810",
-    "conception": "Key-2016-1310-750",
-    "longman": "true",
-    "ref": "",
-    "notes": "A neologism derived from √PIN \"little\", literally interpreted as \"little creature\", inspired by Q. pin \"little thing, mite\" (QL/73) and particularly by Tolkien's later ✶pī \"small insect, fly\" (VT47/35). I propose the primitive form ✶pinana, modelled upon ✶laman(a) \"animal\" (WJ/416), ᴹ✶khugan \"hound\" (Ety/KHUGAN) and ✶srāban \"wild beast\" (PE17/78), all of which designate animals through characteristic attributes. The derivation of ✶khugan from √KHUG \"bark, bay\" is particularly relevant, as its characteristic vowel precludes an explanation of the following a through ómataina \"vocalic extension\", lending support to the interpretation of ✶-an as an independent nominal formative. Although this function remains conjectural, it provides a plausible basis for the proposed construction. The final vowel of ✶pinana is assumed to have survived into Common Eldarin, protecting the preceding nasal until the Sindarin loss of final vowels, following the development of ✶lamana → S. lavan, pl. levain.",
-    "references": [],
-    "hidden": "",
-    "last_modified": "2026-12-22"
   },
   {
     "uuid": "874D39E4-B050-41E7-AAAA-611A3A4D28FF",
@@ -69862,155 +70184,6 @@
     "last_modified": "2026-12-22"
   },
   {
-    "uuid": "A8CDCD6B-B168-4C68-BA1A-5DA192ECA141",
-    "id": "ruida",
-    "mutation_marker": "",
-    "sindarin": "ruida-",
-    "spellings": [],
-    "ipa": "ˈruj.da",
-    "tengwar": "",
-    "cirth": "RSl9cI",
-    "english": [
-      "pursue",
-      "chase"
-    ],
-    "grammar": [
-      "verb"
-    ],
-    "inflection": null,
-    "gender": "",
-    "category": "actions",
-    "ids_chapter": "motion",
-    "type": "reconstructed",
-    "source": "Gnomish",
-    "status": "",
-    "noldorin_form": "",
-    "eldamo_id": "1909317709",
-    "etymology": {
-      "root_refs": [
-        "roy"
-      ],
-      "primitive": null,
-      "development": [
-        {
-          "form": "rojtā",
-          "eldamo_id": ""
-        },
-        {
-          "rule": ">",
-          "eldamo_id": "113345945"
-        },
-        {
-          "form": "roitā",
-          "eldamo_id": ""
-        },
-        {
-          "rule": ">",
-          "eldamo_id": "2753394075"
-        },
-        {
-          "form": "roita",
-          "eldamo_id": ""
-        },
-        {
-          "rule": ">",
-          "eldamo_id": "2010669085"
-        },
-        {
-          "form": "ruita",
-          "eldamo_id": ""
-        },
-        {
-          "rule": ">",
-          "eldamo_id": "2240258959"
-        },
-        {
-          "form": "ruida",
-          "eldamo_id": ""
-        }
-      ],
-      "elements": [],
-      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=roj.ta%3A&im=literal&off=4YMLLL%2CD4SY8V%2CDGIAQL%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2CW9STRH%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1X9M9DD%2C1XN4L2D&on=1RZ3P2T#rule-1VHEAH"
-    },
-    "cognates": {
-      "quenya": "roita-"
-    },
-    "conjugation": {
-      "class": "derived",
-      "irregular": false
-    },
-    "confidence": null,
-    "swadesh100": null,
-    "swadesh207": null,
-    "leipzig_jakarta": null,
-    "definition": "to chase, to pursue",
-    "ids_code": "10.530",
-    "conception": "Key-2016-1310-211",
-    "longman": "true",
-    "ref": "",
-    "notes": "",
-    "references": [
-      "GL/65",
-      "LT1A/Meássë"
-    ],
-    "hidden": "",
-    "last_modified": "2026-12-22"
-  },
-  {
-    "uuid": "1C148019-997F-4432-BCD4-169FAB78F895",
-    "id": "laboth",
-    "mutation_marker": "",
-    "sindarin": "laboth",
-    "spellings": [],
-    "ipa": "ˈla.boθ",
-    "tengwar": "",
-    "cirth": "ac2b0",
-    "english": [
-      "hare",
-      "rabbit"
-    ],
-    "grammar": [
-      "noun"
-    ],
-    "inflection": null,
-    "gender": "",
-    "category": "animals",
-    "ids_chapter": "animals",
-    "type": "restored",
-    "source": "Gnomish",
-    "status": "",
-    "noldorin_form": "",
-    "eldamo_id": "2409630273",
-    "etymology": {
-      "root_refs": [
-        "lopo"
-      ],
-      "primitive": null,
-      "development": [],
-      "elements": [],
-      "quettamorphosis_url": ""
-    },
-    "cognates": {
-      "quenya": "lopoldë"
-    },
-    "conjugation": null,
-    "confidence": null,
-    "swadesh100": null,
-    "swadesh207": null,
-    "leipzig_jakarta": null,
-    "definition": "",
-    "ids_code": "3.614",
-    "conception": "Key-2016-1310-772",
-    "longman": "true",
-    "ref": "",
-    "notes": "",
-    "references": [
-      "GL/52"
-    ],
-    "hidden": "",
-    "last_modified": "2026-12-22"
-  },
-  {
     "uuid": "AC0C0526-B266-49A8-9A24-556D11367B60",
     "id": "pen",
     "mutation_marker": "",
@@ -70180,5 +70353,114 @@
     ],
     "hidden": "",
     "last_modified": "2026-12-22"
+  },
+  {
+    "uuid": "042D2E3F-AEB6-4514-8184-766B1259C4F8",
+    "id": "gwe",
+    "mutation_marker": "",
+    "sindarin": "gwê",
+    "spellings": [],
+    "ipa": "gʷeː",
+    "tengwar": "",
+    "cirth": "ox",
+    "english": [
+      "creature"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "nature",
+    "ids_chapter": "nature",
+    "type": "attested",
+    "source": "Tolkien",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "3141734757",
+    "etymology": {
+      "root_refs": [
+        "weg"
+      ],
+      "primitive": {
+        "form": "wegō(n)",
+        "eldamo_id": "4160964985"
+      },
+      "development": [
+        {
+          "form": "wegō",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2753394075"
+        },
+        {
+          "form": "wego",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2002760597"
+        },
+        {
+          "form": "gwego",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1726791627"
+        },
+        {
+          "form": "gweɣo",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "813787869"
+        },
+        {
+          "form": "gweɣ",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1053424933"
+        },
+        {
+          "form": "gwēɣ",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "4164672875"
+        },
+        {
+          "form": "gwē",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=wego%3A&im=literal&off=4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D"
+    },
+    "cognates": {
+      "quenya": "vëo"
+    },
+    "conjugation": null,
+    "confidence": null,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "one, a living thing or person, living creature",
+    "ids_code": "",
+    "conception": "",
+    "longman": "true",
+    "ref": "",
+    "notes": "",
+    "references": [
+      "PE17/189"
+    ],
+    "hidden": "",
+    "last_modified": "2026-12-23"
   }
 ]
