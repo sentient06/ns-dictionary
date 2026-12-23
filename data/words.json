@@ -34101,7 +34101,7 @@
     "eldamo_id": "1448120011",
     "etymology": {
       "root_refs": [
-        "rak"
+        "rak1"
       ],
       "primitive": {
         "form": "ranku",
@@ -34174,7 +34174,7 @@
       "Ety/RAK"
     ],
     "hidden": "",
-    "last_modified": "2026-12-21"
+    "last_modified": "2026-12-23"
   },
   {
     "uuid": "70E2F559-18C3-44D2-A063-DFDC9515AC2A",
@@ -34206,7 +34206,7 @@
     "eldamo_id": "",
     "etymology": {
       "root_refs": [
-        "rak",
+        "rak2",
         "unuk"
       ],
       "primitive": null,
@@ -34305,7 +34305,7 @@
     "notes": "This is a Neo-Sindarin noun meaning \"armpit\", literally \"arm-hollow\". The word takes its inspiration from English armpit, the older English arm-hole, Swedish armhåla \"arm-hollow\" and German Achselhöhle \"shoulder-hollow\", all of which name this anatomical feature after the depression formed where the arm meets the torso. This construction was favoured over \"under-shoulder\" because it describes both the location and the physical shape of the body part. The proposed Primitive Eldarin compound ✶rankunkwē combines the reduced stem of Tolkien's ✶ranku \"arm\" (Ety/RAK) with reconstructed ✶unkwē \"hollow, cavity\", the presumed ancestor of Quenya unquë (Ety/UNUK; LotR/1123). The development of [ŋkw] into [mp] follows the precedent of Sindarin nimp and its Quenya cognate ninquë (PE17/168), whilst the medial [ŋx] develops into [ŋg], yielding rangump.",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-12-20"
+    "last_modified": "2026-12-23"
   },
   {
     "uuid": "3F7FB8A0-36F1-4691-83E1-10A7AEE24007",
@@ -35889,7 +35889,7 @@
     "eldamo_id": "",
     "etymology": {
       "root_refs": [
-        "kwot"
+        "kwod"
       ],
       "primitive": null,
       "development": [
@@ -35944,7 +35944,7 @@
     "notes": "Used an old Quenya root, √KWOT.",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-10-29"
+    "last_modified": "2026-12-23"
   },
   {
     "uuid": "64A3B650-6DE8-4555-BEC4-3E1E8F38B1E3",
@@ -42329,7 +42329,7 @@
     "eldamo_id": "1882209165",
     "etymology": {
       "root_refs": [
-        "kirk"
+        "kirik"
       ],
       "primitive": null,
       "development": [
@@ -42391,7 +42391,7 @@
       "Ety/KIRIK"
     ],
     "hidden": "",
-    "last_modified": "2026-10-14"
+    "last_modified": "2026-12-23"
   },
   {
     "uuid": "EC533AF3-A12E-4599-8192-4484761423D0",
@@ -42772,7 +42772,7 @@
     "eldamo_id": "1997277981",
     "etymology": {
       "root_refs": [
-        "mō"
+        "moo"
       ],
       "primitive": null,
       "development": [
@@ -42840,7 +42840,7 @@
       "Ety/MŌ"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-23"
   },
   {
     "uuid": "DD51CB20-6F5C-44C7-B75E-D1BB6DFC4371",
@@ -44140,7 +44140,7 @@
     "eldamo_id": "3636684693",
     "etymology": {
       "root_refs": [
-        "rak"
+        "rak1"
       ],
       "primitive": null,
       "development": [],
@@ -44168,7 +44168,7 @@
       "GL/64"
     ],
     "hidden": "",
-    "last_modified": "2026-11-18"
+    "last_modified": "2026-12-23"
   },
   {
     "uuid": "602CE342-6129-4DCE-96F4-C5EC566F45F5",
@@ -60562,7 +60562,7 @@
     "eldamo_id": "3148469075",
     "etymology": {
       "root_refs": [
-        "mo"
+        "moo"
       ],
       "primitive": null,
       "development": [],
@@ -60598,7 +60598,7 @@
       "PE23/139"
     ],
     "hidden": "",
-    "last_modified": "2026-10-23"
+    "last_modified": "2026-12-23"
   },
   {
     "uuid": "FBC786C1-BE60-4EE8-84DD-2D3513B87869",
@@ -65579,7 +65579,7 @@
     "eldamo_id": "",
     "etymology": {
       "root_refs": [
-        "nu",
+        "unu",
         "kol"
       ],
       "primitive": null,
@@ -65644,7 +65644,7 @@
     "notes": "Neologism based on Latin \"sufferre\", \"under-bear\".",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-11-13"
+    "last_modified": "2026-12-23"
   },
   {
     "uuid": "3C45D7AA-0908-428F-A885-657D3E5A2AE1",
@@ -65735,7 +65735,7 @@
     "eldamo_id": "2330232291",
     "etymology": {
       "root_refs": [
-        "rak"
+        "rak1"
       ],
       "primitive": null,
       "development": [
@@ -65819,7 +65819,7 @@
       "GL/65"
     ],
     "hidden": "",
-    "last_modified": "2026-11-13"
+    "last_modified": "2026-12-23"
   },
   {
     "uuid": "B9FD9032-9423-4195-BF33-E3BC0904FD3E",
@@ -67249,7 +67249,7 @@
     "eldamo_id": "",
     "etymology": {
       "root_refs": [
-        "rak"
+        "rak2"
       ],
       "primitive": null,
       "development": [
@@ -67307,7 +67307,7 @@
     "notes": "Neologism meaning \"violation, breach of a rule, agreement or bond of trust\". It is coined from ✶rakassē \"a breaking\", combining the stem behind Tolkien's Quenya rac- \"break\" and the restored Neo-Sindarin rag- with the ancestor of the noun ending -as. The metaphor follows English breach and Portuguese infração, the latter from Latin infrāctiō \"a breaking\". It also follows Greek παρασπονδέω (paraspondéō) \"break faith\" for betrayal of trust or friendship.",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-12-14"
+    "last_modified": "2026-12-23"
   },
   {
     "uuid": "50885F7C-4EB2-410A-8F7C-4E65EBDA3616",
@@ -67589,7 +67589,7 @@
     "eldamo_id": "",
     "etymology": {
       "root_refs": [
-        "rak"
+        "rak2"
       ],
       "primitive": null,
       "development": [],
@@ -67613,7 +67613,7 @@
     "notes": "Neo-Sindarin verb that pairs with another neologism \"ragas\". The meaning being \"to violate or breach a law, oath or agreement\". English inspired the formation: the noun breach, which goes back to a word for an act of breaking, gave rise to the verb to breach. The Sindarin verb likewise builds on ragas \"violation\", coined from reconstructed ✶rak.assē \"a breaking\", with √RAK \"break\" as in Tolkien's Quenya rac- (The Monsters and the Critics, p. 223). The stem ragass- takes the verbal ending -a, following the pattern of Sindarin lach \"flame\" and lacha- \"to flame\" (lacho, Unfinished Tales, p. 65). The double ss survives before the ending but shortens to s at the end of the noun, following Tolkien's account of final double consonants in polysyllables (The Lord of the Rings, Appendix E).",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-12-12"
+    "last_modified": "2026-12-23"
   },
   {
     "uuid": "3EAB9AFE-FB25-4330-B169-7950F3E2E0D6",
