@@ -815,7 +815,7 @@
     "mutation_marker": "",
     "sindarin": "se",
     "spellings": [],
-    "ipa": "sɛ́",
+    "ipa": "sɛ",
     "tengwar": "",
     "cirth": "fz",
     "english": [
@@ -854,7 +854,7 @@
     "notes": "Reconstructed from \"sen\".",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "2668468A-7B21-487F-A0B8-497D3C951E02",
@@ -862,7 +862,7 @@
     "mutation_marker": "",
     "sindarin": "sen",
     "spellings": [],
-    "ipa": "sɛ́n",
+    "ipa": "sɛn",
     "tengwar": "",
     "cirth": "fz@",
     "english": [
@@ -906,7 +906,7 @@
       "PE17/44"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "C14AD0E8-E930-4E23-A033-0C8F6FDB6976",
@@ -914,7 +914,7 @@
     "mutation_marker": "",
     "sindarin": "assen",
     "spellings": [],
-    "ipa": "á.sen",
+    "ipa": "ˈɑs.sɛn",
     "tengwar": "",
     "cirth": "chz@",
     "english": [
@@ -953,7 +953,7 @@
     "notes": "",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "01D800DF-BA79-4318-9D75-120BE3CF98C5",
@@ -961,7 +961,7 @@
     "mutation_marker": "",
     "sindarin": "sa",
     "spellings": [],
-    "ipa": "sá",
+    "ipa": "sɑ",
     "tengwar": "",
     "cirth": "fc",
     "english": [
@@ -1003,7 +1003,7 @@
     "notes": "",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-10-24"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "800A9780-05B6-40E1-9611-0CF9125D4850",
@@ -1011,7 +1011,7 @@
     "mutation_marker": "",
     "sindarin": "san",
     "spellings": [],
-    "ipa": "sán",
+    "ipa": "sɑn",
     "tengwar": "",
     "cirth": "fc@",
     "english": [
@@ -1053,7 +1053,7 @@
     "notes": "",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "8D62AF29-5B32-42EF-ADC6-480839615531",
@@ -1061,7 +1061,7 @@
     "mutation_marker": "",
     "sindarin": "anhan",
     "spellings": [],
-    "ipa": "'an.han",
+    "ipa": "ˈɑn.hɑn",
     "tengwar": "",
     "cirth": "c@.c@",
     "english": [
@@ -1103,7 +1103,7 @@
     "notes": "",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "3809751E-1B6F-4BD4-B472-19A422669B4C",
@@ -1111,7 +1111,7 @@
     "mutation_marker": "",
     "sindarin": "sí",
     "spellings": [],
-    "ipa": "sɪ́ː",
+    "ipa": "siː",
     "tengwar": "",
     "cirth": "fll",
     "english": [
@@ -1164,7 +1164,7 @@
       "VT49/34"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "745C0CF7-06A9-4674-B3D9-DCE4B84C172F",
@@ -1172,7 +1172,7 @@
     "mutation_marker": "",
     "sindarin": "ennas",
     "spellings": [],
-    "ipa": "ɛ́.nas",
+    "ipa": "ˈɛn.nɑs",
     "tengwar": "",
     "cirth": "z@@cf",
     "english": [
@@ -1230,7 +1230,7 @@
       "SD/129"
     ],
     "hidden": "",
-    "last_modified": "2026-07-22"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "8A0CF779-DC91-45D3-B845-DB5D217AB0AB",
@@ -1238,7 +1238,7 @@
     "mutation_marker": "",
     "sindarin": "man",
     "spellings": [],
-    "ipa": "man",
+    "ipa": "mɑn",
     "tengwar": "",
     "cirth": "6c@",
     "english": [
@@ -1281,7 +1281,7 @@
       "TI/281"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "2D84CE99-3846-471C-93E4-DE7A5CE37BEA",
@@ -1342,7 +1342,7 @@
     "mutation_marker": "",
     "sindarin": "mivan",
     "spellings": [],
-    "ipa": "'mi.van",
+    "ipa": "ˈmi.vɑn",
     "tengwar": "",
     "cirth": "6l4c@",
     "english": [
@@ -1397,7 +1397,7 @@
       "FJNS/220-221"
     ],
     "hidden": "",
-    "last_modified": "2026-11-27"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "8041CFEE-7496-4CED-804F-B58DFF7712C8",
@@ -1405,7 +1405,7 @@
     "mutation_marker": "",
     "sindarin": "navan",
     "spellings": [],
-    "ipa": "'na.van",
+    "ipa": "ˈnɑ.vɑn",
     "tengwar": "",
     "cirth": "@c4c@",
     "english": [
@@ -1460,7 +1460,7 @@
       "FJNS/220-221"
     ],
     "hidden": "",
-    "last_modified": "2026-11-27"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "67A2972D-B2DB-40B5-BE0A-E09C9F13757F",
@@ -1468,7 +1468,7 @@
     "mutation_marker": "",
     "sindarin": "mallú",
     "spellings": [],
-    "ipa": "ma.'luː",
+    "ipa": "ˈmɑl.luː",
     "tengwar": "",
     "cirth": "6caaD",
     "english": [
@@ -1523,7 +1523,7 @@
       "FJNS/220-221"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "FF4E16F2-8573-4AB3-8DDF-B784C356C08C",
@@ -1531,7 +1531,7 @@
     "mutation_marker": "",
     "sindarin": "movan",
     "spellings": [],
-    "ipa": "'mo.van",
+    "ipa": "ˈmɔ.vɑn",
     "tengwar": "",
     "cirth": "6b4c@",
     "english": [
@@ -1586,7 +1586,7 @@
       "FJNS/220-221"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "C6BF1AF7-206F-486A-89EB-D84E6F5CA21B",
@@ -1594,7 +1594,7 @@
     "mutation_marker": "",
     "sindarin": "û",
     "spellings": [],
-    "ipa": "uː",
+    "ipa": "uːː",
     "tengwar": "",
     "cirth": "D",
     "english": [
@@ -1644,7 +1644,7 @@
       "PE17/144"
     ],
     "hidden": "",
-    "last_modified": "2026-11-27"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "925EF065-00A6-483D-9600-DECC52753874",
@@ -1652,7 +1652,7 @@
     "mutation_marker": "",
     "sindarin": "pân",
     "spellings": [],
-    "ipa": "paːn",
+    "ipa": "pɑːːn",
     "tengwar": "",
     "cirth": "1v@",
     "english": [
@@ -1702,7 +1702,7 @@
       "SD/129"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "41EA758E-CCF4-4B07-A716-37780412930E",
@@ -1766,7 +1766,7 @@
     "mutation_marker": "",
     "sindarin": "laew",
     "spellings": [],
-    "ipa": "la.ew",
+    "ipa": "lɑɛ̯w",
     "tengwar": "",
     "cirth": "aczF",
     "english": [
@@ -1877,7 +1877,7 @@
       "EtyAC/LI"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "8D9C9D89-3CD6-44AD-BEF5-E448D0EE67BE",
@@ -1885,7 +1885,7 @@
     "mutation_marker": "",
     "sindarin": "sath",
     "spellings": [],
-    "ipa": "saθ",
+    "ipa": "sɑθ",
     "tengwar": "",
     "cirth": "fc0",
     "english": [
@@ -1928,7 +1928,7 @@
     "notes": "",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-10-24"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "13A9867F-6C6A-42E7-BEDD-DC338D064257",
@@ -1936,7 +1936,7 @@
     "mutation_marker": "",
     "sindarin": "sath",
     "spellings": [],
-    "ipa": "saθ",
+    "ipa": "sɑθ",
     "tengwar": "",
     "cirth": "fc0",
     "english": [
@@ -2015,7 +2015,7 @@
     "notes": "Based on Greek μέρος (méros), which originally means \"part\". The idea that \"some\" represents a part of a larger thing seems logical enough to treat this word as a determiner.",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-10-24"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "77869132-6C34-4F0C-BA8A-461411E32552",
@@ -2023,7 +2023,7 @@
     "mutation_marker": "",
     "sindarin": "nodui",
     "spellings": [],
-    "ipa": "no.dui",
+    "ipa": "ˈnɔ.dui̯",
     "tengwar": "",
     "cirth": "@b9Sl",
     "english": [
@@ -2076,7 +2076,7 @@
     "notes": "",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "9E5470C8-CB1E-424D-B91F-0D3843989B98",
@@ -2084,7 +2084,7 @@
     "mutation_marker": "",
     "sindarin": "egel",
     "spellings": [],
-    "ipa": "'e.gel",
+    "ipa": "ˈɛ.ɡɛl",
     "tengwar": "",
     "cirth": "zrza",
     "english": [
@@ -2129,7 +2129,7 @@
     "notes": "Reconstructed from Gnomish \"eleg\".",
     "references": [],
     "hidden": "Unknown suffix -ele",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "5EBBC20C-90EF-4B11-9401-F519190CFF0A",
@@ -2224,7 +2224,7 @@
     "mutation_marker": "",
     "sindarin": "tâd",
     "spellings": [],
-    "ipa": "taːd",
+    "ipa": "tɑːːd",
     "tengwar": "",
     "cirth": "8v9",
     "english": [
@@ -2303,7 +2303,7 @@
       "VT48/6"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "7D43645C-2A59-49B9-8968-7FBBC244836E",
@@ -2311,7 +2311,7 @@
     "mutation_marker": "",
     "sindarin": "neledh",
     "spellings": [],
-    "ipa": "'ne.leð",
+    "ipa": "ˈnɛ.lɛð",
     "tengwar": "",
     "cirth": "@zaz!",
     "english": [
@@ -2395,7 +2395,7 @@
       "VT48/6"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "3A44F0A0-82B2-400D-85CA-68257CDE4D11",
@@ -2403,7 +2403,7 @@
     "mutation_marker": "",
     "sindarin": "canad",
     "spellings": [],
-    "ipa": "'ka.nad",
+    "ipa": "ˈkɑ.nɑd",
     "tengwar": "",
     "cirth": "ec@c9",
     "english": [
@@ -2491,7 +2491,7 @@
       "VT48/6"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "1D7F8DD5-8956-4969-B5C5-2086291E6FB9",
@@ -2499,7 +2499,7 @@
     "mutation_marker": "",
     "sindarin": "leben",
     "spellings": [],
-    "ipa": "'le.ben",
+    "ipa": "ˈlɛ.bɛn",
     "tengwar": "",
     "cirth": "az2z@",
     "english": [
@@ -2571,7 +2571,7 @@
       "VT48/6"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "0D443513-C01E-4521-B6AE-7781E5F3D3EC",
@@ -2579,7 +2579,7 @@
     "mutation_marker": "",
     "sindarin": "eneg",
     "spellings": [],
-    "ipa": "'e.neg",
+    "ipa": "ˈɛ.nɛɡ",
     "tengwar": "",
     "cirth": "z@zr",
     "english": [
@@ -2643,7 +2643,7 @@
     "notes": "",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-07-22"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "B73382AB-8FD1-4765-B2EA-8CDF1ED4F199",
@@ -2651,7 +2651,7 @@
     "mutation_marker": "",
     "sindarin": "odog",
     "spellings": [],
-    "ipa": "'o.dog",
+    "ipa": "ˈɔ.dɔɡ",
     "tengwar": "",
     "cirth": "b9br",
     "english": [
@@ -2718,7 +2718,7 @@
     "notes": "",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-07-22"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "B3A8987D-A213-42D5-BE57-0AA29440886F",
@@ -2726,7 +2726,7 @@
     "mutation_marker": "",
     "sindarin": "tolodh",
     "spellings": [],
-    "ipa": "'to.loð",
+    "ipa": "ˈtɔ.lɔð",
     "tengwar": "",
     "cirth": "8bab!",
     "english": [
@@ -2790,7 +2790,7 @@
     "notes": "",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-07-22"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "DD18A60C-4913-49FE-A7F2-364A1412956E",
@@ -2798,7 +2798,7 @@
     "mutation_marker": "",
     "sindarin": "neder",
     "spellings": [],
-    "ipa": "'ne.der",
+    "ipa": "ˈnɛ.dɛr",
     "tengwar": "",
     "cirth": "@z9zR",
     "english": [
@@ -2865,7 +2865,7 @@
     "notes": "",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-07-22"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "9DF01144-F6C9-4752-A95D-C5C3B6C594B7",
@@ -2873,7 +2873,7 @@
     "mutation_marker": "",
     "sindarin": "pae",
     "spellings": [],
-    "ipa": "pae",
+    "ipa": "pɑɛ̯",
     "tengwar": "",
     "cirth": "1cz",
     "english": [
@@ -2974,7 +2974,7 @@
       "PE17/95"
     ],
     "hidden": "",
-    "last_modified": "2026-07-22"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "6DC5DC9E-7CD0-40B2-A17C-6E6C4566975D",
@@ -2982,7 +2982,7 @@
     "mutation_marker": "",
     "sindarin": "daer",
     "spellings": [],
-    "ipa": "'da.er",
+    "ipa": "dɑɛ̯r",
     "tengwar": "",
     "cirth": "9czR",
     "english": [
@@ -3052,7 +3052,7 @@
       "WJ/191, 335, 338"
     ],
     "hidden": "",
-    "last_modified": "2026-08-14"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "5F73B930-BEBF-4A52-960C-E943CA9CCC33",
@@ -3060,7 +3060,7 @@
     "mutation_marker": "",
     "sindarin": "borg",
     "spellings": [],
-    "ipa": "borg",
+    "ipa": "bɔrɡ",
     "tengwar": "",
     "cirth": "2bRr",
     "english": [
@@ -3106,7 +3106,7 @@
       "PE23/26"
     ],
     "hidden": "",
-    "last_modified": "2026-12-21"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "93E41EA9-169C-4B99-AD3B-039815AB2078",
@@ -3114,7 +3114,7 @@
     "mutation_marker": "",
     "sindarin": "and",
     "spellings": [],
-    "ipa": "and",
+    "ipa": "ɑnd",
     "tengwar": "",
     "cirth": "ck",
     "english": [
@@ -3191,7 +3191,7 @@
       "RC/765"
     ],
     "hidden": "",
-    "last_modified": "2026-08-14"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "EF6863CD-A31D-4868-A566-BFA92FC05B65",
@@ -3199,7 +3199,7 @@
     "mutation_marker": "",
     "sindarin": "land",
     "spellings": [],
-    "ipa": "land",
+    "ipa": "lɑnd",
     "tengwar": "",
     "cirth": "ack",
     "english": [
@@ -3250,7 +3250,7 @@
       "S/123"
     ],
     "hidden": "",
-    "last_modified": "2026-08-14"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "320987F0-A27F-4849-AB68-A12201E6B520",
@@ -3258,7 +3258,7 @@
     "mutation_marker": "",
     "sindarin": "tŷg",
     "spellings": [],
-    "ipa": "tjːg",
+    "ipa": "tyːːɡ",
     "tengwar": "",
     "cirth": "8LLr",
     "english": [
@@ -3351,7 +3351,7 @@
       "Ety/TIW"
     ],
     "hidden": "multi",
-    "last_modified": "2026-11-03"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "26F867FE-7FDB-4AC7-89CD-9598D292ACC8",
@@ -3359,7 +3359,7 @@
     "mutation_marker": "nd-",
     "sindarin": "delch",
     "spellings": [],
-    "ipa": "delx",
+    "ipa": "dɛlx",
     "tengwar": "",
     "cirth": "9zat",
     "english": [
@@ -3454,7 +3454,7 @@
       "PE17/17"
     ],
     "hidden": "",
-    "last_modified": "2026-08-14"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "0E0A6421-92CB-49FA-9716-941CD26D7E15",
@@ -3535,7 +3535,7 @@
     "mutation_marker": "",
     "sindarin": "grond",
     "spellings": [],
-    "ipa": "grond",
+    "ipa": "ɡrɔnd",
     "tengwar": "",
     "cirth": "rRbk",
     "english": [
@@ -3602,7 +3602,7 @@
       "PE17/183"
     ],
     "hidden": "multi",
-    "last_modified": "2026-08-14"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "270561D8-D3E9-43CC-AC90-F7A2227921AC",
@@ -3610,7 +3610,7 @@
     "mutation_marker": "",
     "sindarin": "pîn",
     "spellings": [],
-    "ipa": "piːn",
+    "ipa": "piːːn",
     "tengwar": "",
     "cirth": "1ll@",
     "english": [
@@ -3669,7 +3669,7 @@
       "RC/536"
     ],
     "hidden": "",
-    "last_modified": "2026-11-27"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "5D4B572A-3D64-4268-88A8-2CE0B64FA4AB",
@@ -3677,7 +3677,7 @@
     "mutation_marker": "",
     "sindarin": "tithen",
     "spellings": [],
-    "ipa": "'ti.θen",
+    "ipa": "ˈti.θɛn",
     "tengwar": "",
     "cirth": "8l0z@",
     "english": [
@@ -3786,7 +3786,7 @@
       "RS/462"
     ],
     "hidden": "",
-    "last_modified": "2026-12-21"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "7F0201CC-557C-4368-A9B4-564A2B6A8AD9",
@@ -3794,7 +3794,7 @@
     "mutation_marker": "",
     "sindarin": "thent",
     "spellings": [],
-    "ipa": "θent",
+    "ipa": "θɛnt",
     "tengwar": "",
     "cirth": "0z@8",
     "english": [
@@ -3908,7 +3908,7 @@
       "WJ/311"
     ],
     "hidden": "",
-    "last_modified": "2026-08-14"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "52B31A19-8A3D-4DE1-BACA-E3605ECD0708",
@@ -3916,7 +3916,7 @@
     "mutation_marker": "",
     "sindarin": "agor",
     "spellings": [],
-    "ipa": "'a.gor",
+    "ipa": "ˈɑ.ɡɔr",
     "tengwar": "",
     "cirth": "crbR",
     "english": [
@@ -4005,7 +4005,7 @@
       "Ety/AK"
     ],
     "hidden": "Unknown suffix -rā",
-    "last_modified": "2026-12-21"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "05576E49-F09D-4B04-9EDA-3E8F259749C9",
@@ -4117,7 +4117,7 @@
     "mutation_marker": "nd-",
     "sindarin": "dî",
     "spellings": [],
-    "ipa": "diː",
+    "ipa": "diːː",
     "tengwar": "",
     "cirth": "9ll",
     "english": [
@@ -4166,7 +4166,7 @@
       "EtyAC/NDIS, NĪ, NIS"
     ],
     "hidden": "",
-    "last_modified": "2026-11-27"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "D3EBC6E8-0377-414C-A39E-6B57E9A2871F",
@@ -4174,7 +4174,7 @@
     "mutation_marker": "",
     "sindarin": "adaneth",
     "spellings": [],
-    "ipa": "'a.da.neθ",
+    "ipa": "ˈɑ.dɑ.nɛθ",
     "tengwar": "",
     "cirth": "c9c@z0",
     "english": [
@@ -4232,7 +4232,7 @@
       "MR/323, 349, 470"
     ],
     "hidden": "",
-    "last_modified": "2026-08-14"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "DE49F7C1-23A0-4E1A-BB30-AF80421D06EF",
@@ -4240,7 +4240,7 @@
     "mutation_marker": "",
     "sindarin": "gwend",
     "spellings": [],
-    "ipa": "gʷend",
+    "ipa": "ɡʷɛnd",
     "tengwar": "",
     "cirth": "ozk",
     "english": [
@@ -4315,7 +4315,7 @@
       "PE23/136, 139"
     ],
     "hidden": "",
-    "last_modified": "2026-11-27"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "4733D9F4-D8B5-46E3-87B5-6126AF5C5028",
@@ -4323,7 +4323,7 @@
     "mutation_marker": "nd-",
     "sindarin": "dîr",
     "spellings": [],
-    "ipa": "diːr",
+    "ipa": "diːːr",
     "tengwar": "",
     "cirth": "9llR",
     "english": [
@@ -4390,7 +4390,7 @@
       "PE17/60"
     ],
     "hidden": "",
-    "last_modified": "2026-11-27"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "70C983BB-F7DB-4CF9-8512-5322EF476512",
@@ -4398,7 +4398,7 @@
     "mutation_marker": "",
     "sindarin": "benn",
     "spellings": [],
-    "ipa": "ben",
+    "ipa": "bɛnː",
     "tengwar": "",
     "cirth": "2z@@",
     "english": [
@@ -4494,7 +4494,7 @@
       "EtyAC/DER"
     ],
     "hidden": "",
-    "last_modified": "2026-08-18"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "846F0C3E-1797-4827-A659-3EBB0023B119",
@@ -4502,7 +4502,7 @@
     "mutation_marker": "",
     "sindarin": "Adan",
     "spellings": [],
-    "ipa": "'a.dan",
+    "ipa": "ˈɑ.dɑn",
     "tengwar": "",
     "cirth": "c9c@",
     "english": [
@@ -4571,7 +4571,7 @@
       "WRI/Edain"
     ],
     "hidden": "swadesh is \"person\"",
-    "last_modified": "2026-08-14"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "2A16D2D0-99E9-4BC4-86F3-1DD0E1515BA1",
@@ -4579,7 +4579,7 @@
     "mutation_marker": "",
     "sindarin": "hên",
     "spellings": [],
-    "ipa": "heːn",
+    "ipa": "hɛːːn",
     "tengwar": "",
     "cirth": ".x@",
     "english": [
@@ -4682,7 +4682,7 @@
       "WJ/160, 403"
     ],
     "hidden": "",
-    "last_modified": "2026-08-14"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "949FBE7F-98E0-4497-9761-40DCB9B47636",
@@ -4690,7 +4690,7 @@
     "mutation_marker": "",
     "sindarin": "herves",
     "spellings": [],
-    "ipa": "'her.ves",
+    "ipa": "ˈhɛr.vɛs",
     "tengwar": "",
     "cirth": ".zR4zf",
     "english": [
@@ -4796,7 +4796,7 @@
       "Ety/KHER"
     ],
     "hidden": "Unkown suffix -se",
-    "last_modified": "2026-12-21"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "890FB401-E5DA-4CB6-A468-212A5D31D3BB",
@@ -4804,7 +4804,7 @@
     "mutation_marker": "",
     "sindarin": "bess",
     "spellings": [],
-    "ipa": "bes",
+    "ipa": "bɛsː",
     "tengwar": "",
     "cirth": "2zh",
     "english": [
@@ -4884,7 +4884,7 @@
       "SD/129"
     ],
     "hidden": "",
-    "last_modified": "2026-08-14"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "9E9C248E-524B-4309-8C30-CD839955F985",
@@ -4892,7 +4892,7 @@
     "mutation_marker": "",
     "sindarin": "bethril",
     "spellings": [],
-    "ipa": "'beθ.ril",
+    "ipa": "ˈbɛ.θril",
     "tengwar": "",
     "cirth": "2z0Rla",
     "english": [
@@ -4945,7 +4945,7 @@
     "notes": "",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-11-23"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "0D04C1A7-DF18-48D8-A309-94B2E7381FD2",
@@ -4953,7 +4953,7 @@
     "mutation_marker": "",
     "sindarin": "herven",
     "spellings": [],
-    "ipa": "'her.ven",
+    "ipa": "ˈhɛr.vɛn",
     "tengwar": "",
     "cirth": ".zR4z@",
     "english": [
@@ -5079,7 +5079,7 @@
       "Ety/KHER"
     ],
     "hidden": "",
-    "last_modified": "2026-12-21"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "8EECCF0B-BC16-4494-BCF4-215F6A985FDA",
@@ -5087,7 +5087,7 @@
     "mutation_marker": "",
     "sindarin": "bethron",
     "spellings": [],
-    "ipa": "'beθ.ron",
+    "ipa": "ˈbɛ.θrɔn",
     "tengwar": "",
     "cirth": "2z0Rb@",
     "english": [
@@ -5167,7 +5167,7 @@
       "GL/22"
     ],
     "hidden": "IDS has \"married man\"",
-    "last_modified": "2026-11-03"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "9CEC6D69-37AD-425E-9F11-2F7A7286D352",
@@ -5175,7 +5175,7 @@
     "mutation_marker": "",
     "sindarin": "emel",
     "spellings": [],
-    "ipa": "'e.mel",
+    "ipa": "ˈɛ.mɛl",
     "tengwar": "",
     "cirth": "z6za",
     "english": [
@@ -5224,7 +5224,7 @@
       "VT48/17"
     ],
     "hidden": "",
-    "last_modified": "2026-08-14"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "FA3F3C34-F96F-4E3A-AA4B-BB86967E2381",
@@ -5232,7 +5232,7 @@
     "mutation_marker": "",
     "sindarin": "adar",
     "spellings": [],
-    "ipa": "'a.dar",
+    "ipa": "ˈɑ.dɑr",
     "tengwar": "",
     "cirth": "c9cR",
     "english": [
@@ -5299,7 +5299,7 @@
       "VT48/17"
     ],
     "hidden": "",
-    "last_modified": "2026-11-27"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "12182874-61AB-4AEB-8390-3CED9480B5BE",
@@ -5307,7 +5307,7 @@
     "mutation_marker": "",
     "sindarin": "lavan",
     "spellings": [],
-    "ipa": "'la.van",
+    "ipa": "ˈlɑ.vɑn",
     "tengwar": "",
     "cirth": "ac4c@",
     "english": [
@@ -5380,7 +5380,7 @@
       "WJ/388, 416"
     ],
     "hidden": "Unknown suffix -āna",
-    "last_modified": "2026-12-12"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "F776A67B-B312-42A4-B471-458002497063",
@@ -5505,7 +5505,7 @@
     "mutation_marker": "",
     "sindarin": "hâl",
     "spellings": [],
-    "ipa": "haːl",
+    "ipa": "hɑːːl",
     "tengwar": "",
     "cirth": ".va",
     "english": [
@@ -5590,7 +5590,7 @@
       "EtyAC/KHAL"
     ],
     "hidden": "",
-    "last_modified": "2026-12-12"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "F12735CD-0EF4-4C7B-A61B-2CA484429113",
@@ -5598,7 +5598,7 @@
     "mutation_marker": "",
     "sindarin": "aew",
     "spellings": [],
-    "ipa": "aew",
+    "ipa": "ɑɛ̯w",
     "tengwar": "",
     "cirth": "czF",
     "english": [
@@ -5676,7 +5676,7 @@
       "SA/lin"
     ],
     "hidden": "",
-    "last_modified": "2026-12-12"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "60DE43AD-161E-4D6C-9F31-3C01208FC5DF",
@@ -5684,7 +5684,7 @@
     "mutation_marker": "",
     "sindarin": "hû",
     "spellings": [],
-    "ipa": "huː",
+    "ipa": "huːː",
     "tengwar": "",
     "cirth": ".D",
     "english": [
@@ -5786,7 +5786,7 @@
       "Ety/KHUGAN"
     ],
     "hidden": "",
-    "last_modified": "2026-12-12"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "CD4FD75E-0B75-4553-9B6D-B04BD6113505",
@@ -5794,7 +5794,7 @@
     "mutation_marker": "",
     "sindarin": "huan",
     "spellings": [],
-    "ipa": "'hu.an",
+    "ipa": "ˈhu.ɑn",
     "tengwar": "",
     "cirth": ".Sc@",
     "english": [
@@ -5841,7 +5841,7 @@
       "SI/Huan"
     ],
     "hidden": "",
-    "last_modified": "2026-12-12"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "7D117964-1D65-47DB-A67D-BD0E92A61F50",
@@ -5849,7 +5849,7 @@
     "mutation_marker": "",
     "sindarin": "huil",
     "spellings": [],
-    "ipa": "huil",
+    "ipa": "hui̯l",
     "tengwar": "",
     "cirth": ".Sla",
     "english": [
@@ -5892,7 +5892,7 @@
       "GL/49"
     ],
     "hidden": "",
-    "last_modified": "2026-12-12"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "AD435698-BCEB-4DF2-B71F-277E5C7C5B79",
@@ -5900,7 +5900,7 @@
     "mutation_marker": "",
     "sindarin": "huar",
     "spellings": [],
-    "ipa": "'hu.ar",
+    "ipa": "ˈhu.ɑr",
     "tengwar": "",
     "cirth": ".ScR",
     "english": [
@@ -5947,7 +5947,7 @@
       "GL/67"
     ],
     "hidden": "",
-    "last_modified": "2026-12-12"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "2D51EA5D-9623-4288-A000-3E8A67655524",
@@ -5955,7 +5955,7 @@
     "mutation_marker": "",
     "sindarin": "gwef",
     "spellings": [],
-    "ipa": "gʷef",
+    "ipa": "ɡʷɛv",
     "tengwar": "",
     "cirth": "oz3",
     "english": [
@@ -6023,7 +6023,7 @@
       "GL/45"
     ],
     "hidden": "",
-    "last_modified": "2026-12-12"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "9BA2EE10-CACF-4EEB-9B92-6B3B9F0A8BFF",
@@ -6031,7 +6031,7 @@
     "mutation_marker": "",
     "sindarin": "lŷg",
     "spellings": [],
-    "ipa": "liːg",
+    "ipa": "lyːːɡ",
     "tengwar": "",
     "cirth": "aLLr",
     "english": [
@@ -6122,7 +6122,7 @@
       "PE17/121, 160"
     ],
     "hidden": "",
-    "last_modified": "2026-12-12"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "9113830A-FAD1-490A-A739-ED71040E9731",
@@ -6130,7 +6130,7 @@
     "mutation_marker": "",
     "sindarin": "gwem",
     "spellings": [],
-    "ipa": "gʷem",
+    "ipa": "ɡʷɛm",
     "tengwar": "",
     "cirth": "oz6",
     "english": [
@@ -6179,7 +6179,7 @@
       "GL/45"
     ],
     "hidden": "",
-    "last_modified": "2026-12-12"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "3AF2892A-D7FA-4C12-8A89-7B897C0CEB48",
@@ -6187,7 +6187,7 @@
     "mutation_marker": "",
     "sindarin": "leweg",
     "spellings": [],
-    "ipa": "'le.weg",
+    "ipa": "ˈlɛ.wɛɡ",
     "tengwar": "",
     "cirth": "azFzr",
     "english": [
@@ -6247,7 +6247,7 @@
       "PE17/160"
     ],
     "hidden": "",
-    "last_modified": "2026-12-12"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "0AE9D1BB-A5EC-462F-B701-CD921BAD3C68",
@@ -6255,7 +6255,7 @@
     "mutation_marker": "",
     "sindarin": "galadh",
     "spellings": [],
-    "ipa": "'ga.lað",
+    "ipa": "ˈɡɑ.lɑð",
     "tengwar": "",
     "cirth": "rcac!",
     "english": [
@@ -6345,7 +6345,7 @@
       "UT/267"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "E6AB0B32-B175-469B-B23B-B774B569B32F",
@@ -6353,7 +6353,7 @@
     "mutation_marker": "",
     "sindarin": "orn",
     "spellings": [],
-    "ipa": "orn",
+    "ipa": "ɔrn",
     "tengwar": "",
     "cirth": "bR@",
     "english": [
@@ -6434,7 +6434,7 @@
       "WJI/Taur-i-Melegyrn"
     ],
     "hidden": "",
-    "last_modified": "2026-11-27"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "81FE635C-3796-44B0-A8B3-72EBB7C3DE93",
@@ -6442,7 +6442,7 @@
     "mutation_marker": "",
     "sindarin": "taur",
     "spellings": [],
-    "ipa": "taur",
+    "ipa": "tɑu̯r",
     "tengwar": "",
     "cirth": "8cSR",
     "english": [
@@ -6549,7 +6549,7 @@
       "WJI/Taur-i-Melegyrn, Taur-na-Chardhîn"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "3F14309D-6E64-4888-BD6C-D474C2968266",
@@ -6557,7 +6557,7 @@
     "mutation_marker": "",
     "sindarin": "eryn",
     "spellings": [],
-    "ipa": "erjn",
+    "ipa": "ˈɛ.ryn",
     "tengwar": "",
     "cirth": "zRL@",
     "english": [
@@ -6649,7 +6649,7 @@
       "VT42/20"
     ],
     "hidden": "Unknown suffix -nī (presumably an ancient plural)",
-    "last_modified": "2026-11-27"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "94A4E002-F35B-433F-A3AE-2B3147FCB36F",
@@ -6657,7 +6657,7 @@
     "mutation_marker": "",
     "sindarin": "glad",
     "spellings": [],
-    "ipa": "glad",
+    "ipa": "ɡlɑd",
     "tengwar": "",
     "cirth": "rac9",
     "english": [
@@ -6703,7 +6703,7 @@
       "UT/153"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "8CA047DC-8EC2-4269-B566-E8A00028EA59",
@@ -6711,7 +6711,7 @@
     "mutation_marker": "",
     "sindarin": "reidh",
     "spellings": [],
-    "ipa": "reið",
+    "ipa": "rɛi̯ð",
     "tengwar": "",
     "cirth": "Rzl!",
     "english": [
@@ -6824,7 +6824,7 @@
     "notes": "A neologism to describe a stick as a simple piece of wood, inspired by Germanic languages Stock, stok, stokk, Romance languages palus, pau, palo, par, Finnish keppi, Japanese 木の棒, Chinese 木棍. Conservative speakers may prefer to use \"golf\".",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-08-14"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "5DD60B9C-E2BD-4EFD-A949-AE50E21D8BEF",
@@ -6832,7 +6832,7 @@
     "mutation_marker": "",
     "sindarin": "golf",
     "spellings": [],
-    "ipa": "golf",
+    "ipa": "ɡɔlv",
     "tengwar": "",
     "cirth": "rba3",
     "english": [
@@ -6913,7 +6913,7 @@
       "Ety/GÓLOB"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "F3221076-CF94-4B3B-8949-3DAA8926FE45",
@@ -6921,7 +6921,7 @@
     "mutation_marker": "",
     "sindarin": "iâf",
     "spellings": [],
-    "ipa": "iaːf",
+    "ipa": "jɑːːv",
     "tengwar": "",
     "cirth": "$v3",
     "english": [
@@ -6991,7 +6991,7 @@
       "GL/38, 40, 42"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "C9B96920-1314-4617-8E82-3FFC3601DDE4",
@@ -6999,7 +6999,7 @@
     "mutation_marker": "",
     "sindarin": "eredh",
     "spellings": [],
-    "ipa": "'e.reð",
+    "ipa": "ˈɛ.rɛð",
     "tengwar": "",
     "cirth": "zRz!",
     "english": [
@@ -7081,7 +7081,7 @@
       "EtyAC/ERÉD"
     ],
     "hidden": "",
-    "last_modified": "2026-08-17"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "D821EFA9-3252-474C-B503-0D387A9CC395",
@@ -7089,7 +7089,7 @@
     "mutation_marker": "",
     "sindarin": "lass",
     "spellings": [],
-    "ipa": "las",
+    "ipa": "lɑsː",
     "tengwar": "",
     "cirth": "acf{f{",
     "english": [
@@ -7166,7 +7166,7 @@
       "RC/760"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "295B6264-0C06-4C69-A35B-C8AF12F2A4CC",
@@ -7174,7 +7174,7 @@
     "mutation_marker": "",
     "sindarin": "thond",
     "spellings": [],
-    "ipa": "θond",
+    "ipa": "θɔnd",
     "tengwar": "",
     "cirth": "0bk",
     "english": [
@@ -7261,7 +7261,7 @@
       "PE17/96, 121"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "AC619657-47EC-4989-84B6-8BA8A65EE468",
@@ -7269,7 +7269,7 @@
     "mutation_marker": "",
     "sindarin": "rîf",
     "spellings": [],
-    "ipa": "riːf",
+    "ipa": "riːːv",
     "tengwar": "",
     "cirth": "Rll3",
     "english": [
@@ -7310,7 +7310,7 @@
       "LotR/474"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "F67AB558-3211-473B-875C-C9EA60E99979",
@@ -7318,7 +7318,7 @@
     "mutation_marker": "",
     "sindarin": "loth",
     "spellings": [],
-    "ipa": "loθ",
+    "ipa": "lɔθ",
     "tengwar": "",
     "cirth": "ab0",
     "english": [
@@ -7401,7 +7401,7 @@
       "VT42/18"
     ],
     "hidden": "",
-    "last_modified": "2026-11-27"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "DC410E00-113D-4C78-ABE4-AC9BAFB44276",
@@ -7409,7 +7409,7 @@
     "mutation_marker": "",
     "sindarin": "elloth",
     "spellings": [],
-    "ipa": "'e.loθ",
+    "ipa": "ˈɛl.lɔθ",
     "tengwar": "",
     "cirth": "zaab0",
     "english": [
@@ -7464,7 +7464,7 @@
       "VT42/18"
     ],
     "hidden": "",
-    "last_modified": "2026-11-27"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "8BE9EF5A-C91E-47A9-B129-69BE82633DAF",
@@ -7472,7 +7472,7 @@
     "mutation_marker": "",
     "sindarin": "lotheg",
     "spellings": [],
-    "ipa": "'lo.θeg",
+    "ipa": "ˈlɔ.θɛɡ",
     "tengwar": "",
     "cirth": "ab0zr",
     "english": [
@@ -7530,7 +7530,7 @@
       "VT42/18"
     ],
     "hidden": "",
-    "last_modified": "2026-11-27"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "D88923D9-4C4A-48CF-8A2B-8C14885113BE",
@@ -7538,7 +7538,7 @@
     "mutation_marker": "",
     "sindarin": "glae",
     "spellings": [],
-    "ipa": "glae",
+    "ipa": "ɡlɑɛ̯",
     "tengwar": "",
     "cirth": "racz",
     "english": [
@@ -7581,7 +7581,7 @@
       "TT17/33"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "3CF60B0E-EECF-4858-BD62-431FA6DD4D65",
@@ -7589,7 +7589,7 @@
     "mutation_marker": "",
     "sindarin": "thâr",
     "spellings": [],
-    "ipa": "θaːr",
+    "ipa": "θɑːːr",
     "tengwar": "",
     "cirth": "0vR",
     "english": [
@@ -7675,7 +7675,7 @@
       "Ety/STAR"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "9ACC33EC-7C06-476F-A646-AD54387D7AE8",
@@ -7683,7 +7683,7 @@
     "mutation_marker": "",
     "sindarin": "lisg",
     "spellings": [],
-    "ipa": "lisg",
+    "ipa": "lisɡ",
     "tengwar": "",
     "cirth": "alfr",
     "english": [
@@ -7757,7 +7757,7 @@
       "UT/34"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "3DB30672-12A3-4109-8D22-4AE782F864DC",
@@ -7765,7 +7765,7 @@
     "mutation_marker": "",
     "sindarin": "ness",
     "spellings": [],
-    "ipa": "nes",
+    "ipa": "nɛsː",
     "tengwar": "",
     "cirth": "@zh",
     "english": [
@@ -7813,7 +7813,7 @@
       "UTI/Taras"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "F470EBBB-D832-4500-AF76-18D3A9C91A7B",
@@ -7821,7 +7821,7 @@
     "mutation_marker": "",
     "sindarin": "raph",
     "spellings": [],
-    "ipa": "raf",
+    "ipa": "rɑf",
     "tengwar": "",
     "cirth": "Rc1.",
     "english": [
@@ -7868,7 +7868,7 @@
       "UT/313"
     ],
     "hidden": "",
-    "last_modified": "2026-08-14"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "78898167-8B6D-440C-9C75-A30EAAA4F88D",
@@ -7876,7 +7876,7 @@
     "mutation_marker": "",
     "sindarin": "hithlain",
     "spellings": [],
-    "ipa": "'hiθ.lain",
+    "ipa": "ˈhiθ.lɑi̯n",
     "tengwar": "",
     "cirth": ".l0acl@",
     "english": [
@@ -7932,7 +7932,7 @@
       "PE17/60"
     ],
     "hidden": "",
-    "last_modified": "2026-08-14"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "535B518D-03D6-4EF8-B1D1-E174556EC05D",
@@ -7940,7 +7940,7 @@
     "mutation_marker": "",
     "sindarin": "flâd",
     "spellings": [],
-    "ipa": "flaːd",
+    "ipa": "flɑːːd",
     "tengwar": "",
     "cirth": "3av9",
     "english": [
@@ -7985,7 +7985,7 @@
       "LotR/474"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "E760F824-051D-4576-9A86-DBC825E702D9",
@@ -7993,7 +7993,7 @@
     "mutation_marker": "",
     "sindarin": "rhovath",
     "spellings": [],
-    "ipa": "r̥o.vaθ",
+    "ipa": "ˈr̥ɔ.vɑθ",
     "tengwar": "",
     "cirth": "Tb4c0",
     "english": [
@@ -8159,7 +8159,7 @@
     "notes": "Neologism for \"meat\", based on Old English term \"flesh-meat\" (12c), in which \"meat\" referred to food in general. (French had a similar term, \"viande\", which meant \"food\".)",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-12-12"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "C7DB8C96-BFDB-4A8F-990E-3CEC37609675",
@@ -8167,7 +8167,7 @@
     "mutation_marker": "",
     "sindarin": "aph",
     "spellings": [],
-    "ipa": "af",
+    "ipa": "ɑf",
     "tengwar": "",
     "cirth": "c1.",
     "english": [
@@ -8239,7 +8239,7 @@
     "notes": "Adapted from Noldorin word \"aes\", which doesn't follow Sindarin phonetic standards. Some people use the Noldorin variant regardless.",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-12-12"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "F8E687B2-B8C7-4224-AC31-E22B42A68F43",
@@ -8247,7 +8247,7 @@
     "mutation_marker": "",
     "sindarin": "rhaw",
     "spellings": [],
-    "ipa": "r̥aw",
+    "ipa": "r̥ɑu̯",
     "tengwar": "",
     "cirth": "TcF",
     "english": [
@@ -8345,7 +8345,7 @@
       "VT47/12"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "BF8C3304-963C-47E2-AB23-2E4AB13558F3",
@@ -8353,7 +8353,7 @@
     "mutation_marker": "",
     "sindarin": "sereg",
     "spellings": [],
-    "ipa": "'se.reg",
+    "ipa": "ˈsɛ.rɛɡ",
     "tengwar": "",
     "cirth": "fzRzr",
     "english": [
@@ -8420,7 +8420,7 @@
       "SA/sereg"
     ],
     "hidden": "",
-    "last_modified": "2026-08-12"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "D307CB7A-506D-4BBE-837E-A5E42BEB5C7B",
@@ -8428,7 +8428,7 @@
     "mutation_marker": "",
     "sindarin": "asg",
     "spellings": [],
-    "ipa": "asg",
+    "ipa": "ɑsɡ",
     "tengwar": "",
     "cirth": "cfr",
     "english": [
@@ -8478,7 +8478,7 @@
       "PE13/137, 160"
     ],
     "hidden": "",
-    "last_modified": "2026-12-21"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "6A2839C5-0D72-42C3-B1C8-C9EFB12D21E9",
@@ -8486,7 +8486,7 @@
     "mutation_marker": "",
     "sindarin": "thalph",
     "spellings": [],
-    "ipa": "θalf",
+    "ipa": "θɑlf",
     "tengwar": "",
     "cirth": "0ca1.",
     "english": [
@@ -8595,7 +8595,7 @@
       "PE13/153"
     ],
     "hidden": "",
-    "last_modified": "2026-12-21"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "AA9C1C08-BC77-45BE-A3ED-D69C1C5E6B3E",
@@ -8603,7 +8603,7 @@
     "mutation_marker": "",
     "sindarin": "blê",
     "spellings": [],
-    "ipa": "bleː",
+    "ipa": "blɛːː",
     "tengwar": "",
     "cirth": "2ax",
     "english": [
@@ -8716,7 +8716,7 @@
       "PE13/139"
     ],
     "hidden": "",
-    "last_modified": "2026-12-21"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "B7EC34A1-8C93-41BF-9C92-E0D909A63D1C",
@@ -8724,7 +8724,7 @@
     "mutation_marker": "",
     "sindarin": "blê",
     "spellings": [],
-    "ipa": "bleː",
+    "ipa": "blɛːː",
     "tengwar": "",
     "cirth": "2ax",
     "english": [
@@ -8837,7 +8837,7 @@
       "PE13/139"
     ],
     "hidden": "",
-    "last_modified": "2026-12-21"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "10255EDF-93F0-42D1-883E-1C948B15A288",
@@ -8845,7 +8845,7 @@
     "mutation_marker": "",
     "sindarin": "och",
     "spellings": [],
-    "ipa": "ox",
+    "ipa": "ɔx",
     "tengwar": "",
     "cirth": "bt",
     "english": [
@@ -8907,7 +8907,7 @@
       "GL/62, 74"
     ],
     "hidden": "",
-    "last_modified": "2026-12-12"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "28CA4D0C-5B77-4DA3-A9B9-AE23CA6333B7",
@@ -8915,7 +8915,7 @@
     "mutation_marker": "",
     "sindarin": "rass",
     "spellings": [],
-    "ipa": "rasː",
+    "ipa": "rɑsː",
     "tengwar": "",
     "cirth": "Rch",
     "english": [
@@ -8966,7 +8966,7 @@
       "SA/ras"
     ],
     "hidden": "",
-    "last_modified": "2026-08-12"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "44FFEEE5-4DA4-4AD6-8ACE-04A5B7C82A76",
@@ -9025,7 +9025,7 @@
     "mutation_marker": "",
     "sindarin": "laud",
     "spellings": [],
-    "ipa": "laud",
+    "ipa": "lɑu̯d",
     "tengwar": "",
     "cirth": "acS9",
     "english": [
@@ -9110,7 +9110,7 @@
       "PE23/142"
     ],
     "hidden": "Roots seem to work with law+tod",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "73F191D1-C4E9-42CA-A74D-F1688E56916D",
@@ -9118,7 +9118,7 @@
     "mutation_marker": "",
     "sindarin": "pess",
     "spellings": [],
-    "ipa": "pes",
+    "ipa": "pɛsː",
     "tengwar": "",
     "cirth": "1zh",
     "english": [
@@ -9180,7 +9180,7 @@
       "GL/63"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "83FF09BC-B0A0-44FE-AE67-51A8770BA154",
@@ -9188,7 +9188,7 @@
     "mutation_marker": "",
     "sindarin": "fîn",
     "spellings": [],
-    "ipa": "fiːn",
+    "ipa": "fiːːn",
     "tengwar": "",
     "cirth": "3ll@",
     "english": [
@@ -9299,7 +9299,7 @@
       "SA/fin"
     ],
     "hidden": "",
-    "last_modified": "2026-11-27"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "F8EBDB5D-BAC9-4729-B54D-65C9E53D686D",
@@ -9409,7 +9409,7 @@
     "mutation_marker": "",
     "sindarin": "finnel",
     "spellings": [],
-    "ipa": "'fi.nel",
+    "ipa": "ˈfin.nɛl",
     "tengwar": "",
     "cirth": "3l@@za",
     "english": [
@@ -9522,7 +9522,7 @@
       "PE17/17, 119, 151"
     ],
     "hidden": "",
-    "last_modified": "2026-11-27"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "0F4B77DA-C731-48AE-83B6-9F563161682D",
@@ -9530,7 +9530,7 @@
     "mutation_marker": "",
     "sindarin": "finnel",
     "spellings": [],
-    "ipa": "'fi.nel",
+    "ipa": "ˈfin.nɛl",
     "tengwar": "",
     "cirth": "3l@@za",
     "english": [
@@ -9643,7 +9643,7 @@
       "PE17/17, 119, 151"
     ],
     "hidden": "",
-    "last_modified": "2026-11-27"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "B3BEB96A-1811-4E18-999B-AF2377C5F18B",
@@ -9651,7 +9651,7 @@
     "mutation_marker": "",
     "sindarin": "doll",
     "spellings": [],
-    "ipa": "dol",
+    "ipa": "dɔlː",
     "tengwar": "",
     "cirth": "9baa",
     "english": [
@@ -9703,7 +9703,7 @@
       "SA/dol"
     ],
     "hidden": "ndollo",
-    "last_modified": "2026-09-30"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "F159A58E-2AD1-46B1-A17C-52A1BDC095D2",
@@ -9711,7 +9711,7 @@
     "mutation_marker": "",
     "sindarin": "doll",
     "spellings": [],
-    "ipa": "dol",
+    "ipa": "dɔlː",
     "tengwar": "",
     "cirth": "9baa",
     "english": [
@@ -9760,7 +9760,7 @@
       "RC/433"
     ],
     "hidden": "ndollo",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "55568AEA-73EE-418F-8EB8-F380226A1868",
@@ -9768,7 +9768,7 @@
     "mutation_marker": "",
     "sindarin": "lheweg",
     "spellings": [],
-    "ipa": "'l̥e.weg",
+    "ipa": "ˈɬɛ.wɛɡ",
     "tengwar": "",
     "cirth": "szFzr",
     "english": [
@@ -9833,7 +9833,7 @@
       "TT17/33"
     ],
     "hidden": "Can't make the evolution work",
-    "last_modified": "2026-10-24"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "770461E3-6B9D-4361-8F92-58892FFEEF3E",
@@ -9841,7 +9841,7 @@
     "mutation_marker": "",
     "sindarin": "lhaw",
     "spellings": [],
-    "ipa": "l̥aw",
+    "ipa": "ɬɑu̯",
     "tengwar": "",
     "cirth": "scF",
     "english": [
@@ -9895,7 +9895,7 @@
       "TT17/33"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "6C5CB3D9-1C08-423B-B1FB-5F5AF8BE9EEB",
@@ -9903,7 +9903,7 @@
     "mutation_marker": "",
     "sindarin": "hen(d)",
     "spellings": [],
-    "ipa": "hend",
+    "ipa": "hɛn(d)",
     "tengwar": "",
     "cirth": ".z@{9{",
     "english": [
@@ -9954,7 +9954,7 @@
       "WJ/337"
     ],
     "hidden": "",
-    "last_modified": "2026-10-24"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "955BC4F4-4E39-44CD-8D42-0F879036656B",
@@ -9962,7 +9962,7 @@
     "mutation_marker": "",
     "sindarin": "hent",
     "spellings": [],
-    "ipa": "hent",
+    "ipa": "hɛnt",
     "tengwar": "",
     "cirth": ".z@8",
     "english": [
@@ -10001,7 +10001,7 @@
     "notes": "This word follows the same pattern of \"lhaw\" (ears) and \"sunt\" (nostrils), in which a primitive dual is fossilised into a modern Sindarin word. As a pair of eyes is as natural as a pair of ears or nostrils, it makes sense to have a dual plural for \"eye\".",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "55069C4A-DEE1-41F1-AA97-550C007572B4",
@@ -10009,7 +10009,7 @@
     "mutation_marker": "",
     "sindarin": "nem",
     "spellings": [],
-    "ipa": "nim",
+    "ipa": "nɛm",
     "tengwar": "",
     "cirth": "@z6",
     "english": [
@@ -10122,7 +10122,7 @@
       "Ety/NEÑ-WI"
     ],
     "hidden": "",
-    "last_modified": "2026-12-21"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "2B819CA0-9A5F-4B27-8FC1-6743A21502C4",
@@ -10382,7 +10382,7 @@
     "mutation_marker": "",
     "sindarin": "gobem",
     "spellings": [],
-    "ipa": "'go.bem",
+    "ipa": "ˈɡɔ.bɛm",
     "tengwar": "",
     "cirth": "rb2z6",
     "english": [
@@ -10442,7 +10442,7 @@
       "GL/24, 40"
     ],
     "hidden": "",
-    "last_modified": "2026-10-24"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "DDFA093D-7ED2-4F86-853A-69498C9D947D",
@@ -10450,7 +10450,7 @@
     "mutation_marker": "",
     "sindarin": "neleg",
     "spellings": [],
-    "ipa": "'ne.leg",
+    "ipa": "ˈnɛ.lɛɡ",
     "tengwar": "",
     "cirth": "@zazr",
     "english": [
@@ -10518,7 +10518,7 @@
       "Ety/NÉL-EK"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "DCBC8FFA-9649-4A8A-83D5-7733D6AC8135",
@@ -10526,7 +10526,7 @@
     "mutation_marker": "",
     "sindarin": "nêl",
     "spellings": [],
-    "ipa": "neːl",
+    "ipa": "nɛːːl",
     "tengwar": "",
     "cirth": "@xa",
     "english": [
@@ -10604,7 +10604,7 @@
       "Ety/NÉL-EK"
     ],
     "hidden": "",
-    "last_modified": "2026-10-24"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "976842F0-361F-4FF3-819E-2317297A746F",
@@ -10612,7 +10612,7 @@
     "mutation_marker": "",
     "sindarin": "lam",
     "spellings": [],
-    "ipa": "lam",
+    "ipa": "lɑm",
     "tengwar": "",
     "cirth": "ac6",
     "english": [
@@ -10697,7 +10697,7 @@
     "notes": "",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-10-24"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "452DB9FA-0296-4A7D-9C9A-DBC6197314EB",
@@ -10705,7 +10705,7 @@
     "mutation_marker": "",
     "sindarin": "lam",
     "spellings": [],
-    "ipa": "lam",
+    "ipa": "lɑm",
     "tengwar": "",
     "cirth": "ac6",
     "english": [
@@ -10798,7 +10798,7 @@
       "WJ/394"
     ],
     "hidden": "",
-    "last_modified": "2026-10-16"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "1387B526-7356-4060-BD93-6336F7F828DD",
@@ -10806,7 +10806,7 @@
     "mutation_marker": "",
     "sindarin": "nelenc",
     "spellings": [],
-    "ipa": "'ne.lenk",
+    "ipa": "ˈnɛ.lɛŋk",
     "tengwar": "",
     "cirth": "@zazue",
     "english": [
@@ -10922,7 +10922,7 @@
     "notes": "Word coined based on √NYELEK, which is used for a Neo-Quenya word meaning \"fingernail\".",
     "references": [],
     "hidden": "longman has \"nail\"",
-    "last_modified": "2026-08-07"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "11EF59CB-32B6-4FE8-B30E-8FE2BE6CE622",
@@ -10930,7 +10930,7 @@
     "mutation_marker": "",
     "sindarin": "nam",
     "spellings": [],
-    "ipa": "nam",
+    "ipa": "nɑm",
     "tengwar": "",
     "cirth": "@c6",
     "english": [
@@ -11033,7 +11033,7 @@
     "notes": "Neologism based on Quenya \"nappa\".",
     "references": [],
     "hidden": "forgotten",
-    "last_modified": "2026-10-14"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "5409A7ED-E45F-4C32-A5BB-A8F54F665EE3",
@@ -11041,7 +11041,7 @@
     "mutation_marker": "",
     "sindarin": "tâl",
     "spellings": [],
-    "ipa": "taːl",
+    "ipa": "tɑːːl",
     "tengwar": "",
     "cirth": "8va",
     "english": [
@@ -11095,7 +11095,7 @@
       "UT/313"
     ],
     "hidden": "Doesn't respect rule 2858643115",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "716D6A95-9D77-4568-888A-58B79E9D34F8",
@@ -11103,7 +11103,7 @@
     "mutation_marker": "",
     "sindarin": "teleg",
     "spellings": [],
-    "ipa": "'te.leg",
+    "ipa": "ˈtɛ.lɛɡ",
     "tengwar": "",
     "cirth": "8zazr",
     "english": [
@@ -11179,7 +11179,7 @@
     "notes": "",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-08-17"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "4027E2C5-A371-4182-987E-3267A104B83E",
@@ -11187,7 +11187,7 @@
     "mutation_marker": "",
     "sindarin": "ogod",
     "spellings": [],
-    "ipa": "'o.god",
+    "ipa": "ˈɔ.ɡɔd",
     "tengwar": "",
     "cirth": "brb9",
     "english": [
@@ -11232,7 +11232,7 @@
       "GL/62"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "37690141-0A48-42E0-84AF-C541062595EB",
@@ -11240,7 +11240,7 @@
     "mutation_marker": "",
     "sindarin": "mâb",
     "spellings": [],
-    "ipa": "maːb",
+    "ipa": "mɑːːb",
     "tengwar": "",
     "cirth": "6v2",
     "english": [
@@ -11357,7 +11357,7 @@
       "VT47/6-7, 19-20"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "53E09682-68CC-401E-9D07-96279742C28E",
@@ -11365,7 +11365,7 @@
     "mutation_marker": "",
     "sindarin": "maw",
     "spellings": [],
-    "ipa": "maw",
+    "ipa": "mɑu̯",
     "tengwar": "",
     "cirth": "6cF",
     "english": [
@@ -11408,7 +11408,7 @@
     "notes": "Archaic word for \"hand\". Use mâb instead, unless if using for poetry or compounds.",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "3D941C9A-A44A-4DC8-A077-F1C5FC2C365E",
@@ -11473,7 +11473,7 @@
     "mutation_marker": "",
     "sindarin": "cam",
     "spellings": [],
-    "ipa": "cam",
+    "ipa": "kɑm",
     "tengwar": "",
     "cirth": "ec6",
     "english": [
@@ -11575,7 +11575,7 @@
       "VT50/22"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "A7FD3898-018B-46B3-BADA-F5C1FC74177C",
@@ -11583,7 +11583,7 @@
     "mutation_marker": "",
     "sindarin": "raw",
     "spellings": [],
-    "ipa": "raw",
+    "ipa": "rɑu̯",
     "tengwar": "",
     "cirth": "RcF",
     "english": [
@@ -11632,7 +11632,7 @@
       "PE17/63"
     ],
     "hidden": "",
-    "last_modified": "2026-08-07"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "03020EEE-AF45-4AD0-B21B-B4CB9D834E72",
@@ -11640,7 +11640,7 @@
     "mutation_marker": "",
     "sindarin": "cum",
     "spellings": [],
-    "ipa": "cum",
+    "ipa": "kum",
     "tengwar": "",
     "cirth": "eS6",
     "english": [
@@ -11687,7 +11687,7 @@
     "notes": "Neologism based on Quenya \"cumbo\".",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "69DC5487-071C-4CEC-A14B-B02494809DF3",
@@ -11779,7 +11779,7 @@
     "mutation_marker": "",
     "sindarin": "ach",
     "spellings": [],
-    "ipa": "ax",
+    "ipa": "ɑx",
     "tengwar": "",
     "cirth": "ct",
     "english": [
@@ -11858,7 +11858,7 @@
       "PE17/92"
     ],
     "hidden": "",
-    "last_modified": "2026-10-24"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "A9580791-C89A-4199-A15F-1F42B016CEBF",
@@ -11866,7 +11866,7 @@
     "mutation_marker": "",
     "sindarin": "lang",
     "spellings": [],
-    "ipa": "lang",
+    "ipa": "lɑŋ",
     "tengwar": "",
     "cirth": "acu",
     "english": [
@@ -11909,7 +11909,7 @@
     "notes": "",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-12-12"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "664F40F5-85EA-4513-9949-764C58B68218",
@@ -12003,7 +12003,7 @@
     "mutation_marker": "",
     "sindarin": "tarlang",
     "spellings": [],
-    "ipa": "'tar.laŋ",
+    "ipa": "ˈtɑr.lɑŋ",
     "tengwar": "",
     "cirth": "8cRacu",
     "english": [
@@ -12060,7 +12060,7 @@
       "RC/536"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "D3E32838-5E83-40A1-834C-D000191DAB82",
@@ -12068,7 +12068,7 @@
     "mutation_marker": "",
     "sindarin": "galf",
     "spellings": [],
-    "ipa": "galf",
+    "ipa": "ɡɑlv",
     "tengwar": "",
     "cirth": "rca3",
     "english": [
@@ -12115,7 +12115,7 @@
       "PE13/136"
     ],
     "hidden": "Longman has \"back\" (generic)",
-    "last_modified": "2026-12-21"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "F108F0EE-4B25-493D-9AAB-38771D087703",
@@ -12222,7 +12222,7 @@
     "mutation_marker": "",
     "sindarin": "ammos",
     "spellings": [],
-    "ipa": "'a.mos",
+    "ipa": "ˈɑ.mɔs",
     "tengwar": "",
     "cirth": "c66bf",
     "english": [
@@ -12268,7 +12268,7 @@
       "GL/19, 27"
     ],
     "hidden": "",
-    "last_modified": "2026-12-21"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "0D89F5EA-74AD-40CF-8F82-7CB806B3FABB",
@@ -12276,7 +12276,7 @@
     "mutation_marker": "",
     "sindarin": "hûn",
     "spellings": [],
-    "ipa": "huːn",
+    "ipa": "huːːn",
     "tengwar": "",
     "cirth": ".D@",
     "english": [
@@ -12354,7 +12354,7 @@
       "Ety/KHŌ-N"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "88CF3036-9C0F-4A80-A702-4E79F392EF7E",
@@ -12362,7 +12362,7 @@
     "mutation_marker": "",
     "sindarin": "rôn",
     "spellings": [],
-    "ipa": "roːn",
+    "ipa": "rɔːːn",
     "tengwar": "",
     "cirth": "Rn@",
     "english": [
@@ -12422,7 +12422,7 @@
       "GL/65"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "E8ADE915-736F-48CB-95AD-0F5CC2AE941C",
@@ -12430,7 +12430,7 @@
     "mutation_marker": "",
     "sindarin": "sog-",
     "spellings": [],
-    "ipa": "sog",
+    "ipa": "sɔɡ",
     "tengwar": "",
     "cirth": "fbrI",
     "english": [
@@ -12500,7 +12500,7 @@
       "EtyAC/SUK"
     ],
     "hidden": "",
-    "last_modified": "2026-08-15"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "D484FCD2-19F6-4C70-A4D6-6F82870CE988",
@@ -12508,7 +12508,7 @@
     "mutation_marker": "",
     "sindarin": "mad-",
     "spellings": [],
-    "ipa": "mad",
+    "ipa": "mɑd",
     "tengwar": "",
     "cirth": "6c9I",
     "english": [
@@ -12572,7 +12572,7 @@
       "PE17/131, 145"
     ],
     "hidden": "",
-    "last_modified": "2026-07-21"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "476CE22A-BA10-4968-81F2-1983FF39DEDD",
@@ -12580,7 +12580,7 @@
     "mutation_marker": "",
     "sindarin": "nag-",
     "spellings": [],
-    "ipa": "nag",
+    "ipa": "nɑɡ",
     "tengwar": "",
     "cirth": "@crI",
     "english": [
@@ -12641,7 +12641,7 @@
       "Ety/NAK"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "78E4831C-B8AA-433E-B827-38255C3A0D6D",
@@ -12649,7 +12649,7 @@
     "mutation_marker": "",
     "sindarin": "lavra-",
     "spellings": [],
-    "ipa": "'la.vra",
+    "ipa": "ˈlɑv.rɑ",
     "tengwar": "",
     "cirth": "ac4RcI",
     "english": [
@@ -12688,7 +12688,7 @@
     "notes": "",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-08-15"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "849598BA-9AEE-4218-8849-7E2241EA936D",
@@ -12750,7 +12750,7 @@
     "mutation_marker": "",
     "sindarin": "puia-",
     "spellings": [],
-    "ipa": "puɪja",
+    "ipa": "ˈpui̯.ɑ",
     "tengwar": "",
     "cirth": "1SlcI",
     "english": [
@@ -12798,7 +12798,7 @@
       "Ety/PIW"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "296B4D75-4912-4BF2-A663-DDD1FABA8B88",
@@ -12882,7 +12882,7 @@
     "mutation_marker": "",
     "sindarin": "súda-",
     "spellings": [],
-    "ipa": "'suːda",
+    "ipa": "ˈsuː.dɑ",
     "tengwar": "",
     "cirth": "fD9cI",
     "english": [
@@ -12929,7 +12929,7 @@
       "LT1A/Súlimo"
     ],
     "hidden": "",
-    "last_modified": "2026-12-04"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "A6AFA88C-8E03-4E26-A7C3-5FFCDC2C56CB",
@@ -12937,7 +12937,7 @@
     "mutation_marker": "",
     "sindarin": "thuia-",
     "spellings": [],
-    "ipa": "θuɪja",
+    "ipa": "ˈθui̯.ɑ",
     "tengwar": "",
     "cirth": "0SlcI",
     "english": [
@@ -12996,7 +12996,7 @@
       "Ety/THŪ"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "11D29988-8AB0-47E5-8027-7AAE984872AF",
@@ -13004,7 +13004,7 @@
     "mutation_marker": "",
     "sindarin": "cen-",
     "spellings": [],
-    "ipa": "ken",
+    "ipa": "kɛn",
     "tengwar": "",
     "cirth": "ez@I",
     "english": [
@@ -13052,7 +13052,7 @@
       "PE17/37, 148, 181"
     ],
     "hidden": "",
-    "last_modified": "2026-12-23"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "36F0535E-F859-483C-938C-3E2286C016D2",
@@ -13060,7 +13060,7 @@
     "mutation_marker": "",
     "sindarin": "lhassa-",
     "spellings": [],
-    "ipa": "'l̥a.sa",
+    "ipa": "ˈɬɑs.sɑ",
     "tengwar": "",
     "cirth": "schcI",
     "english": [
@@ -13109,7 +13109,7 @@
       "LT2A/Gimli"
     ],
     "hidden": "",
-    "last_modified": "2026-10-04"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "DCE7359A-9542-41FC-AE35-009EC633CD5A",
@@ -13117,7 +13117,7 @@
     "mutation_marker": "",
     "sindarin": "san-",
     "spellings": [],
-    "ipa": "san",
+    "ipa": "sɑn",
     "tengwar": "",
     "cirth": "fc@I",
     "english": [
@@ -13164,7 +13164,7 @@
     "notes": "Neologism based on reverse-engineered Quenya \"sana-\".",
     "references": [],
     "hidden": "Longman has think; (I did sanna-, but was corrected to san-, \"extensively used\", apparently)",
-    "last_modified": "2026-10-14"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "2B71905D-06EC-4CC3-AFAA-F141A01F0F5D",
@@ -13172,7 +13172,7 @@
     "mutation_marker": "",
     "sindarin": "geria-",
     "spellings": [],
-    "ipa": "'ge.rɪja",
+    "ipa": "ˈɡɛ.ri.ɑ",
     "tengwar": "",
     "cirth": "rzRlcI",
     "english": [
@@ -13248,7 +13248,7 @@
       "NM/176"
     ],
     "hidden": "Longman has think, but not ponder",
-    "last_modified": "2026-08-18"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "DF34E7A0-1C55-45BB-9AE8-6669F770B7C7",
@@ -13256,7 +13256,7 @@
     "mutation_marker": "",
     "sindarin": "nútha-",
     "spellings": [],
-    "ipa": "'nuː.θa",
+    "ipa": "ˈnuː.θɑ",
     "tengwar": "",
     "cirth": "@D0cI",
     "english": [
@@ -13334,7 +13334,7 @@
       "Ety/NOWO"
     ],
     "hidden": "Longman has imagine",
-    "last_modified": "2026-08-18"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "564AE595-3B9B-48E8-A30B-B8E65B652ACA",
@@ -13342,7 +13342,7 @@
     "mutation_marker": "",
     "sindarin": "nuicha-",
     "spellings": [],
-    "ipa": "'nui.xa",
+    "ipa": "ˈnui̯.xɑ",
     "tengwar": "",
     "cirth": "@SltcI",
     "english": [
@@ -13388,7 +13388,7 @@
       "GL/61"
     ],
     "hidden": "Longman has smell, but not sure if v or n",
-    "last_modified": "2026-08-18"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "4B75D44A-238F-4715-A15B-1F592F019449",
@@ -13396,7 +13396,7 @@
     "mutation_marker": "",
     "sindarin": "thosta-",
     "spellings": [],
-    "ipa": "'θos.ta",
+    "ipa": "ˈθɔs.tɑ",
     "tengwar": "",
     "cirth": "0bf8cI",
     "english": [
@@ -13453,7 +13453,7 @@
     "notes": "",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-08-14"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "BEA83FA3-F0B6-44F3-B859-21D2AE412875",
@@ -13461,7 +13461,7 @@
     "mutation_marker": "",
     "sindarin": "gosta-",
     "spellings": [],
-    "ipa": "'gos.ta",
+    "ipa": "ˈɡɔs.tɑ",
     "tengwar": "",
     "cirth": "rbf8cI",
     "english": [
@@ -13507,7 +13507,7 @@
       "Ety/GOS"
     ],
     "hidden": "",
-    "last_modified": "2026-08-14"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "6C7483CF-F1AB-48D6-A809-E8E0E2A34E66",
@@ -13515,7 +13515,7 @@
     "mutation_marker": "",
     "sindarin": "thossui",
     "spellings": [],
-    "ipa": "'θo.sui",
+    "ipa": "ˈθɔs.sui̯",
     "tengwar": "",
     "cirth": "0bhSlI",
     "english": [
@@ -13562,7 +13562,7 @@
       "GL/24"
     ],
     "hidden": "",
-    "last_modified": "2026-08-14"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "FC65ECA3-F141-4FDF-91B6-5962101BC453",
@@ -13570,7 +13570,7 @@
     "mutation_marker": "",
     "sindarin": "lor-",
     "spellings": [],
-    "ipa": "lor",
+    "ipa": "lɔr",
     "tengwar": "",
     "cirth": "abRI",
     "english": [
@@ -13616,7 +13616,7 @@
       "GL/54"
     ],
     "hidden": "",
-    "last_modified": "2026-11-27"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "3221F068-F87A-4A90-B3E1-7A9F9D09EF98",
@@ -13624,7 +13624,7 @@
     "mutation_marker": "",
     "sindarin": "lortha-",
     "spellings": [],
-    "ipa": "'lor.θa",
+    "ipa": "ˈlɔr.θɑ",
     "tengwar": "",
     "cirth": "abR0cI",
     "english": [
@@ -13670,7 +13670,7 @@
       "GL/54"
     ],
     "hidden": "",
-    "last_modified": "2026-11-27"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "FF7CA91D-1A54-4F21-A0F9-BDE8FB8B85F6",
@@ -13678,7 +13678,7 @@
     "mutation_marker": "",
     "sindarin": "cuia-",
     "spellings": [],
-    "ipa": "cuia",
+    "ipa": "ˈkui̯.ɑ",
     "tengwar": "",
     "cirth": "eSlcI",
     "english": [
@@ -13726,7 +13726,7 @@
       "PE17/102"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "1AFD7A0D-476A-4A1F-91F2-6A57E0F97DFA",
@@ -13789,7 +13789,7 @@
     "mutation_marker": "",
     "sindarin": "gwanna-",
     "spellings": [],
-    "ipa": "'gʷa.na",
+    "ipa": "ˈɡʷɑn.nɑ",
     "tengwar": "",
     "cirth": "oc@@cI",
     "english": [
@@ -13884,7 +13884,7 @@
       "Ety/WAN"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "5C8CACDC-DEBD-42A2-B969-66D46F652A9E",
@@ -13892,7 +13892,7 @@
     "mutation_marker": "nd-",
     "sindarin": "dag-",
     "spellings": [],
-    "ipa": "dag",
+    "ipa": "dɑɡ",
     "tengwar": "",
     "cirth": "9crI",
     "english": [
@@ -13960,7 +13960,7 @@
       "SA/dagor"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "2801ECAD-B87B-4D18-9639-54C0DF9AC760",
@@ -13968,7 +13968,7 @@
     "mutation_marker": "",
     "sindarin": "maetha-",
     "spellings": [],
-    "ipa": "'mɑ́j.θa",
+    "ipa": "ˈmɑɛ̯.θɑ",
     "tengwar": "",
     "cirth": "6cz0cI",
     "english": [
@@ -14072,7 +14072,7 @@
       "Ety/MAK"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "215D262B-FF7A-436D-81E6-867F74BDE433",
@@ -14080,7 +14080,7 @@
     "mutation_marker": "",
     "sindarin": "fara-",
     "spellings": [],
-    "ipa": "'fa.ra",
+    "ipa": "ˈfɑ.rɑ",
     "tengwar": "",
     "cirth": "3cRcI",
     "english": [
@@ -14180,7 +14180,7 @@
       "EtyAC/PHAR"
     ],
     "hidden": "",
-    "last_modified": "2026-08-14"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "0391A76A-8F11-4AB5-9FB1-BF9CDEB4BD6C",
@@ -14188,7 +14188,7 @@
     "mutation_marker": "",
     "sindarin": "dringa-",
     "spellings": [],
-    "ipa": "'drin.ga",
+    "ipa": "ˈdriŋ.ɡɑ",
     "tengwar": "",
     "cirth": "9RldcI",
     "english": [
@@ -14237,7 +14237,7 @@
       "EtyAC/DRING"
     ],
     "hidden": "Longman has all 3",
-    "last_modified": "2026-08-15"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "1E155D98-D02E-4A79-B117-52B2C2AB3ABB",
@@ -14245,7 +14245,7 @@
     "mutation_marker": "",
     "sindarin": "resta-",
     "spellings": [],
-    "ipa": "'res.ta",
+    "ipa": "ˈrɛs.tɑ",
     "tengwar": "",
     "cirth": "Rzf8cI",
     "english": [
@@ -14325,7 +14325,7 @@
       "Ety/RIS"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "5CD95067-0693-473D-B422-A20B97CCF8EB",
@@ -14333,7 +14333,7 @@
     "mutation_marker": "",
     "sindarin": "thaetha-",
     "spellings": [],
-    "ipa": "'θae.θa",
+    "ipa": "ˈθɑɛ̯.θɑ",
     "tengwar": "",
     "cirth": "0cz0cI",
     "english": [
@@ -14377,7 +14377,7 @@
     "notes": "",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-08-17"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "E0739FA6-7BF3-45C6-A258-CC8D40359C25",
@@ -14385,7 +14385,7 @@
     "mutation_marker": "",
     "sindarin": "eitha-",
     "spellings": [],
-    "ipa": "'ei.θa",
+    "ipa": "ˈɛi̯.θɑ",
     "tengwar": "",
     "cirth": "zl0cI",
     "english": [
@@ -14428,7 +14428,7 @@
     "notes": "",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-10-14"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "E1B24881-9CCC-4624-9522-4C416B36A372",
@@ -14436,7 +14436,7 @@
     "mutation_marker": "",
     "sindarin": "eitha-",
     "spellings": [],
-    "ipa": "'ei.θa",
+    "ipa": "ˈɛi̯.θɑ",
     "tengwar": "",
     "cirth": "zl0cI",
     "english": [
@@ -14522,7 +14522,7 @@
       "WJ/365"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "72330D7B-61FF-4A3C-9833-831C76AFA3B2",
@@ -14530,7 +14530,7 @@
     "mutation_marker": "",
     "sindarin": "gratha-",
     "spellings": [],
-    "ipa": "'gra.θa",
+    "ipa": "ˈɡrɑ.θɑ",
     "tengwar": "",
     "cirth": "rRc0cI",
     "english": [
@@ -14580,7 +14580,7 @@
       "GL/42"
     ],
     "hidden": "",
-    "last_modified": "2026-12-23"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "F7CDC8D9-06D5-49FD-AFCF-D18CEDB136BB",
@@ -14588,7 +14588,7 @@
     "mutation_marker": "",
     "sindarin": "sab-",
     "spellings": [],
-    "ipa": "sab",
+    "ipa": "sɑb",
     "tengwar": "",
     "cirth": "fc2I",
     "english": [
@@ -14636,7 +14636,7 @@
       "GL/67"
     ],
     "hidden": "",
-    "last_modified": "2026-08-14"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "BA5D5597-E863-4C6B-A3AC-92DD6EA7A66F",
@@ -14644,7 +14644,7 @@
     "mutation_marker": "",
     "sindarin": "minenwen-",
     "spellings": [],
-    "ipa": "mi.'ne.nwen",
+    "ipa": "miˈnɛn.wɛn",
     "tengwar": "",
     "cirth": "6l@zEz@I",
     "english": [
@@ -14719,7 +14719,7 @@
     "notes": "More conservative users prefer \"loda-\", meaning \"to float\". I disagree because \"to swim\" is one of the 100 words in the Swadesh list and should have its own meaning. Inspired by Latin \"nō\" and Ancient Greek \"νάω\", which mean \"to swim\". The best metaphor I can think of is \"to move in water\" or \"to water-move\".",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-11-27"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "557C1A13-4E91-4C5C-A6FB-41F656A8F520",
@@ -14727,7 +14727,7 @@
     "mutation_marker": "",
     "sindarin": "gwil-",
     "spellings": [],
-    "ipa": "gʷil",
+    "ipa": "ɡʷil",
     "tengwar": "",
     "cirth": "olaI",
     "english": [
@@ -14774,7 +14774,7 @@
       "LT1A/Vilna"
     ],
     "hidden": "",
-    "last_modified": "2026-11-25"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "8E7515CD-414B-4C42-8691-D11FF039BCFF",
@@ -14782,7 +14782,7 @@
     "mutation_marker": "",
     "sindarin": "padra-",
     "spellings": [],
-    "ipa": "'pa.dra",
+    "ipa": "ˈpɑd.rɑ",
     "tengwar": "",
     "cirth": "1c9RcI",
     "english": [
@@ -14826,7 +14826,7 @@
       "PE17/34"
     ],
     "hidden": "",
-    "last_modified": "2026-08-14"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "506883F0-1F60-44FA-8C3A-9B6AF5C27822",
@@ -14834,7 +14834,7 @@
     "mutation_marker": "",
     "sindarin": "tol-",
     "spellings": [],
-    "ipa": "tol",
+    "ipa": "tɔl",
     "tengwar": "",
     "cirth": "8baI",
     "english": [
@@ -14898,7 +14898,7 @@
       "WJ/254, 301"
     ],
     "hidden": "",
-    "last_modified": "2026-08-15"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "6D74DE9A-BBAD-49F2-B037-FE25BF9FE094",
@@ -14906,7 +14906,7 @@
     "mutation_marker": "",
     "sindarin": "caeda-",
     "spellings": [],
-    "ipa": "'kɑ́j.da",
+    "ipa": "ˈkɑɛ̯.dɑ",
     "tengwar": "",
     "cirth": "ecz9cI",
     "english": [
@@ -14992,7 +14992,7 @@
     "notes": "",
     "references": [],
     "hidden": "Longman has \"lie\", which is ambiguous",
-    "last_modified": "2026-10-14"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "119F4981-907C-49DD-B622-9DD816E068C4",
@@ -15000,7 +15000,7 @@
     "mutation_marker": "",
     "sindarin": "hedhia-",
     "spellings": [],
-    "ipa": "'he.ðia",
+    "ipa": "ˈhɛ.ði.ɑ",
     "tengwar": "",
     "cirth": ".z!lcI",
     "english": [
@@ -15112,7 +15112,7 @@
       "EtyAC/KHAM"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "3B4526DB-57D0-46DE-9ED4-D858AA4A1D0C",
@@ -15120,7 +15120,7 @@
     "mutation_marker": "",
     "sindarin": "hadhwa-",
     "spellings": [],
-    "ipa": "'hað.wa",
+    "ipa": "ˈhɑð.wɑ",
     "tengwar": "",
     "cirth": ".c!FcI",
     "english": [
@@ -15222,7 +15222,7 @@
       "PE22/148"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "635737B7-2947-4BAA-A695-E40B2A6A329B",
@@ -15230,7 +15230,7 @@
     "mutation_marker": "",
     "sindarin": "tar-",
     "spellings": [],
-    "ipa": "tar",
+    "ipa": "tɑr",
     "tengwar": "",
     "cirth": "8cRI",
     "english": [
@@ -15278,7 +15278,7 @@
       "AotH/56"
     ],
     "hidden": "",
-    "last_modified": "2026-12-21"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "42402FA9-442C-4CBD-8D3B-696320863E2F",
@@ -15286,7 +15286,7 @@
     "mutation_marker": "",
     "sindarin": "per-",
     "spellings": [],
-    "ipa": "per",
+    "ipa": "pɛr",
     "tengwar": "",
     "cirth": "1zRI",
     "english": [
@@ -15332,7 +15332,7 @@
     "notes": "This verb has been argued to collide with prefix \"per-\" meaning \"half\", but since they are  different classes of words, I think it's safe to use. The alternative is a possible \"perna-\".",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-08-17"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "26547753-40CC-43D3-81CD-FCF7DB7031A6",
@@ -15340,7 +15340,7 @@
     "mutation_marker": "",
     "sindarin": "drinna-",
     "spellings": [],
-    "ipa": "'dri.na",
+    "ipa": "ˈdrin.nɑ",
     "tengwar": "",
     "cirth": "9Rl@@cI",
     "english": [
@@ -15386,7 +15386,7 @@
       "GL/30"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "1DCEBF98-7F0E-4E9E-822B-DFC9B618A4C9",
@@ -15394,7 +15394,7 @@
     "mutation_marker": "",
     "sindarin": "danna-",
     "spellings": [],
-    "ipa": "'da.na",
+    "ipa": "ˈdɑn.nɑ",
     "tengwar": "",
     "cirth": "9c@@cI",
     "english": [
@@ -15471,7 +15471,7 @@
       "PE17/62"
     ],
     "hidden": "",
-    "last_modified": "2026-08-15"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "A1FC140D-D3AE-4CA2-AE70-54B89DFF8B3B",
@@ -15479,7 +15479,7 @@
     "mutation_marker": "",
     "sindarin": "anna-",
     "spellings": [],
-    "ipa": "'a.na",
+    "ipa": "ˈɑn.nɑ",
     "tengwar": "",
     "cirth": "c@@cI",
     "english": [
@@ -15570,7 +15570,7 @@
       "VT44/27"
     ],
     "hidden": "",
-    "last_modified": "2026-11-27"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "4057850C-9E8B-40B4-84F1-A056BC5645D8",
@@ -15578,7 +15578,7 @@
     "mutation_marker": "",
     "sindarin": "gar-",
     "spellings": [],
-    "ipa": "gar",
+    "ipa": "ɡɑr",
     "tengwar": "",
     "cirth": "rcRI",
     "english": [
@@ -15620,7 +15620,7 @@
     "notes": "",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "409B8222-0782-466E-806F-0067CB191D62",
@@ -15628,7 +15628,7 @@
     "mutation_marker": "",
     "sindarin": "gar-",
     "spellings": [],
-    "ipa": "gar",
+    "ipa": "ɡɑr",
     "tengwar": "",
     "cirth": "rcRI",
     "english": [
@@ -15676,7 +15676,7 @@
       "TAI/150"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "1D716151-634B-4DCD-B94E-D12C672E662D",
@@ -15684,7 +15684,7 @@
     "mutation_marker": "",
     "sindarin": "manga-",
     "spellings": [],
-    "ipa": "'man.ga",
+    "ipa": "ˈmɑŋ.ɡɑ",
     "tengwar": "",
     "cirth": "6cdcI",
     "english": [
@@ -15728,7 +15728,7 @@
       "GL/55"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "0E4ADB77-76EB-4320-BFAB-835A7560DA3F",
@@ -15736,7 +15736,7 @@
     "mutation_marker": "",
     "sindarin": "ranga-",
     "spellings": [],
-    "ipa": "'ran.ga",
+    "ipa": "ˈrɑŋ.ɡɑ",
     "tengwar": "",
     "cirth": "RcdcI",
     "english": [
@@ -15780,7 +15780,7 @@
       "GL/65-66"
     ],
     "hidden": "",
-    "last_modified": "2026-08-17"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "893AD642-3AD9-4A62-AF61-54F6299AFE2F",
@@ -15788,7 +15788,7 @@
     "mutation_marker": "",
     "sindarin": "gweltha-",
     "spellings": [],
-    "ipa": "gʷel.θa",
+    "ipa": "ˈɡʷɛl.θɑ",
     "tengwar": "",
     "cirth": "oza0cI",
     "english": [
@@ -15832,7 +15832,7 @@
       "GL/45"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "81921783-512D-4E23-8733-D2F2E65CD4F1",
@@ -15892,7 +15892,7 @@
     "mutation_marker": "",
     "sindarin": "whal-",
     "spellings": [],
-    "ipa": "ʍal",
+    "ipa": "ʍɑl",
     "tengwar": "",
     "cirth": "F.caI",
     "english": [
@@ -15956,7 +15956,7 @@
       "PE23/122"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "C10C13C4-A434-4F81-B797-C03E8FBAC566",
@@ -15964,7 +15964,7 @@
     "mutation_marker": "",
     "sindarin": "whegra-",
     "spellings": [],
-    "ipa": "'ʍe.gra",
+    "ipa": "ˈʍɛɡ.rɑ",
     "tengwar": "",
     "cirth": "F.zrRcI",
     "english": [
@@ -16008,7 +16008,7 @@
       "GL/36"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "3045B642-5C26-465B-8244-D71DB6530EF5",
@@ -16016,7 +16016,7 @@
     "mutation_marker": "",
     "sindarin": "thag-",
     "spellings": [],
-    "ipa": "θag",
+    "ipa": "θɑɡ",
     "tengwar": "",
     "cirth": "0crI",
     "english": [
@@ -16060,7 +16060,7 @@
     "notes": "A bit hypothetical because it requires some assumptions about its root for it to work.",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "F3CD52F2-1BC0-4F72-A47B-15B7BCBFDE04",
@@ -16068,7 +16068,7 @@
     "mutation_marker": "",
     "sindarin": "nista-",
     "spellings": [],
-    "ipa": "'nis.ta",
+    "ipa": "ˈnis.tɑ",
     "tengwar": "",
     "cirth": "@lf8cI",
     "english": [
@@ -16114,7 +16114,7 @@
     "notes": "",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-08-17"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "2C361C9C-2F22-4DFC-BB1F-F85034438438",
@@ -16122,7 +16122,7 @@
     "mutation_marker": "",
     "sindarin": "had-",
     "spellings": [],
-    "ipa": "had",
+    "ipa": "hɑd",
     "tengwar": "",
     "cirth": ".c9I",
     "english": [
@@ -16198,7 +16198,7 @@
       "Ety/KHAT"
     ],
     "hidden": "Longman has throw",
-    "last_modified": "2026-11-03"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "81795E78-0F1C-46D1-BE26-E2EDA0945B3B",
@@ -16206,7 +16206,7 @@
     "mutation_marker": "",
     "sindarin": "ther-",
     "spellings": [],
-    "ipa": "θer",
+    "ipa": "θɛr",
     "tengwar": "",
     "cirth": "0zRI",
     "english": [
@@ -16254,7 +16254,7 @@
       "GL/72"
     ],
     "hidden": "",
-    "last_modified": "2026-08-17"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "56014915-3D21-4DB4-AC73-6C58EEFC1B13",
@@ -16262,7 +16262,7 @@
     "mutation_marker": "",
     "sindarin": "genedia-",
     "spellings": [],
-    "ipa": "'ge.ne.dɪja",
+    "ipa": "ɡɛˈnɛ.di.ɑ",
     "tengwar": "",
     "cirth": "rz@z9lcI",
     "english": [
@@ -16317,7 +16317,7 @@
       "SD/129"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "4FFE6E79-5840-493E-AFA0-88D8F3EF29BC",
@@ -16325,7 +16325,7 @@
     "mutation_marker": "",
     "sindarin": "nedia-",
     "spellings": [],
-    "ipa": "'ne.dɪja",
+    "ipa": "ˈnɛ.di.ɑ",
     "tengwar": "",
     "cirth": "@z9lcI",
     "english": [
@@ -16372,7 +16372,7 @@
       "WJ/28"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "7C486276-AA99-41B5-8CDF-230DCB8C963D",
@@ -16380,7 +16380,7 @@
     "mutation_marker": "",
     "sindarin": "ped-",
     "spellings": [],
-    "ipa": "ped",
+    "ipa": "pɛd",
     "tengwar": "",
     "cirth": "1z9I",
     "english": [
@@ -16458,7 +16458,7 @@
       "VT50/20"
     ],
     "hidden": "longman contains both speak and talk",
-    "last_modified": "2026-08-14"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "F2AB643B-7701-4408-AB99-9CD5418E7A41",
@@ -16466,7 +16466,7 @@
     "mutation_marker": "",
     "sindarin": "telia-",
     "spellings": [],
-    "ipa": "'te.lɪja",
+    "ipa": "ˈtɛ.li.ɑ",
     "tengwar": "",
     "cirth": "8zalcI",
     "english": [
@@ -16554,7 +16554,7 @@
       "Ety/TYAL"
     ],
     "hidden": "",
-    "last_modified": "2026-08-03"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "E994BD33-80EE-46FE-BDEE-5002ED9AB901",
@@ -16562,7 +16562,7 @@
     "mutation_marker": "",
     "sindarin": "loda-",
     "spellings": [],
-    "ipa": "'lo.da",
+    "ipa": "ˈlɔ.dɑ",
     "tengwar": "",
     "cirth": "ab9cI",
     "english": [
@@ -16632,7 +16632,7 @@
       "EtyAC/LUT"
     ],
     "hidden": "",
-    "last_modified": "2026-12-21"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "FFB873C6-1503-4216-84F4-B1919DFBB9E4",
@@ -16640,7 +16640,7 @@
     "mutation_marker": "",
     "sindarin": "siria-",
     "spellings": [],
-    "ipa": "'si.rɪja",
+    "ipa": "ˈsi.ri.ɑ",
     "tengwar": "",
     "cirth": "flRlcI",
     "english": [
@@ -16701,7 +16701,7 @@
       "Ety/SIR"
     ],
     "hidden": "",
-    "last_modified": "2026-10-24"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "D7FD44AB-FAC8-4791-A8CC-3C9138558A2F",
@@ -16709,7 +16709,7 @@
     "mutation_marker": "",
     "sindarin": "ethiria-",
     "spellings": [],
-    "ipa": "e.'θi.rɪja",
+    "ipa": "ɛˈθi.ri.ɑ",
     "tengwar": "",
     "cirth": "z0lRlcI",
     "english": [
@@ -16766,7 +16766,7 @@
     "notes": "Based on \"ethir\" meaning \"outflow\".",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "1338E96E-E7A9-47F6-BAF6-86B1A005C32B",
@@ -16774,7 +16774,7 @@
     "mutation_marker": "",
     "sindarin": "hel-",
     "spellings": [],
-    "ipa": "hel",
+    "ipa": "hɛl",
     "tengwar": "",
     "cirth": ".zaI",
     "english": [
@@ -16821,7 +16821,7 @@
       "LT1A/Helkar"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "6ED9D60F-C915-4D21-B915-CF5DD93062C6",
@@ -16829,7 +16829,7 @@
     "mutation_marker": "",
     "sindarin": "tuia-",
     "spellings": [],
-    "ipa": "tuɪja",
+    "ipa": "ˈtui̯.ɑ",
     "tengwar": "",
     "cirth": "8SlcI",
     "english": [
@@ -16889,7 +16889,7 @@
       "Ety/TUY"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "0BB8DD60-A19B-4137-8ADC-425CC5A1DDE0",
@@ -16897,7 +16897,7 @@
     "mutation_marker": "",
     "sindarin": "tŷda-",
     "spellings": [],
-    "ipa": "'tjː.da",
+    "ipa": "ˈtyː.dɑ",
     "tengwar": "",
     "cirth": "8LL9cI",
     "english": [
@@ -16950,7 +16950,7 @@
     "notes": "",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-08-01"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "0ED9B529-695E-4DBD-AC26-E4325267554E",
@@ -16958,7 +16958,7 @@
     "mutation_marker": "",
     "sindarin": "beltha-",
     "spellings": [],
-    "ipa": "'bel.θa",
+    "ipa": "ˈbɛl.θɑ",
     "tengwar": "",
     "cirth": "2za0cI",
     "english": [
@@ -17004,7 +17004,7 @@
       "GL/22"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "50FA4C0F-CCB4-4E94-B033-7EB4F7928FF9",
@@ -17012,7 +17012,7 @@
     "mutation_marker": "",
     "sindarin": "Anor",
     "spellings": [],
-    "ipa": "'a.nor",
+    "ipa": "ˈɑ.nɔr",
     "tengwar": "",
     "cirth": "c@bR",
     "english": [
@@ -17094,7 +17094,7 @@
       "SI"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "E7DBB81F-D795-44C5-A744-6CF2C8E74FCE",
@@ -17102,7 +17102,7 @@
     "mutation_marker": "",
     "sindarin": "Ithil",
     "spellings": [],
-    "ipa": "'i.θil",
+    "ipa": "ˈi.θil",
     "tengwar": "",
     "cirth": "l0la",
     "english": [
@@ -17158,7 +17158,7 @@
       "WJI"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "EF1076EC-70EB-40E1-B42C-2B8D3ADE7E78",
@@ -17166,7 +17166,7 @@
     "mutation_marker": "ng-",
     "sindarin": "gil",
     "spellings": [],
-    "ipa": "gil",
+    "ipa": "ɡil",
     "tengwar": "",
     "cirth": "rla",
     "english": [
@@ -17242,7 +17242,7 @@
       "VT42/11"
     ],
     "hidden": "",
-    "last_modified": "2026-07-21"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "A1A4A98F-00E0-499E-BC47-43A85117C112",
@@ -17250,7 +17250,7 @@
     "mutation_marker": "",
     "sindarin": "nen",
     "spellings": [],
-    "ipa": "nen",
+    "ipa": "nɛn",
     "tengwar": "",
     "cirth": "@z@",
     "english": [
@@ -17306,7 +17306,7 @@
       "VT42/14"
     ],
     "hidden": "",
-    "last_modified": "2026-10-14"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "E27DD7A3-C488-461C-AE3D-7E1C7D233273",
@@ -17363,7 +17363,7 @@
     "mutation_marker": "",
     "sindarin": "ross",
     "spellings": [],
-    "ipa": "ros",
+    "ipa": "rɔsː",
     "tengwar": "",
     "cirth": "Rbh",
     "english": [
@@ -17440,7 +17440,7 @@
       "SA/ros"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "F1D59E3A-6724-42A9-A7C5-5E6ED1CD68C5",
@@ -17448,7 +17448,7 @@
     "mutation_marker": "",
     "sindarin": "sîr",
     "spellings": [],
-    "ipa": "siːr",
+    "ipa": "siːːr",
     "tengwar": "",
     "cirth": "fllR",
     "english": [
@@ -17496,7 +17496,7 @@
       "UT/263"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "9D01BFD9-B7E5-4507-BB5E-B024C3270C62",
@@ -17504,7 +17504,7 @@
     "mutation_marker": "",
     "sindarin": "duin",
     "spellings": [],
-    "ipa": "duin",
+    "ipa": "dui̯n",
     "tengwar": "",
     "cirth": "9Sl@",
     "english": [
@@ -17580,7 +17580,7 @@
       "WJ/191"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "4482E5D3-5FEC-48B9-99E3-88A917CCDE74",
@@ -17588,7 +17588,7 @@
     "mutation_marker": "",
     "sindarin": "ael",
     "spellings": [],
-    "ipa": "ael",
+    "ipa": "ɑɛ̯l",
     "tengwar": "",
     "cirth": "cza",
     "english": [
@@ -17637,7 +17637,7 @@
       "SA/aelin, lin"
     ],
     "hidden": "",
-    "last_modified": "2026-12-02"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "C39E9FDC-98C1-4B1A-A811-1682CE70E0E3",
@@ -17645,7 +17645,7 @@
     "mutation_marker": "",
     "sindarin": "gaear",
     "spellings": [],
-    "ipa": "'gae.ar",
+    "ipa": "ˈɡɑɛ̯.ɑr",
     "tengwar": "",
     "cirth": "rczcR",
     "english": [
@@ -17725,7 +17725,7 @@
       "WJ/400"
     ],
     "hidden": "",
-    "last_modified": "2026-11-03"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "3930A413-2376-4894-BCAA-E137E3740D53",
@@ -17733,7 +17733,7 @@
     "mutation_marker": "",
     "sindarin": "haun",
     "spellings": [],
-    "ipa": "hawn",
+    "ipa": "hɑu̯n",
     "tengwar": "",
     "cirth": ".cS@",
     "english": [
@@ -17827,7 +17827,7 @@
     "notes": "Neologism for describing a sea with little wind or movement based on Russian спокойный and German ruhig, and modern interpretations of Latin languages of something at rest, calm, unmoving.",
     "references": [],
     "hidden": "Longman has \"calm\"",
-    "last_modified": "2026-11-03"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "00A1496D-2491-4715-B1E3-78BA0192092B",
@@ -17835,7 +17835,7 @@
     "mutation_marker": "",
     "sindarin": "gwaemant",
     "spellings": [],
-    "ipa": "'gʷaeː.mant",
+    "ipa": "ˈɡʷɑɛ̯.mɑnt",
     "tengwar": "",
     "cirth": "ocz6c@8",
     "english": [
@@ -18002,7 +18002,7 @@
     "notes": "Neologism for describing a rough sea, based on Russian бурный, German stürmisch and Portuguese tempestuoso. Literally \"stormy\", or \"storm-full\".",
     "references": [],
     "hidden": "Longman has \"rough\"",
-    "last_modified": "2026-12-23"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "26827AC3-50B0-4629-941D-B87F3C4FD225",
@@ -18063,7 +18063,7 @@
     "mutation_marker": "",
     "sindarin": "gond",
     "spellings": [],
-    "ipa": "gond",
+    "ipa": "ɡɔnd",
     "tengwar": "",
     "cirth": "rbk",
     "english": [
@@ -18141,7 +18141,7 @@
       "WJ/201"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "0BEF59B7-8522-4B1B-9F66-32ECAFA3F94F",
@@ -18149,7 +18149,7 @@
     "mutation_marker": "",
     "sindarin": "sarn",
     "spellings": [],
-    "ipa": "sarn",
+    "ipa": "sɑrn",
     "tengwar": "",
     "cirth": "fcR@",
     "english": [
@@ -18226,7 +18226,7 @@
       "VT42/11"
     ],
     "hidden": "",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "A78BD10F-6D37-454D-A137-10AD06CF1FD0",
@@ -18311,7 +18311,7 @@
     "mutation_marker": "",
     "sindarin": "ledhu",
     "spellings": [],
-    "ipa": "'le.ðu",
+    "ipa": "ˈlɛ.ðu",
     "tengwar": "",
     "cirth": "az!S",
     "english": [
@@ -18438,7 +18438,7 @@
     "notes": "This word is highly debated. I wouldn't claim that \"lith\" cannot mean both \"ash\" and \"sand\", as natural languages permit stranger polysemies than that. But I do think there's a reasonable linguistic case that this merger is unusually unsupported cross-linguistically and that distinguishing the two concepts would improve the lexicon with very little cost. I have used √LIT \"grit\" + ✶-mā \"instrumental suffix\", in analogy to √SAG \"bitter, poison\" + -mā = ✶sagmā \"poison\".",
     "references": [],
     "hidden": "",
-    "last_modified": "2026-07-23"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "A4CF4976-6A20-42FE-B4FD-2B5025EF749D",
@@ -18446,7 +18446,7 @@
     "mutation_marker": "",
     "sindarin": "ceven",
     "spellings": [],
-    "ipa": "'ke.ven",
+    "ipa": "ˈkɛ.vɛn",
     "tengwar": "",
     "cirth": "ez4z@",
     "english": [
@@ -18512,7 +18512,7 @@
       "VT44/27"
     ],
     "hidden": "s100 is \"earth or soil\"",
-    "last_modified": "2026-07-20"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "C26629A8-62E7-4748-8D97-6AA9698C75AE",
@@ -57190,6 +57190,110 @@
     "longman": "false",
     "ref": "",
     "notes": "Neologism meaning literally \"backward-longing\", is an abstract noun derived from daníra- \"to yearn for the past\" by means of the suffix -as, following the attested Noldorin precedent of gonathra- \"to entangle\" and gonathras \"entanglement\" (Ety/NAT). A similar conception underlies Echuidor's Neo-Quenya neologism vanwírë \"nostalgia\", literally \"past-longing\", combining vanwa \"past, gone\" and írë \"desire, longing\". The intended meaning corresponds specifically to the modern sense of English nostalgia, excluding its original medical sense of homesickness.",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-25"
+  },
+  {
+    "uuid": "38A27485-78DE-4390-9986-055D3E5554BC",
+    "id": "gonaeras",
+    "mutation_marker": "",
+    "sindarin": "gonaeras",
+    "spellings": [],
+    "ipa": "ɡɔˈnae̯.ras",
+    "tengwar": "",
+    "cirth": "rb@czRcf",
+    "english": [
+      "pity",
+      "compassion"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "emotion",
+    "ids_chapter": "emotions and values",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "wo",
+        "nay"
+      ],
+      "primitive": null,
+      "development": [
+        {
+          "form": "wonairassē",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2753394075"
+        },
+        {
+          "form": "wonairasse",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2002760597"
+        },
+        {
+          "form": "gwonairasse",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "813787869"
+        },
+        {
+          "form": "gwonairass",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "941153689"
+        },
+        {
+          "form": "gwonaerass",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "586391091"
+        },
+        {
+          "form": "gonaerass",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1742178057"
+        },
+        {
+          "form": "gonaeras",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=wonairasse%3A&im=literal&off=4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1X9M9DD%2C1XN4L2D&on=1RZ3P2T#rule-9P4E9F"
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "pity, compassion",
+    "ids_code": "16.350",
+    "conception": "Key-2016-1310-1064",
+    "longman": "true",
+    "ref": "",
+    "notes": "This neologism meaning literally \"shared sorrow\", is inspired by the conception of pity as sharing in another's suffering, exemplified by Ancient Greek συμπάθεια (sympátheia) \"fellow-feeling\", subsequently calqued into Latin compassiō \"suffering together\" and, in turn, German Mitleid \"shared suffering\". The word combines the prefix go- \"together\" (√WO) with Röandil's Neo-Sindarin naeras \"sorrow\" (√NAY), yielding the reconstructed primitive form ✶wonairassē. The unstressed prefix develops regularly through wo- → go- (WJ/367-368). The choice of sorrow over suffering emphasises the emotional response to another's misfortune, allowing the word to encompass both pity and compassion without implying that one personally experiences the same hardship.",
     "references": [],
     "hidden": "",
     "last_modified": "2026-12-25"
