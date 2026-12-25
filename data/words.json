@@ -28214,7 +28214,7 @@
       "PM/358"
     ],
     "hidden": "",
-    "last_modified": "2026-12-24"
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "91850CD0-31CB-4BFF-B7A5-56D79165044B",
@@ -56933,6 +56933,266 @@
     "references": [],
     "hidden": "",
     "last_modified": "2026-12-20"
+  },
+  {
+    "uuid": "474DCBAE-774B-4B6D-8417-DF2DABE0288A",
+    "id": "cannaena",
+    "mutation_marker": "",
+    "sindarin": "cannaena-",
+    "spellings": [],
+    "ipa": "kanˈnae̯.na",
+    "tengwar": "",
+    "cirth": "ec@@cz@cI",
+    "english": [
+      "regret"
+    ],
+    "grammar": [
+      "verb"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "emotion",
+    "ids_chapter": "emotions and values",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "kaa",
+        "nay"
+      ],
+      "primitive": null,
+      "development": [
+        {
+          "form": "katnainā",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "3463937975"
+        },
+        {
+          "form": "kadnainā",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2753394075"
+        },
+        {
+          "form": "kadnaina",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2615312913"
+        },
+        {
+          "form": "kannaina",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "941153689"
+        },
+        {
+          "form": "kannaena",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=kat.naina%3A&im=literal&off=4YMLLL%2CD4SY8V%2CDGIAQL%2CHF6JVP%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1JZCE3D%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D&mb=FKC6U1%3A0#rule-1IA8AN1"
+    },
+    "cognates": {},
+    "conjugation": {
+      "class": "derived",
+      "irregular": false
+    },
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "to regret",
+    "ids_code": "16.340",
+    "conception": "Key-2016-1310-1063",
+    "longman": "false",
+    "ref": "",
+    "notes": "Word meaning literally \"to lament afterwards\", inspired by the conception of regret as sorrow arising in retrospect, exemplified by Mandarin 後悔 (hòuhuǐ) and Japanese 後悔 (kōkai), both combining the notions of \"after\" and \"repentance\". A similar construction was independently proposed by Luinyelle in Neo-Quenya apanaina- \"to regret\", literally \"after-lament\". The Sindarin verb combines cad \"after (of time)\" with Neo-Sindarin naena- \"to lament\", the latter derived from √NAY \"cause bitter grief or pain\" and cognate with Quenya naina- \"to lament\". The medial consonant cluster dn regularly assimilates to nn, yielding cannaena-. The intended meaning encompasses sorrow over past actions, omissions or circumstances that one wishes had been otherwise, without necessarily implying personal culpability.",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-25"
+  },
+  {
+    "uuid": "081ED475-F6AD-4358-9448-8495DAE97C90",
+    "id": "danira",
+    "mutation_marker": "nd-",
+    "sindarin": "daníra-",
+    "spellings": [],
+    "ipa": "daˈniː.ra",
+    "tengwar": "",
+    "cirth": "9c@llRcI",
+    "english": [
+      "yearn for the past",
+      "feel nostalgic"
+    ],
+    "grammar": [
+      "verb"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "emotion",
+    "ids_chapter": "emotion",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "ndan",
+        "ir"
+      ],
+      "primitive": null,
+      "development": [
+        {
+          "form": "ndanīrā",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2753394075"
+        },
+        {
+          "form": "ndanīra",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "3057844573"
+        },
+        {
+          "form": "danīra",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=ndan.i%3Ara%3A&im=literal&off=4YMLLL%2CD4SY8V%2CDGIAQL%2CHF6JVP%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1JZCE3D%2C1RZ3P2T%2C1TGICH7%2C1X9M9DD%2C1XN4L2D#rule-1TGICH7"
+    },
+    "cognates": {},
+    "conjugation": {
+      "class": "derived",
+      "irregular": false
+    },
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "to yearn for the past, to feel nostalgic",
+    "ids_code": "",
+    "conception": "",
+    "longman": "false",
+    "ref": "",
+    "notes": "Word meaning literally \"to wish backwards\", is inspired by German zurückwünschen \"to wish back\" and Dutch terugverlangen \"to long to return\". This metaphor is particularly appropriate given Tolkien's explanation that the Eldar regarded the past as lying behind them, with their faces turned towards the future (VT49/12). The verb is modelled on Sindarin aníra- \"to desire\" (SD/129), analysed as an \"to, for\" and √IR \"desire, long for\", substituting the directional element with dan \"back\", from √NDAN, as exemplified by dandol- \"to return, come back\" (PE17/166). The resulting verb expresses the desire to recover or relive something belonging to the past.",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-25"
+  },
+  {
+    "uuid": "A327D385-C938-4F0F-85B1-C73EB6782E8B",
+    "id": "daniras",
+    "mutation_marker": "nd-",
+    "sindarin": "daníras",
+    "spellings": [],
+    "ipa": "daˈniː.ras",
+    "tengwar": "",
+    "cirth": "9c@llRcf",
+    "english": [
+      "nostalgia"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": null,
+    "gender": "",
+    "category": "emotion",
+    "ids_chapter": "emotion",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "ndan",
+        "ir"
+      ],
+      "primitive": null,
+      "development": [
+        {
+          "form": "ndanīrassē",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "951924569"
+        },
+        {
+          "form": "ndanirassē",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2753394075"
+        },
+        {
+          "form": "ndanirasse",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "3057844573"
+        },
+        {
+          "form": "danirasse",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "813787869"
+        },
+        {
+          "form": "danirass",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1742178057"
+        },
+        {
+          "form": "daniras",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=ndani%3Arasse%3A&im=literal&off=4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1TGICH7%2C1X9M9DD%2C1XN4L2D#rule-1TGICH7"
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "nostalgia, sentimental longing for the past",
+    "ids_code": "",
+    "conception": "",
+    "longman": "false",
+    "ref": "",
+    "notes": "Neologism meaning literally \"backward-longing\", is an abstract noun derived from daníra- \"to yearn for the past\" by means of the suffix -as, following the attested Noldorin precedent of gonathra- \"to entangle\" and gonathras \"entanglement\" (Ety/NAT). A similar conception underlies Echuidor's Neo-Quenya neologism vanwírë \"nostalgia\", literally \"past-longing\", combining vanwa \"past, gone\" and írë \"desire, longing\". The intended meaning corresponds specifically to the modern sense of English nostalgia, excluding its original medical sense of homesickness.",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-25"
   },
   {
     "uuid": "EAD656A2-FDD7-4F44-9312-000FABB35773",
