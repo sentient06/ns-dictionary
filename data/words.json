@@ -17820,9 +17820,9 @@
     "swadesh207": null,
     "leipzig_jakarta": null,
     "definition": "calm (of sea); (lit.) \"at rest\"",
-    "ids_code": "1.322",
-    "conception": "Key-2016-1310-950",
-    "longman": "maybe",
+    "ids_code": "",
+    "conception": "",
+    "longman": "",
     "ref": "",
     "notes": "Neologism for describing a sea with little wind or movement based on Russian спокойный and German ruhig, and modern interpretations of Latin languages of something at rest, calm, unmoving.",
     "references": [],
@@ -18426,7 +18426,7 @@
       "quenya": "litse"
     },
     "conjugation": null,
-    "confidence": 1,
+    "confidence": 2,
     "swadesh100": 78,
     "swadesh207": 157,
     "leipzig_jakarta": 60,
@@ -18435,7 +18435,7 @@
     "conception": "Key-2016-1310-961",
     "longman": "true",
     "ref": "",
-    "notes": "This word is highly debated. I wouldn't claim that \"lith\" cannot mean both \"ash\" and \"sand\", as natural languages permit stranger polysemies than that. But I do think there's a reasonable linguistic case that this merger is unusually unsupported cross-linguistically and that distinguishing the two concepts would improve the lexicon with very little cost. I have used √LIT \"grit\" + ✶-mā \"instrumental suffix\", in analogy to √SAG \"bitter, poison\" + -mā = ✶sagmā \"poison\".",
+    "notes": "This word was highly debated and its unlikely to be adopted by more conservative Sindarin users.\\n\\nTolkien originally glossed N. lith as \"sand\" (Ety/LIT), whereas in his later writings S. lith meant \"ash\". Although there is no inherent reason why these two meanings could not coexist, I believe that distinguishing them would improve the lexicon at very little cost. I have therefore proposed ✶litmā, from √LIT \"(fine) grit\" with the instrumental suffix ✶-mā, by analogy with √SAG \"bitter, poison\" + ✶-mā > ᴹ✶sagmā \"poison\" (Ety/SAG), suggesting that this suffix could also be employed in the formation of nouns denoting substances. The phonological development is supported by Tolkien's explicit description of the evolution of tm, dm > ðm > ðv > ðw (VT42/26), with subsequent vocalisation of final w after a consonant. A particularly close parallel is ✶khadmā > S. hadhw \"seat\" (PE22/148), probably pronounced hadhu, alongside ✶buzbō > S. budhu \"large fly\" (PE19/101). The change of i to e is explained by regular a-affection induced by the original final -ā.",
     "references": [],
     "hidden": "",
     "last_modified": "2026-12-25"
@@ -26063,7 +26063,11 @@
     "grammar": [
       "noun"
     ],
-    "inflection": null,
+    "inflection": {
+      "base": "iandor",
+      "singular": "",
+      "plural": "iendyr"
+    },
     "gender": "",
     "category": "geography",
     "ids_chapter": "the physical world",
@@ -26141,7 +26145,7 @@
     "conception": "Key-2016-1310-954",
     "longman": "false",
     "ref": "https://discord.com/channels/397489292185960468/1523951516434698315/1560601600630722623",
-    "notes": "Word coined to describe a mainland, in nautical terms. I've noticed that many languages use the same word as \"continent\". So, based on Latin \"continentem\", I've tried to describe a huge piece of land.",
+    "notes": "Neologism coined to describe the mainland in nautical terms, as opposed to an island. Several languages employ the same word for both \"mainland\" and \"continent\", a practice also found in Latin terra continēns, literally \"continuous land\", from continēre \"to hold together\". Inspired by this conceptual association, I have chosen to emphasise the vastness of the landmass, combining S. iand \"wide\" (PE17/115), from √YAN \"wide, extensive, large, vast, huge\", with S. dôr \"land\", from √NDOR. The construction follows the precedent of S. Gondor \"Stone-land\", from ✶Gondo-ndor- (PE17/28), with a similar simplification of the intervening consonant cluster. The proposed plural iendyr is supported by analogy with S. Berennyr \"Brown Lands\" (RC/343).",
     "references": [],
     "hidden": "Lanto said: \"This would probably be iandor if conceived as a very ancient compound, or iondor if slightly less old.\"",
     "last_modified": "2026-12-25"
