@@ -17728,26 +17728,24 @@
     "last_modified": "2026-12-25"
   },
   {
-    "uuid": "3930A413-2376-4894-BCAA-E137E3740D53",
-    "id": "haun",
+    "uuid": "667C0CA7-A35A-4844-B12E-7804B728F2F7",
+    "id": "penwalas",
     "mutation_marker": "",
-    "sindarin": "haun",
+    "sindarin": "penwalas",
     "spellings": [],
-    "ipa": "hɑu̯n",
-    "tengwar": "",
-    "cirth": ".cS@",
+    "ipa": "ˈpɛn.wɑ.lɑs",
+    "tengwar": "",
+    "cirth": "1zEcacf",
     "english": [
-      "calm (of sea)"
+      "calm (of sea)",
+      "wavelessness",
+      "calmness",
+      "stillness (of water)"
     ],
     "grammar": [
-      "noun",
-      "adjective"
+      "noun"
     ],
-    "inflection": {
-      "base": "haun",
-      "singular": "",
-      "plural": "hoen"
-    },
+    "inflection": null,
     "gender": "",
     "category": "geography",
     "ids_chapter": "the physical world",
@@ -17758,12 +17756,21 @@
     "eldamo_id": "",
     "etymology": {
       "root_refs": [
-        "khaw"
+        "pen",
+        "wol"
       ],
       "primitive": null,
       "development": [
         {
-          "form": "kʰawnā",
+          "form": "penwalāssē",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "542079381"
+        },
+        {
+          "form": "penwalassē",
           "eldamo_id": ""
         },
         {
@@ -17771,15 +17778,7 @@
           "eldamo_id": "2753394075"
         },
         {
-          "form": "kʰawna",
-          "eldamo_id": ""
-        },
-        {
-          "rule": ">",
-          "eldamo_id": "883570327"
-        },
-        {
-          "form": "xawna",
+          "form": "penwalasse",
           "eldamo_id": ""
         },
         {
@@ -17787,69 +17786,54 @@
           "eldamo_id": "813787869"
         },
         {
-          "form": "xawn",
+          "form": "penwalass",
           "eldamo_id": ""
         },
         {
           "rule": ">",
-          "eldamo_id": "4287595571"
+          "eldamo_id": "1742178057"
         },
         {
-          "form": "hawn",
+          "form": "penwalas",
           "eldamo_id": ""
         }
       ],
-      "elements": [
-        {
-          "form": "KHAW",
-          "gloss": "rest, lie at ease",
-          "type": "root"
-        },
-        {
-          "form": "-nā",
-          "gloss": "",
-          "type": "adjective suffix"
-        }
-      ],
-      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/?s=&i=%EA%9D%81aw.na%3A&off=PE%2C4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D#rule-1HWA3IR"
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=penwala%3Asse%3A&im=literal&off=4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D"
     },
     "cognates": {},
     "conjugation": null,
-    "confidence": 1,
+    "confidence": 0,
     "swadesh100": null,
     "swadesh207": null,
     "leipzig_jakarta": null,
-    "definition": "calm (of sea); (lit.) \"at rest\"",
-    "ids_code": "",
-    "conception": "",
-    "longman": "",
+    "definition": "calm (of sea), wavelessness, calmness, stillness (of water)",
+    "ids_code": "1.322",
+    "conception": "Key-2016-1310-950",
+    "longman": "maybe",
     "ref": "",
-    "notes": "Neologism for describing a sea with little wind or movement based on Russian спокойный and German ruhig, and modern interpretations of Latin languages of something at rest, calm, unmoving.",
+    "notes": "This neologism is an abstract noun derived from Neo-Sindarin penwal \"waveless, calm\", itself inspired by Ancient Greek ἀκύμαντος (akýmantos) \"waveless, calm\". The distinction between the tranquillity of the sea and the absence of wind also finds a precedent in Ancient Greek γαλήνη (galḗnē) \"calmness of the sea\" and νηνεμία (nēnemía) \"absence of wind\". I have employed the abstract nominal suffix -as, ultimately derived from ✶-ssē/-ssā, following the precedent of N. bregolas \"fierceness\" and thinnas \"shortness\". Like its adjectival counterpart, this word is conceived as a later innovation in the maritime vocabulary of the Falathrim, denoting the condition of a body of water whose surface is undisturbed by waves.",
     "references": [],
-    "hidden": "Longman has \"calm\"",
-    "last_modified": "2026-12-25"
+    "hidden": "pt: calmaria; Longman has \"calm\"",
+    "last_modified": "2026-12-26"
   },
   {
-    "uuid": "00A1496D-2491-4715-B1E3-78BA0192092B",
-    "id": "gwaemant",
+    "uuid": "E8B22233-D09B-4667-BA92-1973B2508585",
+    "id": "gwalebas",
     "mutation_marker": "",
-    "sindarin": "gwaemant",
+    "sindarin": "gwalebas",
     "spellings": [],
-    "ipa": "ˈɡʷɑɛ̯.mɑnt",
-    "tengwar": "",
-    "cirth": "ocz6c@8",
+    "ipa": "ˈɡʷɑ.lɛ.bɑs",
+    "tengwar": "",
+    "cirth": "ocaSl",
     "english": [
       "rough (of sea)",
-      "stormy"
+      "turbulence (of water)"
     ],
     "grammar": [
-      "adjective"
+      "noun"
     ],
-    "inflection": {
-      "base": "gwaemant",
-      "singular": "",
-      "plural": "gwaement"
-    },
+    "inflection": null,
     "gender": "",
     "category": "geography",
     "ids_chapter": "the physical world",
@@ -17860,133 +17844,29 @@
     "eldamo_id": "",
     "etymology": {
       "root_refs": [
-        "waa",
+        "wol",
         "kwa"
       ],
       "primitive": null,
-      "development": [
-        {
-          "form": "wagmēkwant",
-          "eldamo_id": ""
-        },
-        {
-          "rule": ">",
-          "eldamo_id": "171120983"
-        },
-        {
-          "form": "wagmēpant",
-          "eldamo_id": ""
-        },
-        {
-          "rule": ">",
-          "eldamo_id": "2753394075"
-        },
-        {
-          "form": "wagmepant",
-          "eldamo_id": ""
-        },
-        {
-          "rule": ">",
-          "eldamo_id": "1683955225"
-        },
-        {
-          "form": "wagmepantʰ",
-          "eldamo_id": ""
-        },
-        {
-          "rule": ">",
-          "eldamo_id": "883570327"
-        },
-        {
-          "form": "wagmepanθ",
-          "eldamo_id": ""
-        },
-        {
-          "rule": ">",
-          "eldamo_id": "2002760597"
-        },
-        {
-          "form": "gwagmepanθ",
-          "eldamo_id": ""
-        },
-        {
-          "rule": ">",
-          "eldamo_id": "1726791627"
-        },
-        {
-          "form": "gwaɣmepanθ",
-          "eldamo_id": ""
-        },
-        {
-          "rule": ">",
-          "eldamo_id": "539122737"
-        },
-        {
-          "form": "gwaimepanθ",
-          "eldamo_id": ""
-        },
-        {
-          "rule": ">",
-          "eldamo_id": "2240258959"
-        },
-        {
-          "form": "gwaimebanθ",
-          "eldamo_id": ""
-        },
-        {
-          "rule": ">",
-          "eldamo_id": "2749565259"
-        },
-        {
-          "form": "gwaimbanθ",
-          "eldamo_id": ""
-        },
-        {
-          "rule": ">",
-          "eldamo_id": "941153689"
-        },
-        {
-          "form": "gwaembanθ",
-          "eldamo_id": ""
-        },
-        {
-          "rule": ">",
-          "eldamo_id": "1531741019"
-        },
-        {
-          "form": "gwaembant",
-          "eldamo_id": ""
-        },
-        {
-          "rule": ">",
-          "eldamo_id": "868023175"
-        },
-        {
-          "form": "gwaemmant",
-          "eldamo_id": ""
-        },
-        {
-          "rule": ">",
-          "eldamo_id": "3689144303"
-        },
-        {
-          "form": "gwaemant",
-          "eldamo_id": ""
-        }
-      ],
+      "development": [],
       "elements": [
         {
-          "form": "wagmē",
-          "gloss": "storm",
+          "form": "gwâl",
+          "gloss": "wave",
           "type": "noun"
         },
         {
-          "form": "-kwā",
-          "gloss": "full",
+          "form": "-eb",
+          "gloss": "complete, full, whole",
+          "type": "suffix"
+        },
+        {
+          "form": "-as",
+          "gloss": "abstract noun",
           "type": "suffix"
         }
       ],
-      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/?s=&i=wag.me%3A.kwant&off=PE%2C4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D&on=14ZYNUV&mb=2TVPSN%3A0"
+      "quettamorphosis_url": ""
     },
     "cognates": {},
     "conjugation": null,
@@ -17994,15 +17874,223 @@
     "swadesh100": null,
     "swadesh207": null,
     "leipzig_jakarta": null,
-    "definition": "rough (of sea); stormy",
+    "definition": "rough (of sea), turbulence of the water",
     "ids_code": "1.323",
     "conception": "Key-2016-1310-948",
     "longman": "maybe",
     "ref": "",
-    "notes": "Neologism for describing a rough sea, based on Russian бурный, German stürmisch and Portuguese tempestuoso. Literally \"stormy\", or \"storm-full\".",
+    "notes": "This neologism is an abstract noun derived from Neo-Sindarin gwaleb \"rough, full of waves\", itself inspired by Latin undōsus \"full of waves, billowy\" and Ancient Greek πολυκύμων (polykýmōn) \"swelling with many waves\". I have employed the abstract nominal suffix -as, ultimately derived from ✶-ssē/-ssā, following the precedent of N. bregolas \"fierceness\" and thinnas \"shortness\". Like its adjectival counterpart, I envisage this word as a later innovation in the maritime vocabulary of the Falathrim, following the independent development of ancestral ✶wolā into gwâl \"wave\". It denotes the condition of a sea agitated by numerous or substantial waves, irrespective of the presence of a storm, and forms a semantic counterpart to penwalas \"calmness of the sea\".",
     "references": [],
-    "hidden": "Longman has \"rough\"",
-    "last_modified": "2026-12-25"
+    "hidden": "pt: agitação; Longman has \"rough\"",
+    "last_modified": "2026-12-26"
+  },
+  {
+    "uuid": "90711BBA-1DAD-4AA7-A7A9-6D870020E3AD",
+    "id": "penwal",
+    "mutation_marker": "",
+    "sindarin": "penwal",
+    "spellings": [],
+    "ipa": "ˈpɛn.wɑl",
+    "tengwar": "",
+    "cirth": "1zEca",
+    "english": [
+      "waveless",
+      "calm"
+    ],
+    "grammar": [
+      "adjective"
+    ],
+    "inflection": {
+      "base": "penwal",
+      "singular": "",
+      "plural": "penwail"
+    },
+    "gender": "",
+    "category": "condition",
+    "ids_chapter": "condition",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "pen",
+        "wol"
+      ],
+      "primitive": null,
+      "development": [
+        {
+          "form": "penwalā",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2753394075"
+        },
+        {
+          "form": "penwala",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "813787869"
+        },
+        {
+          "form": "penwal",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=penwala%3A&im=literal&off=4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D"
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "waveless, calm",
+    "ids_code": "",
+    "conception": "",
+    "longman": "maybe",
+    "ref": "",
+    "notes": "This neologism is inspired by Ancient Greek ἀκύμαντος (akýmantos) \"waveless, calm\", employing the privative prefix ἀ- in a formation related to κῦμα \"wave\". I have followed the same reasoning by combining S. pen- \"without, lacking\" (PE17/144-145) with Neo-Sindarin gwâl \"wave\". The construction follows the precedent of pen-adar \"fatherless\" and pen-bed \"unpronounceable\", the latter demonstrating soft mutation. The development of gwâl into -wal involves the regular lenition of gw- to w- and the shortening of the vowel in composition, comparable to tâl \"foot\" becoming -dal in Celebrindal \"Silver-foot\". I envisage this as a later Sindarin formation, possibly originating among the Falathrim of Beleriand, the first mariners and shipbuilders of Middle-earth under Círdan. This would allow the independent development of ✶wolā into gwâl before the introduction of the privative prefix, preserving the distinction between a waveless sea and windless weather.",
+    "references": [],
+    "hidden": "pt: calmo",
+    "last_modified": "2026-12-26"
+  },
+  {
+    "uuid": "F72DC27B-EB76-4B16-A8C9-2A626D56C506",
+    "id": "gwaleb",
+    "mutation_marker": "",
+    "sindarin": "gwaleb",
+    "spellings": [],
+    "ipa": "ˈɡʷɑ.lɛb",
+    "tengwar": "",
+    "cirth": "ocaz2",
+    "english": [
+      "rough",
+      "billowy",
+      "turbulent"
+    ],
+    "grammar": [
+      "adjective"
+    ],
+    "inflection": {
+      "base": "gwaleb",
+      "singular": "",
+      "plural": "gwelib"
+    },
+    "gender": "",
+    "category": "condition",
+    "ids_chapter": "condition",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "wol",
+        "kwa"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [
+        {
+          "form": "gwâl",
+          "gloss": "wave",
+          "type": "noun"
+        },
+        {
+          "form": "-eb",
+          "gloss": "complete, full, whole",
+          "type": "suffix"
+        }
+      ],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "rough, billowy, turbulent",
+    "ids_code": "",
+    "conception": "",
+    "longman": "maybe",
+    "ref": "",
+    "notes": "This neologism is inspired by Latin undōsus \"full of waves, billowy\", from unda \"wave\" and the suffix -ōsus denoting abundance, as well as Ancient Greek πολυκύμων (polykýmōn) \"swelling with many waves\", from πολυ- \"many\" and κῦμα \"wave\". The latter provides a particularly interesting counterpart to the Greek ἀκύμαντος \"waveless\", which inspired Neo-Sindarin penwal. I have combined Neo-Sindarin gwâl \"wave\" with the adjectival suffix -eb, derived from ✶-ikwā \"-ful\", ultimately associated with √KWA \"complete, full, whole\" (WJ/412, 415). This construction follows the precedent of S. aglareb \"glorious\", from ✶aklari(n)kwā \"full of glory\" (PE17/24). Like penwal, I envisage this adjective as a later innovation among the Falathrim, the coastal Sindar under Círdan, following the independent development of ancestral ✶wolā into gwâl. The word describes a sea characterised by abundant or turbulent waves, irrespective of whether a storm is present.",
+    "references": [],
+    "hidden": "pt: agitado",
+    "last_modified": "2026-12-26"
+  },
+  {
+    "uuid": "20D2DDE3-F73B-4DC5-A492-E6D241B3059A",
+    "id": "gwalui",
+    "mutation_marker": "",
+    "sindarin": "gwalui",
+    "spellings": [],
+    "ipa": "ˈɡʷɑ.lui̯",
+    "tengwar": "",
+    "cirth": "ocaSl",
+    "english": [
+      "undulating",
+      "wave-like"
+    ],
+    "grammar": [
+      "adjective"
+    ],
+    "inflection": {
+      "base": "gwalui",
+      "singular": "",
+      "plural": "gwelui"
+    },
+    "gender": "",
+    "category": "traits",
+    "ids_chapter": "traits",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [
+        "wol"
+      ],
+      "primitive": null,
+      "development": [],
+      "elements": [
+        {
+          "form": "gwâl",
+          "gloss": "wave",
+          "type": "noun"
+        },
+        {
+          "form": "-ui",
+          "gloss": "having quality",
+          "type": "suffix"
+        }
+      ],
+      "quettamorphosis_url": ""
+    },
+    "cognates": {},
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "undulating, wave-like",
+    "ids_code": "",
+    "conception": "",
+    "longman": "false",
+    "ref": "",
+    "notes": "This neologism follows the widespread metaphorical extension of words denoting waves to describe objects or surfaces resembling their shape, as exemplified by English wavy and Portuguese ondulado, both of which may describe such things as hair or terrain. I have combined Neo-Sindarin gwâl \"wave\" with the adjectival suffix -ui, glossed by Tolkien as \"-ful\" and \"having quality\" (PE17/87, 144, 173). A particularly useful precedent is S. hithui \"misty\", derived from hîth \"mist\", illustrating the shortening of a monosyllabic long vowel upon suffixation. I envisage this word as a later Sindarin formation, possibly originating among the Falathrim and subsequently acquiring a broader descriptive meaning among other Sindarin-speaking communities. Whereas gwaleb denotes an abundance of waves, gwalui is intended to describe something resembling waves in appearance, shape or movement.",
+    "references": [],
+    "hidden": "pt: ondulado",
+    "last_modified": "2026-12-26"
   },
   {
     "uuid": "26827AC3-50B0-4629-941D-B87F3C4FD225",
