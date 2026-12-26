@@ -26865,6 +26865,104 @@
     "last_modified": "2026-12-25"
   },
   {
+    "uuid": "A8C9913D-30B4-46B8-83B0-AF9A2B413E6E",
+    "id": "gwal",
+    "mutation_marker": "",
+    "sindarin": "gwâl",
+    "spellings": [],
+    "ipa": "ɡʷɑːl",
+    "tengwar": "",
+    "cirth": "ova",
+    "english": [
+      "wave"
+    ],
+    "grammar": [
+      "noun"
+    ],
+    "inflection": {
+      "base": "gwâl",
+      "singular": "",
+      "plural": "gwail"
+    },
+    "gender": "",
+    "category": "geography",
+    "ids_chapter": "the physical world",
+    "type": "neologism",
+    "source": "Celephinnel",
+    "status": "",
+    "noldorin_form": "",
+    "eldamo_id": "",
+    "etymology": {
+      "root_refs": [],
+      "primitive": null,
+      "development": [
+        {
+          "form": "wolā",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1475928117"
+        },
+        {
+          "form": "walā",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2753394075"
+        },
+        {
+          "form": "wala",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "2002760597"
+        },
+        {
+          "form": "gwala",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "813787869"
+        },
+        {
+          "form": "gwal",
+          "eldamo_id": ""
+        },
+        {
+          "rule": ">",
+          "eldamo_id": "1053424933"
+        },
+        {
+          "form": "gwāl",
+          "eldamo_id": ""
+        }
+      ],
+      "elements": [],
+      "quettamorphosis_url": "https://quettamorphosis.elvish.nz/index.html?s=&i=wola%3A&im=literal&off=4YMLLL%2CD4SY8V%2CLB2XLT%2CPCIKVX%2CT2LWVF%2CT65GEJ%2CTK6XCF%2C14ZYNUV%2C16HSN5B%2C1DM4ETD%2C1DM4ETE%2C1HVL2UT%2C1RZ3P2T%2C1X9M9DD%2C1XN4L2D"
+    },
+    "cognates": {
+      "telerin": "vola"
+    },
+    "conjugation": null,
+    "confidence": 0,
+    "swadesh100": null,
+    "swadesh207": null,
+    "leipzig_jakarta": null,
+    "definition": "",
+    "ids_code": "1.350",
+    "conception": "Key-2016-1310-940",
+    "longman": "true",
+    "ref": "",
+    "notes": "This neologism is based on Telerin vola \"a roller, long wave\" (PM/357), mentioned by Tolkien in connection with the name of Olwë, whose alternative Telerin name Volwë derives from ✶Wolwē. Following Fiona Jallings' proposal of Neo-Sindarin gôl, I have adopted the same reconstructed primitive form ✶wolā. However, Tolkien explicitly described the development of stressed wo into wa in prehistoric Sindarin (PE19/106, WJ/367), which would suggest gwâl as the expected outcome. I propose extending its meaning to waves in general, reserving N. falf \"foam, breaker\" (Ety/PHAL) and S. faloth \"a large foamy wave\" (PE17/18) for waves characterised by breaking or foaming.",
+    "references": [],
+    "hidden": "",
+    "last_modified": "2026-12-26"
+  },
+  {
     "uuid": "BF24F2EC-4AA0-4569-8D7F-1C74A67E28FB",
     "id": "taw",
     "mutation_marker": "",
@@ -28218,7 +28316,7 @@
       "PM/358"
     ],
     "hidden": "",
-    "last_modified": "2026-12-25"
+    "last_modified": "2026-12-26"
   },
   {
     "uuid": "91850CD0-31CB-4BFF-B7A5-56D79165044B",
