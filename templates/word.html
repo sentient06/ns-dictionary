@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{sindarin}} — NS Dictionary</title>
+  <meta name="description" content="{{meta_description}}">
+  <link rel="canonical" href="{{canonical_url}}">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="{{sindarin}} — NS Dictionary">
+  <meta property="og:description" content="{{meta_description}}">
+  <meta property="og:url" content="{{canonical_url}}">
+  <meta property="og:site_name" content="NS Dictionary">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="{{sindarin}} — NS Dictionary">
+  <meta name="twitter:description" content="{{meta_description}}">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="stylesheet" href="{{root}}css/style.css">
+  <link rel="stylesheet" href="{{root}}css/tengwar.css">
+  <link rel="stylesheet" href="{{root}}css/cirth.css">
+</head>
+<body>
+  <header class="site-header">
+    <span class="site-title-wrapper">
+      <a href="{{root}}index.html" class="site-title tengwar">
+        
+      </a>
+      <span>NS Dictionary</span>
+    </span>
+    <form class="head-search" action="{{root}}search.html" method="get" role="search">
+      <input type="search" name="q" placeholder="Look up" autocomplete="off" spellcheck="false" aria-label="Look up a word" enterkeyhint="search">
+      <div class="lookup-panel" hidden></div>
+    </form>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
+    <label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle navigation">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" width="1.4rem" height="1.4rem">
+        <line x1="3" y1="6" x2="21" y2="6"/>
+        <line x1="3" y1="12" x2="21" y2="12"/>
+        <line x1="3" y1="18" x2="21" y2="18"/>
+      </svg>
+    </label>
+    <nav class="site-nav">
+      <a href="{{root}}sindarin-english.html">Sindarin - English</a>
+      <a href="{{root}}english-sindarin.html">English - Sindarin</a>
+      <a href="{{root}}by-grammar.html">By Grammar</a>
+      <a href="{{root}}by-category.html">By Category</a>
+      <a href="{{root}}search.html">Search</a>
+    </nav>
+  </header>
+
+  <main class="main-content">
+    <article class="word-page">
+      <header class="word-header">
+        <h1 class="word-sindarin">{{sindarin}}{{#mutation_marker}} <span class="mutation-marker">[{{mutation_marker}}]</span>{{/mutation_marker}}</h1>
+        {{#tengwar}}
+        <div class="word-scripts">
+          <span class="tengwar">{{tengwar}}</span>
+          {{#cirth}}<span class="cirth">{{cirth}}</span>{{/cirth}}
+        </div>
+        {{/tengwar}}
+        {{^tengwar}}{{#cirth}}
+        <div class="word-scripts"><span class="cirth">{{cirth}}</span></div>
+        {{/cirth}}{{/tengwar}}
+        <div class="word-ipa">{{ipa}}</div>
+        {{#has_alt_spellings}}
+        <div class="word-alt-spellings">
+          {{#alt_spellings}}<span class="spelling-variant"><span class="label">{{dialect_label}}</span> {{form}}</span>{{/alt_spellings}}
+        </div>
+        {{/has_alt_spellings}}
+      </header>
+
+      {{#senses}}
+      <div class="word-sense">
+        <p class="sense-line">
+          {{#sense_number}}<span class="sense-num">{{sense_number}}</span>{{/sense_number}}
+          {{#grammar}}<span class="word-grammar">{{grammar}}</span>{{/grammar}}
+          <span class="word-gloss">{{english_joined}}</span>
+        </p>
+        {{#show_definition}}<p class="word-definition">{{definition}}</p>{{/show_definition}}
+
+        {{#has_inflection}}
+        <div class="word-inflection">
+          {{#inflection_entries}}<span class="inflection-entry"><span class="inflection-label">{{inflection_label}}</span> {{inflection_form}}</span>{{/inflection_entries}}
+        </div>
+        {{/has_inflection}}
+
+        <div class="word-type-source">{{type_source_text}}</div>
+
+        {{#acceptance}}
+        <section class="community-acceptance" data-acceptance-level="{{acceptance.level}}" data-acceptance-label="{{acceptance.label}}">
+          <span class="acceptance-stars" aria-hidden="true">{{acceptance.stars}}</span>
+          <span class="acceptance-value">{{acceptance.level}}/{{acceptance.maximum}} — {{acceptance.label}}</span>
+        </section>
+        {{/acceptance}}
+
+        <div class="word-tags">
+          {{#status_label}}<span class="tag tag--{{status}}">{{status_label}}</span>{{/status_label}}
+          {{#category}}<span class="tag">{{category_label}}</span>{{/category}}
+          {{#in_swadesh100}}<span class="tag tag--list">Swadesh 100</span>{{/in_swadesh100}}
+          {{#in_swadesh207}}<span class="tag tag--list">Swadesh 207</span>{{/in_swadesh207}}
+          {{#in_leipzig}}<span class="tag tag--list">Leipzig–Jakarta</span>{{/in_leipzig}}
+          {{#longman_true}}<span class="tag tag--longman">Longman</span>{{/longman_true}}
+          {{#longman_maybe}}<span class="tag tag--longman">Longman?</span>{{/longman_maybe}}
+        </div>
+
+        {{#has_catalogue}}
+        <p class="catalogue-line">
+          {{#ids_href}}<a href="{{ids_href}}" class="external-link" target="_blank" rel="noopener">IDS {{ids_code}}</a>{{/ids_href}}
+          {{#conception_href}}<a href="{{conception_href}}" class="external-link" title="{{conception}}" target="_blank" rel="noopener">Concepticon</a>{{/conception_href}}
+          {{#ref_href}}<a href="{{ref_href}}" class="external-link" target="_blank" rel="noopener">Neologism source</a>{{/ref_href}}
+          {{#ref_text}}<span class="catalogue-note">Source: {{ref_text}}</span>{{/ref_text}}
+        </p>
+        {{/has_catalogue}}
+
+        {{#noldorin_form}}
+        <section class="word-section">
+          <h3>Noldorin Form</h3>
+          <div class="noldorin-form">
+            Original Noldorin: <em class="noldorin-word">{{noldorin_form}}</em>
+          </div>
+        </section>
+        {{/noldorin_form}}
+
+        {{#has_etymology_section}}
+        <section class="word-section">
+          <h3>Etymology</h3>
+          {{#has_roots}}
+          <div class="etymology-roots">
+            {{#resolved_roots}}
+            <div class="etymology-chain">
+              Root: {{#eldamo_id}}<a href="https://eldamo.org/content/words/word-{{eldamo_id}}.html" class="etymology-root" target="_blank" rel="noopener">√{{form}}</a>{{/eldamo_id}}{{^eldamo_id}}<span class="etymology-root">√{{form}}</span>{{/eldamo_id}}
+              <span class="etymology-root-gloss">"{{gloss}}"</span>
+            </div>
+            {{/resolved_roots}}
+          </div>
+          {{/has_roots}}
+          {{#has_primitive}}
+          <div class="etymology-chain">Primitive Eldarin: {{#primitive_eldamo_id}}<a href="https://eldamo.org/content/words/word-{{primitive_eldamo_id}}.html" target="_blank" rel="noopener"><em>✶{{primitive_form}}</em></a>{{/primitive_eldamo_id}}{{^primitive_eldamo_id}}<em>✶{{primitive_form}}</em>{{/primitive_eldamo_id}}</div>
+          {{/has_primitive}}
+          {{#has_development}}
+          <div class="etymology-chain development-chain">
+            {{{development_html}}}{{#etymology.quettamorphosis_url}}
+            <span class="quettamorphosis">
+              <a href="{{etymology.quettamorphosis_url}}" class="external-link" target="_blank" rel="noopener">
+                <img src="/img/quettamorphosis.png" alt="View phonetic development in Quettamorphosis" />
+              </a>
+            </span>{{/etymology.quettamorphosis_url}}
+          </div>
+          {{/has_development}}
+          {{#has_elements}}
+          <h4>Elements</h4>
+          <ul class="etymology-elements">
+            {{#etymology.elements}}
+            <li>
+              <span class="element-form">{{form}}</span>
+              <span class="element-gloss">{{gloss}}</span>
+              <span class="element-type">{{type}}</span>
+            </li>
+            {{/etymology.elements}}
+          </ul>
+          {{/has_elements}}
+        </section>
+        {{/has_etymology_section}}
+
+        {{#has_cognates}}
+        <section class="word-section">
+          <h3>Cognates</h3>
+          <table class="cognate-table">
+            {{#cognates_list}}
+            <tr>
+              <td>{{language}}</td>
+              <td><em>{{form}}</em></td>
+            </tr>
+            {{/cognates_list}}
+          </table>
+        </section>
+        {{/has_cognates}}
+
+        {{#has_references_section}}
+        <section class="word-section">
+          <h3>References</h3>
+          {{#eldamo_id}}
+          <p><a href="https://eldamo.org/content/words/word-{{eldamo_id}}.html" class="external-link" target="_blank" rel="noopener">View on Eldamo</a></p>
+          {{/eldamo_id}}
+          {{#has_references}}
+          <p class="word-notes">Sources: {{references_joined}}</p>
+          {{/has_references}}
+        </section>
+        {{/has_references_section}}
+
+        {{#notes}}
+        <section class="word-section">
+          <h3>Notes</h3>
+          <div class="word-notes">{{{notes_html}}}</div>
+        </section>
+        {{/notes}}
+
+        {{#acceptance}}
+        <section class="community-acceptance" data-acceptance-level="{{acceptance.level}}" data-acceptance-label="{{acceptance.label}}">
+          <h3>Community acceptance</h3>
+          <!-- <span class="acceptance-stars" aria-hidden="true">{{acceptance.stars}}</span> -->
+          <span class="acceptance-value">{{acceptance.label}}</span>
+          <p>{{acceptance.description}}</p>
+          <p>The stars describe community reception as estimated by the editor, not linguistic quality.</p>
+          <a href="{{root}}why.html#community-acceptance">How are these ratings determined?</a>
+        </section>
+        {{/acceptance}}
+        {{^acceptance}}
+        <section class="community-acceptance" data-acceptance-label="{{unrated.label}}">
+          <h3>Community acceptance</h3>
+          <span class="acceptance-value">{{unrated.label}}</span>
+          <p>{{unrated.description}}</p>
+          <a href="{{root}}why.html#community-acceptance">How are these ratings determined?</a>
+        </section>
+        {{/acceptance}}
+      </div>
+      {{/senses}}
+
+      {{#has_conjugation}}
+      <section class="word-section">
+        <h3>Conjugation</h3>
+        <div class="conjugation-info">
+          <span class="tag">{{conjugation.class}}</span>
+          {{#conjugation.irregular}}<span class="tag tag--experimental">irregular</span>{{/conjugation.irregular}}
+        </div>
+
+        {{#has_conjugation_tenses}}
+        <div class="conjugation-tenses">
+          {{#conjugation_tenses}}
+          <div class="conjugation-tense-block">
+            <h4 class="conjugation-tense-heading">{{tense_label}}</h4>
+            <table class="conjugation-table">
+              <thead>
+                <tr>
+                  <th>Person</th>
+                  <th>Form</th>
+                </tr>
+              </thead>
+              <tbody>
+                {{#persons}}
+                <tr>
+                  <td>{{person_label}}</td>
+                  <td><em>{{form}}</em></td>
+                </tr>
+                {{/persons}}
+              </tbody>
+            </table>
+          </div>
+          {{/conjugation_tenses}}
+        </div>
+        {{/has_conjugation_tenses}}
+
+        {{#has_conjugation_forms}}
+        <div class="conjugation-forms-block">
+          <h4 class="conjugation-tense-heading">Other Forms</h4>
+          <table class="conjugation-table">
+            <thead>
+              <tr>
+                <th>Form</th>
+                <th>Sindarin</th>
+              </tr>
+            </thead>
+            <tbody>
+              {{#conjugation_forms}}
+              <tr>
+                <td>{{form_label}}</td>
+                <td><em>{{form}}</em></td>
+              </tr>
+              {{/conjugation_forms}}
+            </tbody>
+          </table>
+        </div>
+        {{/has_conjugation_forms}}
+      </section>
+      {{/has_conjugation}}
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    NS Dictionary — A Neo-Sindarin Lexicon · Not affiliated with the Tolkien Estate
+    <div class="footer-updated">Entry last modified {{last_modified}}</div>
+  </footer>
+  <script src="{{root}}js/dictionary.js" data-lexicon="/lexicon.json?v={{lexicon_v}}"></script>
+</body>
+</html>

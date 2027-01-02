@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Search — NS Dictionary</title>
+  <meta name="description" content="Search the Neo-Sindarin dictionary. Find Elvish words by Sindarin or English, and preview the entry before opening it.">
+  <link rel="canonical" href="https://sindarin.dictionary.elvish.nz/search.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Search — NS Dictionary">
+  <meta property="og:description" content="Search the Neo-Sindarin dictionary. Find Elvish words by Sindarin or English, and preview the entry before opening it.">
+  <meta property="og:url" content="https://sindarin.dictionary.elvish.nz/search.html">
+  <meta property="og:site_name" content="NS Dictionary">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Search — NS Dictionary">
+  <meta name="twitter:description" content="Search the Neo-Sindarin dictionary. Find Elvish words by Sindarin or English, and preview the entry before opening it.">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/tengwar.css">
+  <link rel="stylesheet" href="css/cirth.css">
+</head>
+<body>
+  <header class="site-header">
+    <span class="site-title-wrapper">
+      <a href="index.html" class="site-title tengwar">
+        
+      </a>
+      <span>NS Dictionary</span>
+    </span>
+    <form class="head-search" action="search.html" method="get" role="search">
+      <input type="search" name="q" placeholder="Look up" autocomplete="off" spellcheck="false" aria-label="Look up a word" enterkeyhint="search">
+      <div class="lookup-panel" hidden></div>
+    </form>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
+    <label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle navigation">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" width="1.4rem" height="1.4rem">
+        <line x1="3" y1="6" x2="21" y2="6"/>
+        <line x1="3" y1="12" x2="21" y2="12"/>
+        <line x1="3" y1="18" x2="21" y2="18"/>
+      </svg>
+    </label>
+    <nav class="site-nav">
+      <a href="sindarin-english.html">Sindarin - English</a>
+      <a href="english-sindarin.html">English - Sindarin</a>
+      <a href="by-grammar.html">By Grammar</a>
+      <a href="by-category.html">By Category</a>
+      <a href="search.html">Search</a>
+    </nav>
+  </header>
+  <main class="main-content" id="search-app">
+    <h1 class="page-title">Search</h1>
+    <input type="search" class="search-box" id="q" placeholder="Look up a word…" autocomplete="off" spellcheck="false" autofocus>
+    <div class="search-hint">Matches ignore accents. A pattern such as <code>^gal</code>, <code>th[aeiou]n</code>, or <code>tree|wood</code> is treated as a regular expression.</div>
+    <div class="search-field-toggle">
+      Search in:
+      <label><input type="checkbox" id="fSin" checked> Sindarin</label>
+      <label><input type="checkbox" id="fEng" checked> English</label>
+      <label><input type="checkbox" id="fRoot"> Roots</label>
+      <label><input type="checkbox" id="fNotes"> Notes</label>
+      <label><input type="checkbox" id="fCat" checked> IDS &amp; Concepticon</label>
+    </div>
+    <div class="search-filters">
+      <label class="filter-field"><span class="filter-label">Type</span>
+      <select id="fType">
+        <option value="">All</option>
+        <option value="attested">Attested</option>
+        <option value="restored">Restored</option>
+        <option value="reconstructed">Reconstructed</option>
+        <option value="neologism">Neologism</option>
+        <option value="!neologism">Exclude neologisms</option>
+      </select></label>
+      <label class="filter-field"><span class="filter-label">Grammar</span>
+      <select id="fGram">
+        <option value="">All</option>
+      </select></label>
+      <span class="filter-field">
+      <label class="filter-field"><span class="filter-label">Community acceptance</span>
+      <select id="fConf">
+        <option value="">All</option>
+        {{#levels}}
+        <option value="{{level}}">{{level}} — {{label}}</option>
+        {{/levels}}
+        <option value="3+">3 or higher</option>
+        <option value="unrated">{{unrated.label}}</option>
+      </select></label>
+      <a href="why.html#community-acceptance">What does this mean?</a>
+      </span>
+      <label class="filter-field"><span class="filter-label">Longman</span>
+      <select id="fLongman">
+        <option value="">All</option>
+        <option value="true">In the list</option>
+        <option value="maybe">Maybe</option>
+        <option value="listed">In the list or maybe</option>
+        <option value="false">Not in the list</option>
+      </select></label>
+    </div>
+    <div id="error" class="search-error"></div>
+    <div id="status" class="search-status"></div>
+    <div id="results" class="preview-list"></div>
+  </main>
+  <footer class="site-footer">
+    NS Dictionary — A Neo-Sindarin Lexicon · Not affiliated with the Tolkien Estate
+    <div class="footer-updated">Last updated {{build_date}}</div>
+  </footer>
+  <script src="js/dictionary.js" data-lexicon="/lexicon.json?v={{lexicon_v}}"></script>
+</body>
+</html>

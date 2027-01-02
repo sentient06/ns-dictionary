@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NS Dictionary — A Neo-Sindarin Lexicon</title>
+  <meta name="description" content="A comprehensive Neo-Sindarin dictionary with {{word_count}} entries. Browse Sindarin–English and English–Sindarin word lists, explore etymology, and search the lexicon.">
+  <link rel="canonical" href="https://sindarin.dictionary.elvish.nz/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="NS Dictionary — A Neo-Sindarin Lexicon">
+  <meta property="og:description" content="A comprehensive Neo-Sindarin dictionary with {{word_count}} entries. Browse, search, and explore Tolkien's Elvish language.">
+  <meta property="og:url" content="https://sindarin.dictionary.elvish.nz/">
+  <meta property="og:site_name" content="NS Dictionary">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="NS Dictionary — A Neo-Sindarin Lexicon">
+  <meta name="twitter:description" content="A comprehensive Neo-Sindarin dictionary with {{word_count}} entries. Browse, search, and explore Tolkien's Elvish language.">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/tengwar.css">
+  <link rel="stylesheet" href="css/cirth.css">
+</head>
+<body>
+  <header class="site-header">
+    <span class="site-title-wrapper">
+      <a href="index.html" class="site-title tengwar">
+        
+      </a>
+      <span>NS Dictionary</span>
+    </span>
+    <form class="head-search" action="search.html" method="get" role="search">
+      <input type="search" name="q" placeholder="Look up" autocomplete="off" spellcheck="false" aria-label="Look up a word" enterkeyhint="search">
+      <div class="lookup-panel" hidden></div>
+    </form>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
+    <label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle navigation">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" width="1.4rem" height="1.4rem">
+        <line x1="3" y1="6" x2="21" y2="6"/>
+        <line x1="3" y1="12" x2="21" y2="12"/>
+        <line x1="3" y1="18" x2="21" y2="18"/>
+      </svg>
+    </label>
+    <nav class="site-nav">
+      <a href="sindarin-english.html">Sindarin - English</a>
+      <a href="english-sindarin.html">English - Sindarin</a>
+      <a href="by-grammar.html">By Grammar</a>
+      <a href="by-category.html">By Category</a>
+      <a href="search.html">Search</a>
+    </nav>
+  </header>
+  <main class="main-content">
+    <h1 class="page-title">The Sindarin Supply Wordbook</h1>
+    <form class="lookup home-lookup" action="search.html" method="get" role="search">
+      <label for="home-q">Look up a word</label>
+      <input id="home-q" type="search" name="q" placeholder="Sindarin or English" autocomplete="off" spellcheck="false">
+      <div class="lookup-panel" hidden></div>
+    </form>
+    <p>A Neo-Sindarin lexicon containing <strong>{{word_count}}</strong> entries.</p>
+    <p style="margin-top:1rem">
+      This site is intended to serve as a comprehensive dictionary of words that can be used for Neo-Sindarin compositions.
+    </p>
+    <p>
+      The dictionary contains not only words attested by Tolkien, but neologisms, coined words and phrases, crafted from Primitive Eldarin, Noldorin, Gnomish, and Quenya, tagged with perceived level of acceptance and source (when extant), cognates, phonetic development references, logical structure, and added comments.
+    </p>
+    <p>
+      <strong>Community acceptance</strong> records my assessment of how other people in the Neo-Sindarin community have received a proposal. The scale runs from 0 to 5. Zero means I have no record of substantive independent human review. It does not mean the proposal was rejected. The rating says nothing about linguistic correctness or whether Tolkien used the word. See the sources and notes to assess the derivation. <a href="why.html#community-acceptance">How community acceptance ratings work</a>.
+    </p>
+    <p>
+      The words chosen to make into this dictionary prioritise cross-language wordlists, like the Swadesh lists, the Leipzig-Jakarta, the Longman Defining Vocabulary, the Intercontinental Dictionary Series (IDS), and others. These are meant to cover most of the essential human vocabulary, and it is my personal belief that the majority of the words in these lists need to be represented in this dictionary as single lexical items.
+    </p>
+    <p>
+      Most neologisms are based on existing etymological concepts. When possible, inspirational real-life equivalents are provided. The same standard serves for the absence of certain neologisms. If I think they are too arbitrary or lack etymological basis, they might be ommited from the list.
+    </p>
+    <p>
+      Neologisms may change with time based on feedback. Keep an eye on the words you use.
+    </p>
+    <p>
+      You can find more information about how the dictionary is populated in the <a href="why.html">why</a> page.
+    </p>
+    <p>
+      Celephinnel
+    </p>
+    <div class="drop-nav">
+      <a href="sindarin-english.html">Sindarin → English</a>
+      <a href="english-sindarin.html">English → Sindarin</a>
+      <a href="by-grammar.html">By Grammar</a>
+      <a href="by-category.html">By Category</a>
+      <a href="search.html">Search</a>
+    </div>
+    <div class="drop-nav">
+      <a href="why.html">Why</a>
+      <a href="swadesh-100.html" class="drop-nav--accent">Swadesh 100</a>
+      <a href="swadesh-207.html" class="drop-nav--accent">Swadesh 207</a>
+      <a href="leipzig-jakarta.html" class="drop-nav--accent">Leipzig-Jakarta</a>
+    </div>
+  </main>
+  <footer class="site-footer">
+    NS Dictionary — A Neo-Sindarin Lexicon · Not affiliated with the Tolkien Estate
+    <div class="footer-updated">Last updated {{build_date}}</div>
+  </footer>
+  <script src="js/dictionary.js" data-lexicon="/lexicon.json?v={{lexicon_v}}"></script>
+</body>
+</html>

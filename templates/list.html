@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{page_title}} — NS Dictionary</title>
+  <meta name="description" content="{{meta_description}}">
+  <link rel="canonical" href="{{canonical_url}}">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{page_title}} — NS Dictionary">
+  <meta property="og:description" content="{{meta_description}}">
+  <meta property="og:url" content="{{canonical_url}}">
+  <meta property="og:site_name" content="NS Dictionary">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="{{page_title}} — NS Dictionary">
+  <meta name="twitter:description" content="{{meta_description}}">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="stylesheet" href="{{root}}css/style.css">
+  <link rel="stylesheet" href="{{root}}css/tengwar.css">
+  <link rel="stylesheet" href="{{root}}css/cirth.css">
+</head>
+<body>
+  <header class="site-header">
+    <span class="site-title-wrapper">
+      <a href="{{root}}index.html" class="site-title tengwar">
+        
+      </a>
+      <span>NS Dictionary</span>
+    </span>
+    <form class="head-search" action="{{root}}search.html" method="get" role="search">
+      <input type="search" name="q" placeholder="Look up" autocomplete="off" spellcheck="false" aria-label="Look up a word" enterkeyhint="search">
+      <div class="lookup-panel" hidden></div>
+    </form>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
+    <label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle navigation">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" width="1.4rem" height="1.4rem">
+        <line x1="3" y1="6" x2="21" y2="6"/>
+        <line x1="3" y1="12" x2="21" y2="12"/>
+        <line x1="3" y1="18" x2="21" y2="18"/>
+      </svg>
+    </label>
+    <nav class="site-nav">
+      <a href="{{root}}sindarin-english.html">Sindarin - English</a>
+      <a href="{{root}}english-sindarin.html">English - Sindarin</a>
+      <a href="{{root}}by-grammar.html">By Grammar</a>
+      <a href="{{root}}by-category.html">By Category</a>
+      <a href="{{root}}search.html">Search</a>
+    </nav>
+  </header>
+
+  <main class="main-content">
+    <h1 class="page-title">{{page_title}}</h1>
+    {{#page_subtitle}}<p class="page-subtitle">{{page_subtitle}}</p>{{/page_subtitle}}
+    {{#page_description}}
+    <p class="page-description">
+      {{page_description}}{{#page_comment}}<br>{{page_comment}}{{/page_comment}}
+    </p>
+    {{/page_description}}
+    {{^page_description}}{{#page_comment}}
+    <p class="page-description">{{page_comment}}</p>
+    {{/page_comment}}{{/page_description}}
+
+    <p class="acceptance-key">
+      Stars show <a href="{{root}}why.html#community-acceptance">community acceptance</a>: the editor’s estimate, from 0 to 5, of how other people have received a proposal. Zero means unreviewed, not rejected. Entries without stars are unrated.
+    </p>
+
+    {{#has_letter_nav}}
+    <nav class="letter-nav">
+      {{#letters}}
+      <a href="#category-{{letter}}">{{letter}}</a>
+      {{/letters}}
+    </nav>
+    {{/has_letter_nav}}
+    {{#has_drop_nav}}
+    <nav class="drop-nav">
+      <label>
+        Jump to:
+      </label>
+      <select onchange="window.location.hash = this.value">
+        {{#categories}}
+        <option value="#category-{{encoded}}">{{category}}</option>
+        {{/categories}}
+      </select>
+    </nav>
+    {{/has_drop_nav}}
+
+    {{#sections}}
+    <section class="letter-section" id="category-{{section_id}}">
+      <h2 class="letter-heading">{{section_title}}</h2>
+      <a href="" class="top-link" onclick="window.location.hash = ''; history.pushState('', document.title, window.location.pathname + window.location.search); return false;">Top</a>
+      <ul class="word-list">
+        {{#words}}
+        <li class="dict-line">
+          {{#rank}}<span class="word-entry-rank">{{rank}}.</span>{{/rank}}
+          <a href="{{root}}words/{{id}}.html" class="dict-head" data-entry="{{id}}">{{primary}}</a>
+          {{#acceptance}}<span class="acceptance-stars" aria-hidden="true">{{acceptance.stars}}</span>{{/acceptance}}
+          {{#grammar}}<span class="dict-pos">{{grammar}}</span>{{/grammar}}
+          <span class="dict-gloss">{{secondary}}</span>
+          {{#acceptance}}<span class="dict-acceptance">Community acceptance {{acceptance.level}}/{{acceptance.maximum}} — {{acceptance.label}}</span>{{/acceptance}}
+        </li>
+        {{/words}}
+      </ul>
+    </section>
+    {{/sections}}
+  </main>
+
+  <footer class="site-footer">
+    NS Dictionary — A Neo-Sindarin Lexicon · Not affiliated with the Tolkien Estate
+    <div class="footer-updated">Last updated {{build_date}}</div>
+  </footer>
+  <script src="{{root}}js/dictionary.js" data-lexicon="/lexicon.json?v={{lexicon_v}}"></script>
+</body>
+</html>
